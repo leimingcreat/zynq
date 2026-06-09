@@ -1,0 +1,5 @@
+set_property PACKAGE_PIN L19 [get_ports PL_LED0]
+set_property IOSTANDARD LVCMOS33 [get_ports PL_LED0]
+set_property SLEW SLOW [get_ports PL_LED0]
+set_property PACKAGE_PIN L14 [get_ports {EMIO_LED_tri_io[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {EMIO_LED_tri_io[0]}]

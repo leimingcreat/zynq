@@ -1,0 +1,6 @@
+[2026-06-08T11:53:25.045Z] [INIT] Deep Copilot debug log started. file=c:\Users\Administrator\Desktop\1_hello_world\vitis\.deep-copilot\logs\session-2026-06-08T11-53-25-044Z.log
+[2026-06-08T11:53:25.045Z] [ACTIVATE] {"version":"0.43.1"}
+[2026-06-08T11:53:25.047Z] [PROVIDERS_LOADED] {"count":4,"ids":["anthropic","custom","deepseek","openai"]}
+[2026-06-08T11:53:25.048Z] [TERMINAL_MONITOR_STARTED] {}
+[2026-06-08T11:53:25.048Z] [STATUSBAR_REGISTERED] {"id":"deepseekAgent.statusBar"}
+[2026-06-08T11:53:25.053Z] [INLINE_COMPLETION_REGISTERED]

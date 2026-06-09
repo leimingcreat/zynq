@@ -1,0 +1,69 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Addressing View_Layers":"/processing_system7_0_FCLK_RESET0_N:false|/processing_system7_0_FCLK_CLK0:false|/rst_ps7_0_100M_peripheral_aresetn:false|",
+   "Addressing View_ScaleFactor":"0.412069",
+   "Addressing View_TopLeft":"-548,-337",
+   "Color Coded_ScaleFactor":"0.458333",
+   "Color Coded_TopLeft":"0,-266",
+   "Default View_Layers":"/processing_system7_0_FCLK_RESET0_N:true|/processing_system7_0_FCLK_CLK0:true|/rst_ps7_0_100M_peripheral_aresetn:true|",
+   "Default View_ScaleFactor":"1.0456",
+   "Default View_TopLeft":"753,143",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/processing_system7_0_FCLK_RESET0_N:false|/processing_system7_0_FCLK_CLK0:false|/rst_ps7_0_100M_peripheral_aresetn:false|",
+   "Interfaces View_ScaleFactor":"1.64905",
+   "Interfaces View_TopLeft":"120,-55",
+   "No Loops_ScaleFactor":"0.474359",
+   "No Loops_TopLeft":"0,-253",
+   "Reduced Jogs_Layers":"/processing_system7_0_FCLK_RESET0_N:true|/processing_system7_0_FCLK_CLK0:true|/rst_ps7_0_100M_peripheral_aresetn:true|",
+   "Reduced Jogs_ScaleFactor":"0.46006",
+   "Reduced Jogs_TopLeft":"0,-254",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 9 -x 3020 -y 460 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 9 -x 3020 -y 480 -defaultsOSRD
+preplace port EMIO_KEY -pg 1 -lvl 9 -x 3020 -y 440 -defaultsOSRD
+preplace port PL_LED0 -pg 1 -lvl 9 -x 3020 -y 680 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 7 -x 2510 -y 490 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1660 -y 430 -defaultsOSRD
+preplace inst xadc_wiz_0 -pg 1 -lvl 3 -x 890 -y 120 -defaultsOSRD
+preplace inst led_blink_0 -pg 1 -lvl 7 -x 2510 -y 680 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 2 -x 500 -y 410 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 170 -y 710 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 6 -x 2050 -y 170 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 6 -x 2050 -y 470 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 8 -x 2900 -y 590 -defaultsOSRD
+preplace inst stream_tlaster_0 -pg 1 -lvl 4 -x 1270 -y 530 -defaultsOSRD
+preplace inst axi_stream_tlaster_w_0 -pg 1 -lvl 3 -x 890 -y 390 -defaultsOSRD
+preplace netloc led_blink_0_led 1 7 2 2740J 700 3000
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 8 -10 310 NJ 310 NJ 310 NJ 310 NJ 310 NJ 310 NJ 310 2740
+preplace netloc rst_ps7_0_100M_interconnect_aresetn 1 1 4 350 500 660 480 1090J 400 1440
+preplace netloc xadc_wiz_0_ip2intc_irpt 1 3 3 1080 160 NJ 160 NJ
+preplace netloc axi_dma_0_s2mm_introut 1 5 1 1830 180n
+preplace netloc xlconcat_0_dout 1 6 1 2220 170n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 0 490 340 490 650 490 1110 410 1420 530 1850 590 2210 770 2750
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 7 NJ 750 NJ 750 1090J 660 1430J 640 1860 640 2230J 380 2780
+preplace netloc axi_stream_tlaster_w_0_count_count_o 1 3 5 1060 740 N 740 N 740 2200 760 2780
+preplace netloc axi_stream_tlaster_w_0_start_start_en_o 1 3 1 1080 380n
+preplace netloc processing_system7_0_DDR 1 7 2 NJ 460 N
+preplace netloc processing_system7_0_FIXED_IO 1 7 2 NJ 480 N
+preplace netloc processing_system7_0_GPIO_0 1 7 2 NJ 440 N
+preplace netloc stream_tlaster_0_m_axis 1 4 4 1430 600 N 600 N 600 2740
+preplace netloc smartconnect_0_M00_AXI 1 2 1 640 80n
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 7 340 300 NJ 300 NJ 300 NJ 300 NJ 300 NJ 300 2750
+preplace netloc xadc_wiz_0_M_AXIS 1 3 1 1100 60n
+preplace netloc smartconnect_0_M02_AXI 1 2 6 670 650 N 650 N 650 N 650 2220 610 2770
+preplace netloc axi_mem_intercon_M00_AXI 1 6 1 N 470
+preplace netloc axi_dma_0_M_AXI_S2MM 1 5 3 1840 750 N 750 2760
+preplace netloc smartconnect_0_M01_AXI 1 2 3 640J 470 1070J 390 N
+levelinfo -pg 1 -30 170 500 890 1270 1660 2050 2510 2900 3020
+pagesize -pg 1 -db -bbox -sgen -30 0 3150 1560
+"
+}
+{
+   "da_axi4_cnt":"6",
+   "da_clkrst_cnt":"13",
+   "da_ps7_cnt":"1"
+}
