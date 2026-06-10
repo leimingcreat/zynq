@@ -1,10 +1,10 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
--- Date        : Tue Jun  9 20:50:19 2026
+-- Date        : Tue Jun  9 20:50:17 2026
 -- Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_smartconnect_0_0/system_smartconnect_0_0_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub -rename_top system_smartconnect_0_0 -prefix
+--               system_smartconnect_0_0_ system_smartconnect_0_0_stub.vhdl
 -- Design      : system_smartconnect_0_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z010clg400-1

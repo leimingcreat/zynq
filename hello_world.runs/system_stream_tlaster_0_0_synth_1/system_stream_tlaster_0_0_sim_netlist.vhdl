@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
--- Date        : Mon Jun  8 20:26:12 2026
+-- Date        : Wed Jun 10 20:00:33 2026
 -- Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 --               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ system_stream_tlaster_0_0_sim_netlist.vhdl
@@ -38,11 +38,13 @@ entity decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster is
 end decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster;
 
 architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster is
+  signal \<const0>\ : STD_LOGIC;
   signal \FSM_onehot_state[0]_i_1_n_0\ : STD_LOGIC;
   signal \FSM_onehot_state[1]_i_1_n_0\ : STD_LOGIC;
   signal \FSM_onehot_state[2]_i_1_n_0\ : STD_LOGIC;
   signal \FSM_onehot_state_reg_n_0_[1]\ : STD_LOGIC;
   signal \FSM_onehot_state_reg_n_0_[2]\ : STD_LOGIC;
+  signal \^m_axis_tdata\ : STD_LOGIC_VECTOR ( 11 downto 0 );
   signal \^m_axis_tlast\ : STD_LOGIC;
   signal m_axis_tlast0 : STD_LOGIC;
   signal m_axis_tlast1 : STD_LOGIC_VECTOR ( 24 downto 1 );
@@ -224,6 +226,11 @@ architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlast
   attribute mark_debug_string of start : signal is "true";
   attribute mark_debug_string of count : signal is "true";
 begin
+  m_axis_tdata(15) <= \<const0>\;
+  m_axis_tdata(14) <= \<const0>\;
+  m_axis_tdata(13) <= \<const0>\;
+  m_axis_tdata(12) <= \<const0>\;
+  m_axis_tdata(11 downto 0) <= \^m_axis_tdata\(11 downto 0);
   m_axis_tlast <= \^m_axis_tlast\;
   m_axis_tvalid <= \^m_axis_tvalid\;
   s_axis_tready <= \^s_axis_tready\;
@@ -299,132 +306,104 @@ begin
       Q => \FSM_onehot_state_reg_n_0_[2]\,
       R => '0'
     );
+GND: unisim.vcomponents.GND
+     port map (
+      G => \<const0>\
+    );
 \m_axis_tdata_reg[0]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(0),
-      Q => m_axis_tdata(0),
+      D => s_axis_tdata(4),
+      Q => \^m_axis_tdata\(0),
       R => '0'
     );
 \m_axis_tdata_reg[10]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(10),
-      Q => m_axis_tdata(10),
+      D => s_axis_tdata(14),
+      Q => \^m_axis_tdata\(10),
       R => '0'
     );
 \m_axis_tdata_reg[11]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(11),
-      Q => m_axis_tdata(11),
-      R => '0'
-    );
-\m_axis_tdata_reg[12]\: unisim.vcomponents.FDRE
-     port map (
-      C => clk,
-      CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(12),
-      Q => m_axis_tdata(12),
-      R => '0'
-    );
-\m_axis_tdata_reg[13]\: unisim.vcomponents.FDRE
-     port map (
-      C => clk,
-      CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(13),
-      Q => m_axis_tdata(13),
-      R => '0'
-    );
-\m_axis_tdata_reg[14]\: unisim.vcomponents.FDRE
-     port map (
-      C => clk,
-      CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(14),
-      Q => m_axis_tdata(14),
-      R => '0'
-    );
-\m_axis_tdata_reg[15]\: unisim.vcomponents.FDRE
-     port map (
-      C => clk,
-      CE => \FSM_onehot_state_reg_n_0_[1]\,
       D => s_axis_tdata(15),
-      Q => m_axis_tdata(15),
+      Q => \^m_axis_tdata\(11),
       R => '0'
     );
 \m_axis_tdata_reg[1]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(1),
-      Q => m_axis_tdata(1),
+      D => s_axis_tdata(5),
+      Q => \^m_axis_tdata\(1),
       R => '0'
     );
 \m_axis_tdata_reg[2]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(2),
-      Q => m_axis_tdata(2),
+      D => s_axis_tdata(6),
+      Q => \^m_axis_tdata\(2),
       R => '0'
     );
 \m_axis_tdata_reg[3]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(3),
-      Q => m_axis_tdata(3),
+      D => s_axis_tdata(7),
+      Q => \^m_axis_tdata\(3),
       R => '0'
     );
 \m_axis_tdata_reg[4]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(4),
-      Q => m_axis_tdata(4),
+      D => s_axis_tdata(8),
+      Q => \^m_axis_tdata\(4),
       R => '0'
     );
 \m_axis_tdata_reg[5]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(5),
-      Q => m_axis_tdata(5),
+      D => s_axis_tdata(9),
+      Q => \^m_axis_tdata\(5),
       R => '0'
     );
 \m_axis_tdata_reg[6]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(6),
-      Q => m_axis_tdata(6),
+      D => s_axis_tdata(10),
+      Q => \^m_axis_tdata\(6),
       R => '0'
     );
 \m_axis_tdata_reg[7]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(7),
-      Q => m_axis_tdata(7),
+      D => s_axis_tdata(11),
+      Q => \^m_axis_tdata\(7),
       R => '0'
     );
 \m_axis_tdata_reg[8]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(8),
-      Q => m_axis_tdata(8),
+      D => s_axis_tdata(12),
+      Q => \^m_axis_tdata\(8),
       R => '0'
     );
 \m_axis_tdata_reg[9]\: unisim.vcomponents.FDRE
      port map (
       C => clk,
       CE => \FSM_onehot_state_reg_n_0_[1]\,
-      D => s_axis_tdata(9),
-      Q => m_axis_tdata(9),
+      D => s_axis_tdata(13),
+      Q => \^m_axis_tdata\(9),
       R => '0'
     );
 m_axis_tlast_i_1: unisim.vcomponents.LUT6
@@ -1264,6 +1243,9 @@ entity decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
 end decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix;
 
 architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
+  signal \<const0>\ : STD_LOGIC;
+  signal \^m_axis_tdata\ : STD_LOGIC_VECTOR ( 11 downto 0 );
+  signal NLW_inst_m_axis_tdata_UNCONNECTED : STD_LOGIC_VECTOR ( 15 downto 12 );
   attribute IDLE : integer;
   attribute IDLE of inst : label is 0;
   attribute KEEP_HIERARCHY : string;
@@ -1286,15 +1268,26 @@ architecture STRUCTURE of decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix is
   attribute X_INTERFACE_INFO of m_axis_tdata : signal is "xilinx.com:interface:axis:1.0 m_axis TDATA";
   attribute X_INTERFACE_INFO of s_axis_tdata : signal is "xilinx.com:interface:axis:1.0 s_axis TDATA";
 begin
+  m_axis_tdata(15) <= \<const0>\;
+  m_axis_tdata(14) <= \<const0>\;
+  m_axis_tdata(13) <= \<const0>\;
+  m_axis_tdata(12) <= \<const0>\;
+  m_axis_tdata(11 downto 0) <= \^m_axis_tdata\(11 downto 0);
+GND: unisim.vcomponents.GND
+     port map (
+      G => \<const0>\
+    );
 inst: entity work.decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster
      port map (
       clk => clk,
       count(24 downto 0) => count(24 downto 0),
-      m_axis_tdata(15 downto 0) => m_axis_tdata(15 downto 0),
+      m_axis_tdata(15 downto 12) => NLW_inst_m_axis_tdata_UNCONNECTED(15 downto 12),
+      m_axis_tdata(11 downto 0) => \^m_axis_tdata\(11 downto 0),
       m_axis_tlast => m_axis_tlast,
       m_axis_tready => m_axis_tready,
       m_axis_tvalid => m_axis_tvalid,
-      s_axis_tdata(15 downto 0) => s_axis_tdata(15 downto 0),
+      s_axis_tdata(15 downto 4) => s_axis_tdata(15 downto 4),
+      s_axis_tdata(3 downto 0) => B"0000",
       s_axis_tready => s_axis_tready,
       s_axis_tvalid => s_axis_tvalid,
       start => start

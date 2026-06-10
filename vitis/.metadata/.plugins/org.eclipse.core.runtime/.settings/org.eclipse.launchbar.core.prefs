@@ -3,7 +3,7 @@ LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
 configDescList=org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default_1,org.eclipse.launchbar.core.descriptorType.default\:SystemDebugger_hello_world_system_1,org.eclipse.launchbar.core.descriptorType.default\:SystemDebugger_hello_world_system,org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default
 eclipse.preferences.version=1
-org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default/activeLaunchMode=embdebug
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default/activeLaunchMode=embrun
 org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
 org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default_1/activeLaunchMode=run
 org.eclipse.launchbar.core.descriptorType.default\:Debugger_hello_world-Default_1/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local

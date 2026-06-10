@@ -1,7 +1,7 @@
 //Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-//Date        : Tue Jun  9 20:47:59 2026
+//Date        : Wed Jun 10 19:59:34 2026
 //Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 //Command     : generate_target system.bd
 //Design      : system
@@ -244,9 +244,9 @@ module system
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR RAS_N" *) inout DDR_ras_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR RESET_N" *) inout DDR_reset_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR WE_N" *) inout DDR_we_n;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY " *) input [0:0]EMIO_KEY_tri_i;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY " *) output [0:0]EMIO_KEY_tri_o;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY " *) output [0:0]EMIO_KEY_tri_t;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY TRI_I" *) input [0:0]EMIO_KEY_tri_i;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY TRI_O" *) output [0:0]EMIO_KEY_tri_o;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY TRI_T" *) output [0:0]EMIO_KEY_tri_t;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRN" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME FIXED_IO, CAN_DEBUG false" *) inout FIXED_IO_ddr_vrn;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRP" *) inout FIXED_IO_ddr_vrp;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO MIO" *) inout [53:0]FIXED_IO_mio;

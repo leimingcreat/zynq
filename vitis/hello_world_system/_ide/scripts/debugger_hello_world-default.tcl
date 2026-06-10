@@ -14,9 +14,9 @@ targets -set -nocase -filter {name =~"APU*"}
 rst -system
 after 3000
 targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
-fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper04.bit
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
 targets -set -nocase -filter {name =~"APU*"}
-loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper04.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
 configparams force-mem-access 1
 targets -set -nocase -filter {name =~"APU*"}
 source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
@@ -25,4 +25,5 @@ ps7_post_config
 targets -set -nocase -filter {name =~ "*A9*#0"}
 dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
 configparams force-mem-access 0
-bpadd -addr &main
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con

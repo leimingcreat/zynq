@@ -10,36 +10,23 @@
    </db_ref_list>
    <zoom_setting>
       <ZoomStartTime time="0fs"></ZoomStartTime>
-      <ZoomEndTime time="1025fs"></ZoomEndTime>
+      <ZoomEndTime time="15fs"></ZoomEndTime>
       <Cursor1Time time="0fs"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="385"></NameColumnWidth>
-      <ValueColumnWidth column_width="144"></ValueColumnWidth>
+      <ValueColumnWidth column_width="136"></ValueColumnWidth>
    </column_width_setting>
    <WVObjectSize size="3" />
-   <wave_markers>
-   </wave_markers>
    <wvobject fp_name="group381" type="group">
       <obj_property name="label">slot_0 : axi_dma_0_M_AXI_S2MM : Interface</obj_property>
       <obj_property name="DisplayName">label</obj_property>
       <obj_property name="Detail_Data">Interface_(i1:s0)_(axi_dma_0_M_AXI_S2MM)_tooltip</obj_property>
       <obj_property name="Render_Data">Interface_(i1:s0)_(axi_dma_0_M_AXI_S2MM)</obj_property>
       <obj_property name="EnumTransactionColorTable">0=blank</obj_property>
-      <obj_property name="CustomSignalColor">OliveDrab</obj_property>
+      <obj_property name="CustomSignalColor">Cornsilk</obj_property>
       <obj_property name="UseCustomSignalColor">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
-      <obj_property name="isExpanded"></obj_property>
-      <wvobject fp_name="group287" type="group">
-         <obj_property name="label">slot_0 : axi_dma_0_M_AXI_S2MM : Write Transactions 0</obj_property>
-         <obj_property name="DisplayName">label</obj_property>
-         <obj_property name="Detail_Data">ila_1___slot_0___axi_dma_0_M_AXI_S2MM___Write_Transactions_0_tooltip</obj_property>
-         <obj_property name="Render_Data">ila_1___slot_0___axi_dma_0_M_AXI_S2MM___Write_Transactions_0</obj_property>
-         <obj_property name="EnumTransactionColorTable">0000=blank</obj_property>
-         <obj_property name="CustomSignalColor">LightSeaGreen</obj_property>
-         <obj_property name="UseCustomSignalColor">true</obj_property>
-         <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
-      </wvobject>
       <wvobject fp_name="group382" type="group">
          <obj_property name="label">slot_0 : axi_dma_0_M_AXI_S2MM : AR Channel</obj_property>
          <obj_property name="DisplayName">label</obj_property>
@@ -356,7 +343,7 @@
       <obj_property name="Detail_Data">Interface_(i1:s1)_(stream_tlaster_0_m_axis)_tooltip</obj_property>
       <obj_property name="Render_Data">Interface_(i1:s1)_(stream_tlaster_0_m_axis)</obj_property>
       <obj_property name="EnumTransactionColorTable">0=blank</obj_property>
-      <obj_property name="CustomSignalColor">OliveDrab</obj_property>
+      <obj_property name="CustomSignalColor">Cornsilk</obj_property>
       <obj_property name="UseCustomSignalColor">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_ENUM_TRANSACTION</obj_property>
       <obj_property name="isExpanded"></obj_property>

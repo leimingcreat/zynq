@@ -75,7 +75,7 @@ module stream_tlaster(
             end
             RUNNING: begin
                 // Pass through data, valid and ready signal
-                m_axis_tdata <= s_axis_tdata;
+                m_axis_tdata <= {4'b0000, s_axis_tdata[15:4]};
                 m_axis_tvalid <= s_axis_tvalid;
                 s_axis_tready <= m_axis_tready;
 

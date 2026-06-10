@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date             : Tue Jun  9 21:07:48 2026
+| Date             : Wed Jun 10 20:05:25 2026
 | Host             : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 | Command          : report_power -file system_wrapper_power_routed.rpt -pb system_wrapper_power_summary_routed.pb -rpx system_wrapper_power_routed.rpx
 | Design           : system_wrapper
@@ -53,15 +53,15 @@ Table of Contents
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
 | Clocks                   |     0.035 |        4 |       --- |             --- |
-| Slice Logic              |     0.004 |    19338 |       --- |             --- |
-|   LUT as Logic           |     0.004 |     5212 |     17600 |           29.61 |
-|   Register               |    <0.001 |     9713 |     35200 |           27.59 |
+| Slice Logic              |     0.004 |    19280 |       --- |             --- |
+|   LUT as Logic           |     0.004 |     5208 |     17600 |           29.59 |
+|   Register               |    <0.001 |     9677 |     35200 |           27.49 |
 |   CARRY4                 |    <0.001 |      241 |      4400 |            5.48 |
 |   LUT as Shift Register  |    <0.001 |      814 |      6000 |           13.57 |
 |   LUT as Distributed RAM |    <0.001 |       40 |      6000 |            0.67 |
 |   F7/F8 Muxes            |    <0.001 |      182 |     17600 |            1.03 |
-|   Others                 |     0.000 |     1410 |       --- |             --- |
-| Signals                  |     0.006 |    13384 |       --- |             --- |
+|   Others                 |     0.000 |     1412 |       --- |             --- |
+| Signals                  |     0.006 |    13325 |       --- |             --- |
 | Block RAM                |     0.010 |     16.5 |        60 |           27.50 |
 | I/O                      |    <0.001 |        2 |       100 |            2.00 |
 | XADC                     |     0.002 |        1 |       --- |             --- |
@@ -165,8 +165,8 @@ Table of Contents
 |       inst               |     1.402 |
 |     smartconnect_0       |     0.005 |
 |       inst               |     0.005 |
-|     system_ila_0         |     0.029 |
-|       inst               |     0.029 |
+|     system_ila_0         |     0.030 |
+|       inst               |     0.030 |
 |     xadc_wiz_0           |     0.004 |
 |       inst               |     0.004 |
 |   u_ila_0                |     0.008 |

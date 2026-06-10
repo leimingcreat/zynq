@@ -6,8 +6,8 @@
    "Color Coded_ScaleFactor":"0.458333",
    "Color Coded_TopLeft":"0,-266",
    "Default View_Layers":"/processing_system7_0_FCLK_RESET0_N:true|/processing_system7_0_FCLK_CLK0:true|/rst_ps7_0_100M_peripheral_aresetn:true|",
-   "Default View_ScaleFactor":"1.0456",
-   "Default View_TopLeft":"753,143",
+   "Default View_ScaleFactor":"0.643642",
+   "Default View_TopLeft":"1331,117",
    "Display-PortTypeClock":"true",
    "Display-PortTypeOthers":"true",
    "Display-PortTypeReset":"true",
@@ -35,29 +35,29 @@ preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 170 -y 710 -defaultsOSRD
 preplace inst xlconcat_0 -pg 1 -lvl 6 -x 2050 -y 170 -defaultsOSRD
 preplace inst axi_mem_intercon -pg 1 -lvl 6 -x 2050 -y 470 -defaultsOSRD
 preplace inst system_ila_0 -pg 1 -lvl 8 -x 2900 -y 590 -defaultsOSRD
-preplace inst stream_tlaster_0 -pg 1 -lvl 4 -x 1270 -y 530 -defaultsOSRD
 preplace inst axi_stream_tlaster_w_0 -pg 1 -lvl 3 -x 890 -y 390 -defaultsOSRD
-preplace netloc led_blink_0_led 1 7 2 2740J 700 3000
+preplace inst stream_tlaster_0 -pg 1 -lvl 4 -x 1270 -y 530 -defaultsOSRD
+preplace netloc led_blink_0_led 1 7 2 2760J 700 3000
 preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 8 -10 310 NJ 310 NJ 310 NJ 310 NJ 310 NJ 310 NJ 310 2740
-preplace netloc rst_ps7_0_100M_interconnect_aresetn 1 1 4 350 500 660 480 1090J 400 1440
-preplace netloc xadc_wiz_0_ip2intc_irpt 1 3 3 1080 160 NJ 160 NJ
-preplace netloc axi_dma_0_s2mm_introut 1 5 1 1830 180n
-preplace netloc xlconcat_0_dout 1 6 1 2220 170n
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 0 490 340 490 650 490 1110 410 1420 530 1850 590 2210 770 2750
-preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 7 NJ 750 NJ 750 1090J 660 1430J 640 1860 640 2230J 380 2780
-preplace netloc axi_stream_tlaster_w_0_count_count_o 1 3 5 1060 740 N 740 N 740 2200 760 2780
-preplace netloc axi_stream_tlaster_w_0_start_start_en_o 1 3 1 1080 380n
+preplace netloc rst_ps7_0_100M_interconnect_aresetn 1 1 4 350 490 660 490 1100J 420 1410
+preplace netloc xadc_wiz_0_ip2intc_irpt 1 3 3 1060 160 NJ 160 NJ
+preplace netloc axi_dma_0_s2mm_introut 1 5 1 1840 180n
+preplace netloc xlconcat_0_dout 1 6 1 2200 170n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 0 500 340 500 650 500 1080 430 1430 530 1850 590 2220 760 2750
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 7 NJ 750 NJ 750 NJ 750 NJ 750 1860 620 2210J 380 2790
+preplace netloc axi_stream_tlaster_w_0_count_count_o 1 3 5 1060 410 1400 600 1830 770 N 770 2800
+preplace netloc axi_stream_tlaster_w_0_start_start_en_o 1 3 1 1070 380n
 preplace netloc processing_system7_0_DDR 1 7 2 NJ 460 N
 preplace netloc processing_system7_0_FIXED_IO 1 7 2 NJ 480 N
-preplace netloc processing_system7_0_GPIO_0 1 7 2 NJ 440 N
-preplace netloc stream_tlaster_0_m_axis 1 4 4 1430 600 N 600 N 600 2740
-preplace netloc smartconnect_0_M00_AXI 1 2 1 640 80n
+preplace netloc stream_tlaster_0_m_axis 1 4 4 1420 590 1840 600 N 600 2740
 preplace netloc processing_system7_0_M_AXI_GP0 1 1 7 340 300 NJ 300 NJ 300 NJ 300 NJ 300 NJ 300 2750
-preplace netloc xadc_wiz_0_M_AXIS 1 3 1 1100 60n
-preplace netloc smartconnect_0_M02_AXI 1 2 6 670 650 N 650 N 650 N 650 2220 610 2770
+preplace netloc axi_dma_0_M_AXI_S2MM 1 5 3 1870 750 N 750 2770
 preplace netloc axi_mem_intercon_M00_AXI 1 6 1 N 470
-preplace netloc axi_dma_0_M_AXI_S2MM 1 5 3 1840 750 N 750 2760
-preplace netloc smartconnect_0_M01_AXI 1 2 3 640J 470 1070J 390 N
+preplace netloc processing_system7_0_GPIO_0 1 7 2 NJ 440 N
+preplace netloc smartconnect_0_M01_AXI 1 2 3 640J 480 1090J 400 1430
+preplace netloc smartconnect_0_M02_AXI 1 2 6 670 470 1110 440 1390 610 N 610 N 610 2780
+preplace netloc smartconnect_0_M00_AXI 1 2 1 640 80n
+preplace netloc xadc_wiz_0_M_AXIS 1 3 1 1120 60n
 levelinfo -pg 1 -30 170 500 890 1270 1660 2050 2510 2900 3020
 pagesize -pg 1 -db -bbox -sgen -30 0 3150 1560
 "

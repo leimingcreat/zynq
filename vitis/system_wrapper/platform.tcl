@@ -78,3 +78,7 @@ platform active {system_wrapper}
 platform config -updatehw {C:/Users/Administrator/Desktop/1_hello_world/system_wrapper04.xsa}
 platform generate -domains 
 platform clean
+platform active {system_wrapper}
+platform config -updatehw {C:/Users/Administrator/Desktop/1_hello_world/system_wrapper05.xsa}
+platform generate
+platform clean

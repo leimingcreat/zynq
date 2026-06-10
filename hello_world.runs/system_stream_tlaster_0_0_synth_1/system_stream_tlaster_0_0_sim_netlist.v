@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-// Date        : Mon Jun  8 20:26:12 2026
+// Date        : Wed Jun 10 20:00:33 2026
 // Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
 //               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ system_stream_tlaster_0_0_sim_netlist.v
@@ -36,6 +36,7 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster
   input s_axis_tvalid;
   output s_axis_tready;
 
+  wire \<const0> ;
   wire \FSM_onehot_state[0]_i_1_n_0 ;
   wire \FSM_onehot_state[1]_i_1_n_0 ;
   wire \FSM_onehot_state[2]_i_1_n_0 ;
@@ -43,7 +44,7 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster
   wire \FSM_onehot_state_reg_n_0_[2] ;
   wire clk;
   (* MARK_DEBUG *) wire [24:0]count;
-  wire [15:0]m_axis_tdata;
+  wire [11:0]\^m_axis_tdata ;
   wire m_axis_tlast;
   wire m_axis_tlast0;
   wire [24:1]m_axis_tlast1;
@@ -161,6 +162,11 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster
   wire [3:0]\NLW_valid_count_reg[24]_i_1_CO_UNCONNECTED ;
   wire [3:1]\NLW_valid_count_reg[24]_i_1_O_UNCONNECTED ;
 
+  assign m_axis_tdata[15] = \<const0> ;
+  assign m_axis_tdata[14] = \<const0> ;
+  assign m_axis_tdata[13] = \<const0> ;
+  assign m_axis_tdata[12] = \<const0> ;
+  assign m_axis_tdata[11:0] = \^m_axis_tdata [11:0];
   LUT6 #(
     .INIT(64'hFF00FA22FA22FA22)) 
     \FSM_onehot_state[0]_i_1 
@@ -218,101 +224,79 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster
         .D(\FSM_onehot_state[2]_i_1_n_0 ),
         .Q(\FSM_onehot_state_reg_n_0_[2] ),
         .R(1'b0));
+  GND GND
+       (.G(\<const0> ));
   FDRE \m_axis_tdata_reg[0] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[0]),
-        .Q(m_axis_tdata[0]),
+        .D(s_axis_tdata[4]),
+        .Q(\^m_axis_tdata [0]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[10] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[10]),
-        .Q(m_axis_tdata[10]),
+        .D(s_axis_tdata[14]),
+        .Q(\^m_axis_tdata [10]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[11] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[11]),
-        .Q(m_axis_tdata[11]),
-        .R(1'b0));
-  FDRE \m_axis_tdata_reg[12] 
-       (.C(clk),
-        .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[12]),
-        .Q(m_axis_tdata[12]),
-        .R(1'b0));
-  FDRE \m_axis_tdata_reg[13] 
-       (.C(clk),
-        .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[13]),
-        .Q(m_axis_tdata[13]),
-        .R(1'b0));
-  FDRE \m_axis_tdata_reg[14] 
-       (.C(clk),
-        .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[14]),
-        .Q(m_axis_tdata[14]),
-        .R(1'b0));
-  FDRE \m_axis_tdata_reg[15] 
-       (.C(clk),
-        .CE(\FSM_onehot_state_reg_n_0_[1] ),
         .D(s_axis_tdata[15]),
-        .Q(m_axis_tdata[15]),
+        .Q(\^m_axis_tdata [11]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[1] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[1]),
-        .Q(m_axis_tdata[1]),
+        .D(s_axis_tdata[5]),
+        .Q(\^m_axis_tdata [1]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[2] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[2]),
-        .Q(m_axis_tdata[2]),
+        .D(s_axis_tdata[6]),
+        .Q(\^m_axis_tdata [2]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[3] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[3]),
-        .Q(m_axis_tdata[3]),
+        .D(s_axis_tdata[7]),
+        .Q(\^m_axis_tdata [3]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[4] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[4]),
-        .Q(m_axis_tdata[4]),
+        .D(s_axis_tdata[8]),
+        .Q(\^m_axis_tdata [4]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[5] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[5]),
-        .Q(m_axis_tdata[5]),
+        .D(s_axis_tdata[9]),
+        .Q(\^m_axis_tdata [5]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[6] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[6]),
-        .Q(m_axis_tdata[6]),
+        .D(s_axis_tdata[10]),
+        .Q(\^m_axis_tdata [6]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[7] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[7]),
-        .Q(m_axis_tdata[7]),
+        .D(s_axis_tdata[11]),
+        .Q(\^m_axis_tdata [7]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[8] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[8]),
-        .Q(m_axis_tdata[8]),
+        .D(s_axis_tdata[12]),
+        .Q(\^m_axis_tdata [8]),
         .R(1'b0));
   FDRE \m_axis_tdata_reg[9] 
        (.C(clk),
         .CE(\FSM_onehot_state_reg_n_0_[1] ),
-        .D(s_axis_tdata[9]),
-        .Q(m_axis_tdata[9]),
+        .D(s_axis_tdata[13]),
+        .Q(\^m_axis_tdata [9]),
         .R(1'b0));
   LUT6 #(
     .INIT(64'h00000000FF2A002A)) 
@@ -926,9 +910,10 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 s_axis TVALID" *) input s_axis_tvalid;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 s_axis TREADY" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME s_axis, TDATA_NUM_BYTES 2, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 0, HAS_TREADY 1, HAS_TSTRB 0, HAS_TKEEP 0, HAS_TLAST 0, FREQ_HZ 100000000, PHASE 0.000, CLK_DOMAIN system_processing_system7_0_0_FCLK_CLK0, LAYERED_METADATA undef, INSERT_VIP 0" *) output s_axis_tready;
 
+  wire \<const0> ;
   wire clk;
   wire [24:0]count;
-  wire [15:0]m_axis_tdata;
+  wire [11:0]\^m_axis_tdata ;
   wire m_axis_tlast;
   wire m_axis_tready;
   wire m_axis_tvalid;
@@ -936,7 +921,15 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
   wire s_axis_tready;
   wire s_axis_tvalid;
   wire start;
+  wire [15:12]NLW_inst_m_axis_tdata_UNCONNECTED;
 
+  assign m_axis_tdata[15] = \<const0> ;
+  assign m_axis_tdata[14] = \<const0> ;
+  assign m_axis_tdata[13] = \<const0> ;
+  assign m_axis_tdata[12] = \<const0> ;
+  assign m_axis_tdata[11:0] = \^m_axis_tdata [11:0];
+  GND GND
+       (.G(\<const0> ));
   (* IDLE = "0" *) 
   (* KEEP_HIERARCHY = "soft" *) 
   (* RUNNING = "1" *) 
@@ -944,11 +937,11 @@ module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
   decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_stream_tlaster inst
        (.clk(clk),
         .count(count),
-        .m_axis_tdata(m_axis_tdata),
+        .m_axis_tdata({NLW_inst_m_axis_tdata_UNCONNECTED[15:12],\^m_axis_tdata }),
         .m_axis_tlast(m_axis_tlast),
         .m_axis_tready(m_axis_tready),
         .m_axis_tvalid(m_axis_tvalid),
-        .s_axis_tdata(s_axis_tdata),
+        .s_axis_tdata({s_axis_tdata[15:4],1'b0,1'b0,1'b0,1'b0}),
         .s_axis_tready(s_axis_tready),
         .s_axis_tvalid(s_axis_tvalid),
         .start(start));

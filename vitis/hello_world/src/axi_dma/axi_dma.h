@@ -12,6 +12,7 @@ int axi_dma_start(u32 length);
 void rx_intr_handler(void *callback);
 int dma_setup_intr_system(XScuGic * IntcInstancePtr);
 
+void check_data();
 
 void xadc_stream_init(u32 length);
 void xadc_stream_start();

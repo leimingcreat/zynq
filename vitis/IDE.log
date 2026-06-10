@@ -3548,3 +3548,830 @@ con
 
 21:39:40 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
 21:56:28 INFO  : Disconnected from the channel tcfchan#13.
+20:07:17 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\Administrator\Desktop\1_hello_world\vitis\temp_xsdb_launch_script.tcl
+20:07:19 INFO  : XSCT server has started successfully.
+20:07:19 INFO  : Successfully done setting XSCT server connection channel  
+20:07:19 INFO  : plnx-install-location is set to ''
+20:07:19 INFO  : Successfully done setting workspace for the tool. 
+20:08:24 ERROR : Error encountered while initializing user repository paths
+Reason: No Platforms Found.
+
+
+20:08:24 INFO  : Platform repository initialization has completed.
+20:08:24 INFO  : Registering command handlers for Vitis TCF services
+20:08:24 INFO  : Successfully done query RDI_DATADIR 
+20:10:03 INFO  : Hardware specification for platform project 'system_wrapper' is updated.
+20:11:40 INFO  : Result from executing command 'getProjects': system_wrapper
+20:11:40 INFO  : Result from executing command 'getPlatforms': 
+20:11:40 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:11:44 INFO  : The hardware specfication used by project 'hello_world' is out of sync with the platform. Resource files extracted from the hardware specfiication will be updated.
+20:11:44 INFO  : The file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\_ide\bitstream\system_wrapper04.bit' stored in project is removed.
+20:11:44 INFO  : The updated bitstream files are copied from platform to folder 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\_ide\bitstream' in project 'hello_world'.
+20:11:44 INFO  : The file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\_ide\psinit\ps7_init.tcl' stored in project is removed.
+20:11:48 INFO  : The updated ps init files are copied from platform to folder 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\_ide\psinit' in project 'hello_world'.
+20:13:06 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:16:06 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:17:46 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:17:47 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:17:47 INFO  : 'jtag frequency' command is executed.
+20:17:47 INFO  : Context for 'APU' is selected.
+20:17:47 INFO  : System reset is completed.
+20:17:50 INFO  : 'after 3000' command is executed.
+20:17:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:17:52 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:17:52 INFO  : Context for 'APU' is selected.
+20:17:52 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:17:52 INFO  : 'configparams force-mem-access 1' command is executed.
+20:17:52 INFO  : Context for 'APU' is selected.
+20:17:52 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:17:52 INFO  : 'ps7_init' command is executed.
+20:17:52 INFO  : 'ps7_post_config' command is executed.
+20:17:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:17:52 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:17:52 INFO  : 'configparams force-mem-access 0' command is executed.
+20:17:52 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:17:53 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:17:53 INFO  : 'con' command is executed.
+20:17:53 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:17:53 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:21:48 INFO  : Disconnected from the channel tcfchan#5.
+20:21:49 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:21:50 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:21:50 INFO  : 'jtag frequency' command is executed.
+20:21:50 INFO  : Context for 'APU' is selected.
+20:21:50 INFO  : System reset is completed.
+20:21:53 INFO  : 'after 3000' command is executed.
+20:21:53 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:21:55 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:21:55 INFO  : Context for 'APU' is selected.
+20:21:55 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:21:55 INFO  : 'configparams force-mem-access 1' command is executed.
+20:21:55 INFO  : Context for 'APU' is selected.
+20:21:55 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:21:55 INFO  : 'ps7_init' command is executed.
+20:21:55 INFO  : 'ps7_post_config' command is executed.
+20:21:55 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:21:55 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:21:55 INFO  : 'configparams force-mem-access 0' command is executed.
+20:21:55 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:21:55 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:21:55 INFO  : 'con' command is executed.
+20:21:55 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:21:55 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:23:49 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:23:57 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:24:07 INFO  : Disconnected from the channel tcfchan#6.
+20:24:08 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:24:08 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:24:08 INFO  : 'jtag frequency' command is executed.
+20:24:08 INFO  : Context for 'APU' is selected.
+20:24:08 INFO  : System reset is completed.
+20:24:11 INFO  : 'after 3000' command is executed.
+20:24:11 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:24:13 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:24:13 INFO  : Context for 'APU' is selected.
+20:24:13 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:24:13 INFO  : 'configparams force-mem-access 1' command is executed.
+20:24:13 INFO  : Context for 'APU' is selected.
+20:24:13 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:24:13 INFO  : 'ps7_init' command is executed.
+20:24:13 INFO  : 'ps7_post_config' command is executed.
+20:24:13 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:24:14 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:24:14 INFO  : 'configparams force-mem-access 0' command is executed.
+20:24:14 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:24:14 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:24:14 INFO  : 'con' command is executed.
+20:24:14 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:24:14 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:25:12 INFO  : Disconnected from the channel tcfchan#7.
+20:25:13 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:25:14 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:25:14 INFO  : 'jtag frequency' command is executed.
+20:25:14 INFO  : Context for 'APU' is selected.
+20:25:14 INFO  : System reset is completed.
+20:25:17 INFO  : 'after 3000' command is executed.
+20:25:17 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:25:19 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:25:19 INFO  : Context for 'APU' is selected.
+20:25:19 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:25:19 INFO  : 'configparams force-mem-access 1' command is executed.
+20:25:19 INFO  : Context for 'APU' is selected.
+20:25:19 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:25:19 INFO  : 'ps7_init' command is executed.
+20:25:19 INFO  : 'ps7_post_config' command is executed.
+20:25:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:25:19 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:25:19 INFO  : 'configparams force-mem-access 0' command is executed.
+20:25:19 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:25:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:25:19 INFO  : 'con' command is executed.
+20:25:19 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:25:19 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:27:24 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:27:35 INFO  : Disconnected from the channel tcfchan#8.
+20:27:36 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:27:36 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:27:36 INFO  : 'jtag frequency' command is executed.
+20:27:36 INFO  : Context for 'APU' is selected.
+20:27:36 INFO  : System reset is completed.
+20:27:39 INFO  : 'after 3000' command is executed.
+20:27:39 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:27:41 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:27:41 INFO  : Context for 'APU' is selected.
+20:27:41 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:27:41 INFO  : 'configparams force-mem-access 1' command is executed.
+20:27:41 INFO  : Context for 'APU' is selected.
+20:27:41 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:27:42 INFO  : 'ps7_init' command is executed.
+20:27:42 INFO  : 'ps7_post_config' command is executed.
+20:27:42 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:27:42 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:27:42 INFO  : 'configparams force-mem-access 0' command is executed.
+20:27:42 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:27:42 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:27:42 INFO  : 'con' command is executed.
+20:27:42 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:27:42 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:32:08 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:32:19 INFO  : Disconnected from the channel tcfchan#9.
+20:32:20 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:32:20 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:32:20 INFO  : 'jtag frequency' command is executed.
+20:32:20 INFO  : Context for 'APU' is selected.
+20:32:20 INFO  : System reset is completed.
+20:32:23 INFO  : 'after 3000' command is executed.
+20:32:23 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:32:25 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:32:25 INFO  : Context for 'APU' is selected.
+20:32:25 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:32:25 INFO  : 'configparams force-mem-access 1' command is executed.
+20:32:25 INFO  : Context for 'APU' is selected.
+20:32:25 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:32:25 INFO  : 'ps7_init' command is executed.
+20:32:25 INFO  : 'ps7_post_config' command is executed.
+20:32:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:32:26 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:32:26 INFO  : 'configparams force-mem-access 0' command is executed.
+20:32:26 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:32:26 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:32:26 INFO  : 'con' command is executed.
+20:32:26 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:32:26 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:33:53 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:36:28 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:36:40 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:36:46 INFO  : Disconnected from the channel tcfchan#11.
+20:36:47 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:36:47 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:36:47 INFO  : 'jtag frequency' command is executed.
+20:36:47 INFO  : Context for 'APU' is selected.
+20:36:47 INFO  : System reset is completed.
+20:36:50 INFO  : 'after 3000' command is executed.
+20:36:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:36:52 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:36:52 INFO  : Context for 'APU' is selected.
+20:36:52 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:36:52 INFO  : 'configparams force-mem-access 1' command is executed.
+20:36:52 INFO  : Context for 'APU' is selected.
+20:36:52 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:36:52 INFO  : 'ps7_init' command is executed.
+20:36:52 INFO  : 'ps7_post_config' command is executed.
+20:36:52 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:36:52 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:36:53 INFO  : 'configparams force-mem-access 0' command is executed.
+20:36:53 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:36:53 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:36:53 INFO  : 'con' command is executed.
+20:36:53 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:36:53 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:37:12 INFO  : Disconnected from the channel tcfchan#12.
+20:37:13 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:37:14 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:37:14 INFO  : 'jtag frequency' command is executed.
+20:37:14 INFO  : Context for 'APU' is selected.
+20:37:14 INFO  : System reset is completed.
+20:37:17 INFO  : 'after 3000' command is executed.
+20:37:17 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:37:19 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:37:19 INFO  : Context for 'APU' is selected.
+20:37:19 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:37:19 INFO  : 'configparams force-mem-access 1' command is executed.
+20:37:19 INFO  : Context for 'APU' is selected.
+20:37:19 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:37:19 INFO  : 'ps7_init' command is executed.
+20:37:19 INFO  : 'ps7_post_config' command is executed.
+20:37:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:37:19 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:37:19 INFO  : 'configparams force-mem-access 0' command is executed.
+20:37:19 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:37:19 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:37:19 INFO  : 'con' command is executed.
+20:37:19 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:37:19 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:38:39 INFO  : Disconnected from the channel tcfchan#13.
+20:38:40 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:38:40 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:38:40 INFO  : 'jtag frequency' command is executed.
+20:38:40 INFO  : Context for 'APU' is selected.
+20:38:41 INFO  : System reset is completed.
+20:38:44 INFO  : 'after 3000' command is executed.
+20:38:44 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:38:45 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:38:45 INFO  : Context for 'APU' is selected.
+20:38:45 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:38:45 INFO  : 'configparams force-mem-access 1' command is executed.
+20:38:45 INFO  : Context for 'APU' is selected.
+20:38:45 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:38:46 INFO  : 'ps7_init' command is executed.
+20:38:46 INFO  : 'ps7_post_config' command is executed.
+20:38:46 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:38:46 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:38:46 INFO  : 'configparams force-mem-access 0' command is executed.
+20:38:46 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:38:46 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:38:46 INFO  : 'con' command is executed.
+20:38:46 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:38:46 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:39:22 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+20:39:30 INFO  : Disconnected from the channel tcfchan#14.
+20:39:31 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:39:31 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:39:31 INFO  : 'jtag frequency' command is executed.
+20:39:31 INFO  : Context for 'APU' is selected.
+20:39:31 INFO  : System reset is completed.
+20:39:34 INFO  : 'after 3000' command is executed.
+20:39:35 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:39:36 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:39:36 INFO  : Context for 'APU' is selected.
+20:39:36 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:39:36 INFO  : 'configparams force-mem-access 1' command is executed.
+20:39:36 INFO  : Context for 'APU' is selected.
+20:39:36 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:39:37 INFO  : 'ps7_init' command is executed.
+20:39:37 INFO  : 'ps7_post_config' command is executed.
+20:39:37 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:39:37 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:39:37 INFO  : 'configparams force-mem-access 0' command is executed.
+20:39:37 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:39:37 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:39:37 INFO  : 'con' command is executed.
+20:39:37 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:39:37 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:40:58 INFO  : Disconnected from the channel tcfchan#15.
+20:40:59 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:40:59 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:40:59 INFO  : 'jtag frequency' command is executed.
+20:40:59 INFO  : Context for 'APU' is selected.
+20:40:59 INFO  : System reset is completed.
+20:41:02 INFO  : 'after 3000' command is executed.
+20:41:03 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:41:04 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:41:04 INFO  : Context for 'APU' is selected.
+20:41:04 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:41:04 INFO  : 'configparams force-mem-access 1' command is executed.
+20:41:04 INFO  : Context for 'APU' is selected.
+20:41:04 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:41:05 INFO  : 'ps7_init' command is executed.
+20:41:05 INFO  : 'ps7_post_config' command is executed.
+20:41:05 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:41:05 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:41:05 INFO  : 'configparams force-mem-access 0' command is executed.
+20:41:05 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:41:05 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:41:05 INFO  : 'con' command is executed.
+20:41:05 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:41:05 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:41:25 INFO  : Disconnected from the channel tcfchan#16.
+20:41:26 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:41:26 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:41:26 INFO  : 'jtag frequency' command is executed.
+20:41:26 INFO  : Context for 'APU' is selected.
+20:41:26 INFO  : System reset is completed.
+20:41:29 INFO  : 'after 3000' command is executed.
+20:41:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:41:31 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:41:31 INFO  : Context for 'APU' is selected.
+20:41:31 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:41:31 INFO  : 'configparams force-mem-access 1' command is executed.
+20:41:31 INFO  : Context for 'APU' is selected.
+20:41:31 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:41:32 INFO  : 'ps7_init' command is executed.
+20:41:32 INFO  : 'ps7_post_config' command is executed.
+20:41:32 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:41:32 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:41:32 INFO  : 'configparams force-mem-access 0' command is executed.
+20:41:32 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:41:32 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:41:32 INFO  : 'con' command is executed.
+20:41:32 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:41:32 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+20:42:16 INFO  : Disconnected from the channel tcfchan#17.
+20:42:17 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+20:42:18 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+20:42:18 INFO  : 'jtag frequency' command is executed.
+20:42:18 INFO  : Context for 'APU' is selected.
+20:42:18 INFO  : System reset is completed.
+20:42:21 INFO  : 'after 3000' command is executed.
+20:42:21 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+20:42:23 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+20:42:23 INFO  : Context for 'APU' is selected.
+20:42:23 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+20:42:23 INFO  : 'configparams force-mem-access 1' command is executed.
+20:42:23 INFO  : Context for 'APU' is selected.
+20:42:23 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+20:42:23 INFO  : 'ps7_init' command is executed.
+20:42:23 INFO  : 'ps7_post_config' command is executed.
+20:42:23 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:42:23 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+20:42:23 INFO  : 'configparams force-mem-access 0' command is executed.
+20:42:23 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+20:42:23 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+20:42:23 INFO  : 'con' command is executed.
+20:42:23 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+20:42:23 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+21:40:16 INFO  : Disconnected from the channel tcfchan#18.
+21:40:22 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+21:40:36 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+21:41:34 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+21:44:48 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:44:48 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+21:44:48 INFO  : 'jtag frequency' command is executed.
+21:44:48 INFO  : Context for 'APU' is selected.
+21:44:48 INFO  : System reset is completed.
+21:44:51 INFO  : 'after 3000' command is executed.
+21:44:51 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+21:44:53 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+21:44:53 INFO  : Context for 'APU' is selected.
+21:44:53 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+21:44:53 INFO  : 'configparams force-mem-access 1' command is executed.
+21:44:53 INFO  : Context for 'APU' is selected.
+21:44:53 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+21:44:54 INFO  : 'ps7_init' command is executed.
+21:44:54 INFO  : 'ps7_post_config' command is executed.
+21:44:54 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:44:54 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:44:54 INFO  : 'configparams force-mem-access 0' command is executed.
+21:44:54 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:44:54 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:44:54 INFO  : 'con' command is executed.
+21:44:54 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:44:54 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+21:49:54 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+21:50:05 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+21:50:11 INFO  : Disconnected from the channel tcfchan#19.
+21:50:12 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:50:12 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+21:50:12 INFO  : 'jtag frequency' command is executed.
+21:50:12 INFO  : Context for 'APU' is selected.
+21:50:13 INFO  : System reset is completed.
+21:50:16 INFO  : 'after 3000' command is executed.
+21:50:16 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+21:50:17 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+21:50:17 INFO  : Context for 'APU' is selected.
+21:50:17 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+21:50:17 INFO  : 'configparams force-mem-access 1' command is executed.
+21:50:17 INFO  : Context for 'APU' is selected.
+21:50:17 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+21:50:18 INFO  : 'ps7_init' command is executed.
+21:50:18 INFO  : 'ps7_post_config' command is executed.
+21:50:18 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:50:18 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:50:18 INFO  : 'configparams force-mem-access 0' command is executed.
+21:50:18 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:50:18 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:50:18 INFO  : 'con' command is executed.
+21:50:18 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:50:18 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+21:56:48 INFO  : Checking for BSP changes to sync application flags for project 'hello_world'...
+21:57:20 INFO  : Disconnected from the channel tcfchan#20.
+21:57:21 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+21:57:21 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+21:57:21 INFO  : 'jtag frequency' command is executed.
+21:57:21 INFO  : Context for 'APU' is selected.
+21:57:22 INFO  : System reset is completed.
+21:57:25 INFO  : 'after 3000' command is executed.
+21:57:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+21:57:26 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+21:57:26 INFO  : Context for 'APU' is selected.
+21:57:26 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+21:57:26 INFO  : 'configparams force-mem-access 1' command is executed.
+21:57:26 INFO  : Context for 'APU' is selected.
+21:57:26 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+21:57:27 INFO  : 'ps7_init' command is executed.
+21:57:27 INFO  : 'ps7_post_config' command is executed.
+21:57:27 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:57:27 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+21:57:27 INFO  : 'configparams force-mem-access 0' command is executed.
+21:57:27 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+21:57:27 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+21:57:27 INFO  : 'con' command is executed.
+21:57:27 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+21:57:27 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+22:00:49 WARN  : channel "tcfchan#21" closed
+22:03:33 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+22:03:34 INFO  : Jtag cable 'Digilent JTAG-HS1 210512180081' is selected.
+22:03:34 INFO  : 'jtag frequency' command is executed.
+22:03:34 INFO  : Context for 'APU' is selected.
+22:03:34 INFO  : System reset is completed.
+22:03:37 INFO  : 'after 3000' command is executed.
+22:03:37 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}' command is executed.
+22:03:39 INFO  : Device configured successfully with "C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit"
+22:03:39 INFO  : Context for 'APU' is selected.
+22:03:39 INFO  : Hardware design and registers information is loaded from 'C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa'.
+22:03:39 INFO  : 'configparams force-mem-access 1' command is executed.
+22:03:39 INFO  : Context for 'APU' is selected.
+22:03:39 INFO  : Sourcing of 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl' is done.
+22:03:39 INFO  : 'ps7_init' command is executed.
+22:03:39 INFO  : 'ps7_post_config' command is executed.
+22:03:39 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+22:03:39 INFO  : The application 'C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf' is downloaded to processor 'ps7_cortexa9_0'.
+22:03:39 INFO  : 'configparams force-mem-access 0' command is executed.
+22:03:39 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-HS1 210512180081" && level==0 && jtag_device_ctx=="jsn-JTAG-HS1-210512180081-13722093-0"}
+fpga -file C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper05.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/hw/system_wrapper05.xsa -mem-ranges [list {0x40000000 0xbfffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+22:03:39 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+22:03:39 INFO  : 'con' command is executed.
+22:03:39 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+22:03:39 INFO  : Launch script is exported to file 'C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world_system\_ide\scripts\debugger_hello_world-default.tcl'
+22:27:40 INFO  : Disconnected from the channel tcfchan#22.
+22:29:45 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\Administrator\Desktop\1_hello_world\vitis\temp_xsdb_launch_script.tcl
+22:29:48 INFO  : XSCT server has started successfully.
+22:29:48 INFO  : Successfully done setting XSCT server connection channel  
+22:29:48 INFO  : plnx-install-location is set to ''
+22:29:48 INFO  : Successfully done setting workspace for the tool. 
+22:29:51 INFO  : Platform repository initialization has completed.
+22:29:52 INFO  : Registering command handlers for Vitis TCF services
+22:29:56 INFO  : Successfully done query RDI_DATADIR 

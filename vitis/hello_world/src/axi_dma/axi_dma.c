@@ -156,37 +156,45 @@ int axi_dma_start(u32 length)
 }
 
 
-//DMA RX中断处理函数
-//void rx_intr_handler(void *callback)
-//{
-//    u32 irq_status;
-//    int timeout;
-//    XAxiDma *axidma_inst = (XAxiDma *) callback;
-//
-//    irq_status = XAxiDma_IntrGetIrq(axidma_inst, XAXIDMA_DEVICE_TO_DMA);
-//    XAxiDma_IntrAckIrq(axidma_inst, irq_status, XAXIDMA_DEVICE_TO_DMA);
-//
-//    //Rx出错               0x00004000 /**< Error interrupt */
-//    if ((irq_status & XAXIDMA_IRQ_ERROR_MASK)) {
-//        error = 1;
-//        xil_printf("irq_status: 0x%08x\r\n", irq_status);
-//        xil_printf("XAxiDma error\r\n");
-//        XAxiDma_Reset(axidma_inst);
-//        timeout = RESET_TIMEOUT_COUNTER;
-//        while (timeout) {
-//            if (XAxiDma_ResetIsDone(axidma_inst))
-//                break;
-//            timeout -= 1;
-//        }
-//        return;
-//    }
-//    //Rx完成     0x00001000 /**< Completion intr */
-//    if ((irq_status & XAXIDMA_IRQ_IOC_MASK))
-//        rx_done = 1;
-//
-//    //这行不要有啥影响？
-//    //irq_status = XAxiDma_IntrGetIrq(axidma_inst, XAXIDMA_DEVICE_TO_DMA);
-//}
+void check_data (u8* src, u32 length)
+{
+    u16* src16 = (u16*) src;
+    int i = 0;
+    int temp;
+    for (i = 0; i < length/2; i++) {
+        temp = ((int)(src16[i])) *504.975 /4096 - 273.15;
+        xil_printf("Data[%d]: 0x%04x, temp: %d\r\n", i, src16[i], temp);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 //建立DMA中断系统

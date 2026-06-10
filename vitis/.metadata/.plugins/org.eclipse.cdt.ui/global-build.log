@@ -1,6 +1,6 @@
-22:02:12 **** Clean-only build of project system_wrapper ****
-buildplatform.bat 56384 system_wrapper clean 
-XSDB Server Channel: tcfchan#18
+22:31:26 **** Clean-only build of project system_wrapper ****
+buildplatform.bat 53245 system_wrapper clean 
+XSDB Server Channel: tcfchan#2
 Cleaning the zynq_fsbl application.
 rm -rf  sd.o  nand.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  rsa.o  nor.o  qspi.o  ps7_init.o  pcap.o  fsbl_handoff.o zynq
 _fsbl_bsp/ps7_cortexa9_0/lib/libxil.a fsbl.elf *.o
@@ -21,12 +21,3 @@ Failed to do platform clean.
     set arglen [llength $argv]
     set lastind..."
     (file "D:/xilinx/Vitis/2020.2\scripts\vitis\util\buildplatform.tcl" line 11)
-22:02:13 **** Clean-only build of configuration Debug for project hello_world ****
-make clean 
-rm -rf  ./src/sys_intr/sys_intr.o  ./src/axi_dma/axi_dma.o  ./src/helloworld.o ./src/platform.o  ./src/sys_intr/sys_intr.d  ./src/axi_dma/axi_dma.d  ./src/helloworld.d ./src/platform.d  hello_world.elf.size  hello_world.elf
-' '
-22:02:13 **** Clean-only build of configuration Debug for project hello_world_system ****
-make clean 
-rm -rf ./_sds
-rm -rf package
-rm -f system.bif
