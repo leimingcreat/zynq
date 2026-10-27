@@ -34,10 +34,9 @@ localparam [9:0] COMMA_B = 10'b1010000011;  // 对应网上 1100000101
         end else begin
             byte_sel    <= ~byte_sel;
             rx_data_reg <= i_lvds_rx_data;
-            if (byte_sel)
                 // Sender sends low 5 bits first, then high 5 bits.
                 // rx_data_reg holds the low half from previous cycle.
-                rx_10b_word <= {i_lvds_rx_data, rx_data_reg};
+            rx_10b_word <= {rx_data_reg, rx_10b_word[9:5]};
         end
     end
 
@@ -50,8 +49,10 @@ localparam [9:0] COMMA_B = 10'b1010000011;  // 对应网上 1100000101
     always @(posedge i_lvds_parallel_clk or negedge rst_n) begin
         if (!rst_n)
             shift_reg <= 20'd0;
-        else if (byte_sel)
-            shift_reg <= {shift_reg[9:0], rx_10b_word};
+
+
+        else
+            shift_reg <= {i_lvds_rx_data, shift_reg[19:5]};   // 每拍推进 5bit, 记录到达顺序
     end
 
     // ============================================================
@@ -115,10 +116,12 @@ localparam [9:0] COMMA_B = 10'b1010000011;  // 对应网上 1100000101
     reg        dispin;
 
     // Running disparity: dispout of current cycle → dispin of next cycle
+    // 极性必须和 lvds_rx_data 在同一条沿上递进(每字一次)。若每拍都更新,
+    // 每个字的第二拍会用该字自己的输出极性去解码同一个字。
     always @(posedge i_lvds_parallel_clk or negedge rst_n) begin
         if (!rst_n)
             dispin <= 1'b0;
-        else
+        else if (byte_sel)
             dispin <= decode_dispout;
     end
 

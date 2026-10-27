@@ -281,35 +281,59 @@ static u32_t get_IEEE_phy_speed(XEmacPs *xemacpsp, u32_t phy_addr)
 void detect_phy(XEmacPs *xemacpsp)
 {
 	u16_t phy_reg;
+	u16_t phy_id1;
+	u16_t phy_id2;
 	u32_t phy_addr;
 	u32_t emacnum;
+	u32_t phy_count = 0;
 
 	if (xemacpsp->Config.BaseAddress == XPAR_XEMACPS_0_BASEADDR)
 		emacnum = 0;
 	else
 		emacnum = 1;
+
+	xil_printf("MDIO PHY scan start (EMAC%d)...\r\n", emacnum);
+
 	for (phy_addr = 31; phy_addr > 0; phy_addr--) {
 		XEmacPs_PhyRead(xemacpsp, phy_addr, PHY_DETECT_REG,
 							&phy_reg);
 
-		if ((phy_reg != 0xFFFF) &&
-			((phy_reg & PHY_DETECT_MASK) == PHY_DETECT_MASK)) {
-			/* Found a valid PHY address */
-			LWIP_DEBUGF(NETIF_DEBUG, ("XEmacPs detect_phy: PHY detected at address %d.\r\n",
-																	phy_addr));
-			if (emacnum == 0)
-				phymapemac0[phy_addr] = TRUE;
-			else
-				phymapemac1[phy_addr] = TRUE;
+		/* print all responding addresses, even if PHY_DETECT_MASK mismatch */
+		if (phy_reg != 0xFFFF) {
+			xil_printf("  addr %2d: REG1=0x%04x", phy_addr, phy_reg);
 
-			XEmacPs_PhyRead(xemacpsp, phy_addr, PHY_IDENTIFIER_1_REG,
-							&phy_reg);
-			if ((phy_reg != PHY_MARVELL_IDENTIFIER) &&
-				(phy_reg != PHY_TI_IDENTIFIER) &&
-				(phy_reg != PHY_REALTEK_IDENTIFIER)) {
-				xil_printf("WARNING: Not a Marvell or TI or Realtek Ethernet PHY. Please verify the initialization sequence\r\n");
+			if ((phy_reg & PHY_DETECT_MASK) == PHY_DETECT_MASK) {
+				/* read full 32-bit PHY ID (reg 2 + reg 3) */
+				XEmacPs_PhyRead(xemacpsp, phy_addr,
+					PHY_IDENTIFIER_1_REG, &phy_id1);
+				XEmacPs_PhyRead(xemacpsp, phy_addr,
+					PHY_IDENTIFIER_2_REG, &phy_id2);
+				xil_printf(" -> VALID, ID=0x%04x%04x\r\n",
+					phy_id1, phy_id2);
+
+				phy_count++;
+
+				if (emacnum == 0)
+					phymapemac0[phy_addr] = TRUE;
+				else
+					phymapemac1[phy_addr] = TRUE;
+
+				if ((phy_id1 != PHY_MARVELL_IDENTIFIER) &&
+					(phy_id1 != PHY_TI_IDENTIFIER) &&
+					(phy_id1 != PHY_REALTEK_IDENTIFIER)) {
+					xil_printf("  WARNING: Unknown PHY vendor ID=0x%04x\r\n",
+						phy_id1);
+				}
+			} else {
+				xil_printf(" (mask mismatch, skipped)\r\n");
 			}
 		}
+	}
+
+	if (phy_count == 0) {
+		xil_printf("MDIO PHY scan: NO PHY found!\r\n");
+	} else {
+		xil_printf("MDIO PHY scan: found %d PHY(s)\r\n", phy_count);
 	}
 }
 

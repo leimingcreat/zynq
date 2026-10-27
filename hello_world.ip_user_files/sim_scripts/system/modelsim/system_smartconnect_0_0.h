@@ -158,7 +158,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M01_AXI_rresp;
   sc_core::sc_in< bool > M01_AXI_rvalid;
   sc_core::sc_out< bool > M01_AXI_rready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_awaddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awaddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awprot;
   sc_core::sc_out< bool > M02_AXI_awvalid;
   sc_core::sc_in< bool > M02_AXI_awready;
@@ -169,7 +169,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M02_AXI_bresp;
   sc_core::sc_in< bool > M02_AXI_bvalid;
   sc_core::sc_out< bool > M02_AXI_bready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_araddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_araddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_arprot;
   sc_core::sc_out< bool > M02_AXI_arvalid;
   sc_core::sc_in< bool > M02_AXI_arready;
@@ -198,7 +198,7 @@ private:
   sc_signal< bool > m_S00_AXI_arlock_converter_signal;
   xtlm::xaximm_xtlm2pin_t<32,11,1,1,1,1,1,1>* mp_M00_AXI_transactor;
   xtlm::xaximm_xtlm2pin_t<32,10,1,1,1,1,1,1>* mp_M01_AXI_transactor;
-  xtlm::xaximm_xtlm2pin_t<32,1,1,1,1,1,1,1>* mp_M02_AXI_transactor;
+  xtlm::xaximm_xtlm2pin_t<32,3,1,1,1,1,1,1>* mp_M02_AXI_transactor;
 
 };
 #endif // XILINX_SIMULATOR
@@ -294,7 +294,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M01_AXI_rresp;
   sc_core::sc_in< bool > M01_AXI_rvalid;
   sc_core::sc_out< bool > M01_AXI_rready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_awaddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awaddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awprot;
   sc_core::sc_out< bool > M02_AXI_awvalid;
   sc_core::sc_in< bool > M02_AXI_awready;
@@ -305,7 +305,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M02_AXI_bresp;
   sc_core::sc_in< bool > M02_AXI_bvalid;
   sc_core::sc_out< bool > M02_AXI_bready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_araddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_araddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_arprot;
   sc_core::sc_out< bool > M02_AXI_arvalid;
   sc_core::sc_in< bool > M02_AXI_arready;
@@ -334,7 +334,7 @@ private:
   sc_signal< bool > m_S00_AXI_arlock_converter_signal;
   xtlm::xaximm_xtlm2pin_t<32,11,1,1,1,1,1,1>* mp_M00_AXI_transactor;
   xtlm::xaximm_xtlm2pin_t<32,10,1,1,1,1,1,1>* mp_M01_AXI_transactor;
-  xtlm::xaximm_xtlm2pin_t<32,1,1,1,1,1,1,1>* mp_M02_AXI_transactor;
+  xtlm::xaximm_xtlm2pin_t<32,3,1,1,1,1,1,1>* mp_M02_AXI_transactor;
 
 };
 #endif // XM_SYSTEMC
@@ -430,7 +430,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M01_AXI_rresp;
   sc_core::sc_in< bool > M01_AXI_rvalid;
   sc_core::sc_out< bool > M01_AXI_rready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_awaddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awaddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awprot;
   sc_core::sc_out< bool > M02_AXI_awvalid;
   sc_core::sc_in< bool > M02_AXI_awready;
@@ -441,7 +441,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M02_AXI_bresp;
   sc_core::sc_in< bool > M02_AXI_bvalid;
   sc_core::sc_out< bool > M02_AXI_bready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_araddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_araddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_arprot;
   sc_core::sc_out< bool > M02_AXI_arvalid;
   sc_core::sc_in< bool > M02_AXI_arready;
@@ -470,7 +470,7 @@ private:
   sc_signal< bool > m_S00_AXI_arlock_converter_signal;
   xtlm::xaximm_xtlm2pin_t<32,11,1,1,1,1,1,1>* mp_M00_AXI_transactor;
   xtlm::xaximm_xtlm2pin_t<32,10,1,1,1,1,1,1>* mp_M01_AXI_transactor;
-  xtlm::xaximm_xtlm2pin_t<32,1,1,1,1,1,1,1>* mp_M02_AXI_transactor;
+  xtlm::xaximm_xtlm2pin_t<32,3,1,1,1,1,1,1>* mp_M02_AXI_transactor;
 
 };
 #endif // RIVIERA
@@ -570,7 +570,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M01_AXI_rresp;
   sc_core::sc_in< bool > M01_AXI_rvalid;
   sc_core::sc_out< bool > M01_AXI_rready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_awaddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awaddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awprot;
   sc_core::sc_out< bool > M02_AXI_awvalid;
   sc_core::sc_in< bool > M02_AXI_awready;
@@ -581,7 +581,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M02_AXI_bresp;
   sc_core::sc_in< bool > M02_AXI_bvalid;
   sc_core::sc_out< bool > M02_AXI_bready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_araddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_araddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_arprot;
   sc_core::sc_out< bool > M02_AXI_arvalid;
   sc_core::sc_in< bool > M02_AXI_arready;
@@ -610,7 +610,7 @@ private:
   sc_signal< bool > m_S00_AXI_arlock_converter_signal;
   xtlm::xaximm_xtlm2pin_t<32,11,1,1,1,1,1,1>* mp_M00_AXI_transactor;
   xtlm::xaximm_xtlm2pin_t<32,10,1,1,1,1,1,1>* mp_M01_AXI_transactor;
-  xtlm::xaximm_xtlm2pin_t<32,1,1,1,1,1,1,1>* mp_M02_AXI_transactor;
+  xtlm::xaximm_xtlm2pin_t<32,3,1,1,1,1,1,1>* mp_M02_AXI_transactor;
 
   // Transactor stubs
   xtlm::xtlm_aximm_initiator_stub * M00_AXI_transactor_initiator_rd_socket_stub;
@@ -722,7 +722,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M01_AXI_rresp;
   sc_core::sc_in< bool > M01_AXI_rvalid;
   sc_core::sc_out< bool > M01_AXI_rready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_awaddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awaddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_awprot;
   sc_core::sc_out< bool > M02_AXI_awvalid;
   sc_core::sc_in< bool > M02_AXI_awready;
@@ -733,7 +733,7 @@ public:
   sc_core::sc_in< sc_dt::sc_bv<2> > M02_AXI_bresp;
   sc_core::sc_in< bool > M02_AXI_bvalid;
   sc_core::sc_out< bool > M02_AXI_bready;
-  sc_core::sc_out< sc_dt::sc_bv<1> > M02_AXI_araddr;
+  sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_araddr;
   sc_core::sc_out< sc_dt::sc_bv<3> > M02_AXI_arprot;
   sc_core::sc_out< bool > M02_AXI_arvalid;
   sc_core::sc_in< bool > M02_AXI_arready;
@@ -762,7 +762,7 @@ private:
   sc_signal< bool > m_S00_AXI_arlock_converter_signal;
   xtlm::xaximm_xtlm2pin_t<32,11,1,1,1,1,1,1>* mp_M00_AXI_transactor;
   xtlm::xaximm_xtlm2pin_t<32,10,1,1,1,1,1,1>* mp_M01_AXI_transactor;
-  xtlm::xaximm_xtlm2pin_t<32,1,1,1,1,1,1,1>* mp_M02_AXI_transactor;
+  xtlm::xaximm_xtlm2pin_t<32,3,1,1,1,1,1,1>* mp_M02_AXI_transactor;
 
   // Transactor stubs
   xtlm::xtlm_aximm_initiator_stub * M00_AXI_transactor_initiator_rd_socket_stub;

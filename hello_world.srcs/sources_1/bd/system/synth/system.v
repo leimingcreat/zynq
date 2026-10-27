@@ -1,7 +1,7 @@
 //Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-//Date        : Wed Jun 10 19:59:34 2026
+//Date        : Sat Aug 15 22:52:27 2026
 //Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 //Command     : generate_target system.bd
 //Design      : system
@@ -357,7 +357,6 @@ module system
   wire processing_system7_0_M_AXI_GP0_WREADY;
   wire [3:0]processing_system7_0_M_AXI_GP0_WSTRB;
   wire processing_system7_0_M_AXI_GP0_WVALID;
-  wire [0:0]rst_ps7_0_100M_interconnect_aresetn;
   wire [0:0]rst_ps7_0_100M_peripheral_aresetn;
   wire [10:0]smartconnect_0_M00_AXI_ARADDR;
   wire smartconnect_0_M00_AXI_ARREADY;
@@ -426,7 +425,7 @@ module system
   assign PL_LED0 = led_blink_0_led;
   assign processing_system7_0_GPIO_0_TRI_I = EMIO_KEY_tri_i[0];
   system_axi_dma_0_0 axi_dma_0
-       (.axi_resetn(rst_ps7_0_100M_interconnect_aresetn),
+       (.axi_resetn(1'b1),
         .m_axi_s2mm_aclk(processing_system7_0_FCLK_CLK0),
         .m_axi_s2mm_awaddr(axi_dma_0_M_AXI_S2MM_AWADDR),
         .m_axi_s2mm_awburst(axi_dma_0_M_AXI_S2MM_AWBURST),
@@ -511,7 +510,7 @@ module system
   system_axi_stream_tlaster_w_0_0 axi_stream_tlaster_w_0
        (.aclk(processing_system7_0_FCLK_CLK0),
         .araddr(smartconnect_0_M02_AXI_ARADDR),
-        .areset_n(rst_ps7_0_100M_interconnect_aresetn),
+        .areset_n(1'b0),
         .arprot(smartconnect_0_M02_AXI_ARPROT),
         .arready(smartconnect_0_M02_AXI_ARREADY),
         .arvalid(smartconnect_0_M02_AXI_ARVALID),
@@ -641,7 +640,6 @@ module system
        (.aux_reset_in(1'b1),
         .dcm_locked(1'b1),
         .ext_reset_in(processing_system7_0_FCLK_RESET0_N),
-        .interconnect_aresetn(rst_ps7_0_100M_interconnect_aresetn),
         .mb_debug_sys_rst(1'b0),
         .peripheral_aresetn(rst_ps7_0_100M_peripheral_aresetn),
         .slowest_sync_clk(processing_system7_0_FCLK_CLK0));
@@ -737,7 +735,7 @@ module system
         .S00_AXI_wstrb(processing_system7_0_M_AXI_GP0_WSTRB),
         .S00_AXI_wvalid(processing_system7_0_M_AXI_GP0_WVALID),
         .aclk(processing_system7_0_FCLK_CLK0),
-        .aresetn(rst_ps7_0_100M_interconnect_aresetn));
+        .aresetn(1'b1));
   system_stream_tlaster_0_0 stream_tlaster_0
        (.clk(processing_system7_0_FCLK_CLK0),
         .count(axi_stream_tlaster_w_0_count_count_o),
@@ -809,7 +807,7 @@ module system
         .m_axis_tvalid(xadc_wiz_0_M_AXIS_TVALID),
         .s_axi_aclk(processing_system7_0_FCLK_CLK0),
         .s_axi_araddr(smartconnect_0_M00_AXI_ARADDR),
-        .s_axi_aresetn(rst_ps7_0_100M_interconnect_aresetn),
+        .s_axi_aresetn(1'b0),
         .s_axi_arready(smartconnect_0_M00_AXI_ARREADY),
         .s_axi_arvalid(smartconnect_0_M00_AXI_ARVALID),
         .s_axi_awaddr(smartconnect_0_M00_AXI_AWADDR),

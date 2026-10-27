@@ -1,7 +1,7 @@
 Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-| Date             : Wed Jun 10 20:05:25 2026
+| Date             : Thu Jun 11 21:50:22 2026
 | Host             : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 | Command          : report_power -file system_wrapper_power_routed.rpt -pb system_wrapper_power_summary_routed.pb -rpx system_wrapper_power_routed.rpx
 | Design           : system_wrapper
@@ -158,11 +158,11 @@ Table of Contents
 |   dbg_hub                |     0.003 |
 |     inst                 |     0.003 |
 |       BSCANID.u_xsdbm_id |     0.003 |
-|   system_i               |     1.449 |
+|   system_i               |     1.450 |
 |     axi_dma_0            |     0.006 |
 |       U0                 |     0.006 |
-|     processing_system7_0 |     1.402 |
-|       inst               |     1.402 |
+|     processing_system7_0 |     1.403 |
+|       inst               |     1.403 |
 |     smartconnect_0       |     0.005 |
 |       inst               |     0.005 |
 |     system_ila_0         |     0.030 |

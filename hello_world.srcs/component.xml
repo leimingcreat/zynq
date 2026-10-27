@@ -49,12 +49,15 @@
           <spirit:localName>xilinx_anylanguagesynthesis_xilinx_com_ip_axi_protocol_converter_2_1__ref_view_fileset</spirit:localName>
         </spirit:fileSetRef>
         <spirit:fileSetRef>
+          <spirit:localName>xilinx_anylanguagesynthesis_xilinx_com_ip_clk_wiz_6_0__ref_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:fileSetRef>
           <spirit:localName>xilinx_anylanguagesynthesis_view_fileset</spirit:localName>
         </spirit:fileSetRef>
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>c8c99116</spirit:value>
+            <spirit:value>b6f73e34</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -83,12 +86,15 @@
           <spirit:localName>xilinx_anylanguagebehavioralsimulation_xilinx_com_ip_axi_protocol_converter_2_1__ref_view_fileset</spirit:localName>
         </spirit:fileSetRef>
         <spirit:fileSetRef>
+          <spirit:localName>xilinx_anylanguagebehavioralsimulation_xilinx_com_ip_clk_wiz_6_0__ref_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:fileSetRef>
           <spirit:localName>xilinx_anylanguagebehavioralsimulation_view_fileset</spirit:localName>
         </spirit:fileSetRef>
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>dd54c189</spirit:value>
+            <spirit:value>39e11cd4</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -116,12 +122,15 @@
           <spirit:localName>xilinx_implementation_xilinx_com_ip_axi_protocol_converter_2_1__ref_view_fileset</spirit:localName>
         </spirit:fileSetRef>
         <spirit:fileSetRef>
+          <spirit:localName>xilinx_implementation_xilinx_com_ip_clk_wiz_6_0__ref_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:fileSetRef>
           <spirit:localName>xilinx_implementation_view_fileset</spirit:localName>
         </spirit:fileSetRef>
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>97d0cafa</spirit:value>
+            <spirit:value>d8b8ea8a</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -1068,7 +1077,7 @@
       <spirit:file>
         <spirit:name>sources_1/bd/system/hdl/system_wrapper.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_e39cba26</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_e970e697</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -1126,6 +1135,16 @@
       <spirit:vendorExtensions>
         <xilinx:subCoreRef>
           <xilinx:componentRef xilinx:vendor="xilinx.com" xilinx:library="ip" xilinx:name="axi_protocol_converter" xilinx:version="2.1">
+            <xilinx:mode xilinx:name="create_mode"/>
+          </xilinx:componentRef>
+        </xilinx:subCoreRef>
+      </spirit:vendorExtensions>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_anylanguagesynthesis_xilinx_com_ip_clk_wiz_6_0__ref_view_fileset</spirit:name>
+      <spirit:vendorExtensions>
+        <xilinx:subCoreRef>
+          <xilinx:componentRef xilinx:vendor="xilinx.com" xilinx:library="ip" xilinx:name="clk_wiz" xilinx:version="6.0">
             <xilinx:mode xilinx:name="create_mode"/>
           </xilinx:componentRef>
         </xilinx:subCoreRef>
@@ -1610,6 +1629,16 @@
       </spirit:vendorExtensions>
     </spirit:fileSet>
     <spirit:fileSet>
+      <spirit:name>xilinx_anylanguagebehavioralsimulation_xilinx_com_ip_clk_wiz_6_0__ref_view_fileset</spirit:name>
+      <spirit:vendorExtensions>
+        <xilinx:subCoreRef>
+          <xilinx:componentRef xilinx:vendor="xilinx.com" xilinx:library="ip" xilinx:name="clk_wiz" xilinx:version="6.0">
+            <xilinx:mode xilinx:name="create_mode"/>
+          </xilinx:componentRef>
+        </xilinx:subCoreRef>
+      </spirit:vendorExtensions>
+    </spirit:fileSet>
+    <spirit:fileSet>
       <spirit:name>xilinx_implementation_view_fileset</spirit:name>
       <spirit:file>
         <spirit:name>sources_1/bd/system/ip/system_smartconnect_0_0/bd_0/synth/bd_919a.v</spirit:name>
@@ -1690,6 +1719,16 @@
       </spirit:vendorExtensions>
     </spirit:fileSet>
     <spirit:fileSet>
+      <spirit:name>xilinx_implementation_xilinx_com_ip_clk_wiz_6_0__ref_view_fileset</spirit:name>
+      <spirit:vendorExtensions>
+        <xilinx:subCoreRef>
+          <xilinx:componentRef xilinx:vendor="xilinx.com" xilinx:library="ip" xilinx:name="clk_wiz" xilinx:version="6.0">
+            <xilinx:mode xilinx:name="create_mode"/>
+          </xilinx:componentRef>
+        </xilinx:subCoreRef>
+      </spirit:vendorExtensions>
+    </spirit:fileSet>
+    <spirit:fileSet>
       <spirit:name>xilinx_xpgui_view_fileset</spirit:name>
       <spirit:file>
         <spirit:name>xgui/system_wrapper_v1_0.tcl</spirit:name>
@@ -1722,13 +1761,46 @@
         <xilinx:xpmLibrary>XPM_MEMORY</xilinx:xpmLibrary>
       </xilinx:xpmLibraries>
       <xilinx:coreRevision>1</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-06-07T07:11:12Z</xilinx:coreCreationDateTime>
+      <xilinx:coreCreationDateTime>2026-08-16T03:30:37Z</xilinx:coreCreationDateTime>
+      <xilinx:tags>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2fbe905c_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7df5d47f_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@19ca0daa_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@303b9b75_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2d896d70_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@61635ec3_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@617db088_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@26fed1e7_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@697e0d84_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@30b1edb6_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7bafba8e_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@43348f01_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d132223_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2ce388e_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72dbb859_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@e41fa31_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@643deabe_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@c74268d_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71335b93_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@52cae97f_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@35b576b1_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@c9a3b1f_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5877daed_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6bf6fa06_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@30a5ff3_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@413cfad4_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@56f94f80_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3c22eed9_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@116f2d89_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@36dd5fe2_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5a99abcb_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs</xilinx:tag>
+      </xilinx:tags>
     </xilinx:coreExtensions>
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2020.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="7e7d9394"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="2230ad6f"/>
-      <xilinx:checksum xilinx:scope="ports" xilinx:value="38821aa3"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="56fdcab7"/>
+      <xilinx:checksum xilinx:scope="ports" xilinx:value="ea0df75f"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="f2193934"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>

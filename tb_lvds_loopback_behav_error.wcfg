@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_lvds_loopback_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_lvds_loopback" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="86030001fs"></ZoomEndTime>
+      <Cursor1Time time="4000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="188"></NameColumnWidth>
+      <ValueColumnWidth column_width="100"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="23" />
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/data_in_from_pins_p" type="array">
+      <obj_property name="ElementShortName">data_in_from_pins_p[0:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_from_pins_p[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/data_in_from_pins_n" type="array">
+      <obj_property name="ElementShortName">data_in_from_pins_n[0:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_from_pins_n[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/data_in_to_device" type="array">
+      <obj_property name="ElementShortName">data_in_to_device[4:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_to_device[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/bitslip" type="array">
+      <obj_property name="ElementShortName">bitslip[0:0]</obj_property>
+      <obj_property name="ObjectShortName">bitslip[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_in_p" type="logic">
+      <obj_property name="ElementShortName">clk_in_p</obj_property>
+      <obj_property name="ObjectShortName">clk_in_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_in_n" type="logic">
+      <obj_property name="ElementShortName">clk_in_n</obj_property>
+      <obj_property name="ObjectShortName">clk_in_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_div_out" type="logic">
+      <obj_property name="ElementShortName">clk_div_out</obj_property>
+      <obj_property name="ObjectShortName">clk_div_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_reset" type="logic">
+      <obj_property name="ElementShortName">clk_reset</obj_property>
+      <obj_property name="ObjectShortName">clk_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/io_reset" type="logic">
+      <obj_property name="ElementShortName">io_reset</obj_property>
+      <obj_property name="ObjectShortName">io_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clock_enable" type="logic">
+      <obj_property name="ElementShortName">clock_enable</obj_property>
+      <obj_property name="ObjectShortName">clock_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/data_in_from_pins_int" type="array">
+      <obj_property name="ElementShortName">data_in_from_pins_int[0:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_from_pins_int[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/data_in_from_pins_delay" type="array">
+      <obj_property name="ElementShortName">data_in_from_pins_delay[0:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_from_pins_delay[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/iserdes_q" type="array">
+      <obj_property name="ElementShortName">iserdes_q[0:13][0:0]</obj_property>
+      <obj_property name="ObjectShortName">iserdes_q[0:13][0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/\pins[0].cascade_shift " type="logic">
+      <obj_property name="ElementShortName">\pins[0].cascade_shift </obj_property>
+      <obj_property name="ObjectShortName">\pins[0].cascade_shift </obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/\pins[0].icascade1 " type="array">
+      <obj_property name="ElementShortName">\pins[0].icascade1 [0:0]</obj_property>
+      <obj_property name="ObjectShortName">\pins[0].icascade1 [0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/\pins[0].icascade2 " type="array">
+      <obj_property name="ElementShortName">\pins[0].icascade2 [0:0]</obj_property>
+      <obj_property name="ObjectShortName">\pins[0].icascade2 [0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/\pins[0].clk_in_int_inv " type="logic">
+      <obj_property name="ElementShortName">\pins[0].clk_in_int_inv </obj_property>
+      <obj_property name="ObjectShortName">\pins[0].clk_in_int_inv </obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_in_int" type="logic">
+      <obj_property name="ElementShortName">clk_in_int</obj_property>
+      <obj_property name="ObjectShortName">clk_in_int</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_in_int_buf" type="logic">
+      <obj_property name="ElementShortName">clk_in_int_buf</obj_property>
+      <obj_property name="ObjectShortName">clk_in_int_buf</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/clk_div" type="logic">
+      <obj_property name="ElementShortName">clk_div</obj_property>
+      <obj_property name="ObjectShortName">clk_div</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/SYS_W" type="array">
+      <obj_property name="ElementShortName">SYS_W[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SYS_W[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/DEV_W" type="array">
+      <obj_property name="ElementShortName">DEV_W[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DEV_W[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/u_lvds_rx/inst/num_serial_bits" type="array">
+      <obj_property name="ElementShortName">num_serial_bits[31:0]</obj_property>
+      <obj_property name="ObjectShortName">num_serial_bits[31:0]</obj_property>
+   </wvobject>
+</wave_config>

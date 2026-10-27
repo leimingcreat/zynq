@@ -1,0 +1,92 @@
+*.pyc
+*.map
+*.dblite
+*.elf
+*.bin
+*.fbin
+*.hex
+*.axf
+*.pdb
+*.idb
+*.ilk
+*.old
+*~
+*.o
+*.obj
+*.out
+*.bak
+*.dep
+*.lst
+*.lib
+*.i
+*.d
+.DS_Stor*
+.config 3
+.config 4
+.config 5
+*.uimg
+GPATH
+GRTAGS
+GTAGS
+.vscode
+JLinkLog.txt
+JLinkSettings.ini
+DebugConfig/
+RTE/
+settings/
+*.uvguix*
+rtconfig.h
+build/自动编译脚本.md
+.deep-copilot/
+*.log
+
+# ==================== Xilinx Vivado ====================
+# 工程级生成目录（cache / 综合实现结果 / 仿真 / IP 输出）
+.Xil/
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.ip_user_files/
+*.gen/
+*.srcs/**/bd/*/synth/
+*.srcs/**/bd/*/ip/*/bd_0/
+*.srcs/**/ip/*/hdl/
+# 运行日志与临时文件
+*.jou
+*.str
+*.dmp
+*.dcp
+*.bit
+*.rpt
+*.pb
+*.wdb
+*.ltx
+*.hwdef
+usage_statistics_webtalk.*
+webtalk.jou
+webtalk.log
+# 导出的硬件平台文件（需随仓库分发时删除下一行）
+*.xsa
+
+# ==================== Xilinx Vitis ====================
+# IDE 元数据与工作区缓存
+.analytics/
+.analytics.*
+.metadata/
+RemoteSystemsTempFiles/
+_ide/
+logs/
+.log/
+# 构建产物
+Debug/
+Release/
+*.su
+*.pdi
+# 平台工程自动生成的 BSP / FSBL / 导出内容
+vitis/**/bsp/
+vitis/**/zynq_fsbl/
+vitis/**/export/
+vitis/**/hw/
+vitis/**/tempdsa/
+vitis/**/resources/

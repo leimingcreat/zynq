@@ -1004,12 +1004,6 @@
       }
     },
     "interface_nets": {
-      "Conn2": {
-        "interface_ports": [
-          "SLOT_2_AXI",
-          "g_inst/slot_2_axi"
-        ]
-      },
       "Conn": {
         "interface_ports": [
           "SLOT_0_AXI",
@@ -1020,6 +1014,12 @@
         "interface_ports": [
           "SLOT_1_AXIS",
           "g_inst/slot_1_axis"
+        ]
+      },
+      "Conn2": {
+        "interface_ports": [
+          "SLOT_2_AXI",
+          "g_inst/slot_2_axi"
         ]
       }
     },

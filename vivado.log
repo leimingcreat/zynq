@@ -2,311 +2,1212 @@
 # Vivado v2020.2 (64-bit)
 # SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
 # IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
-# Start of session at: Wed Jun 10 19:48:18 2026
-# Process ID: 22276
+# Start of session at: Tue Oct 20 21:04:24 2026
+# Process ID: 24492
 # Current directory: C:/Users/Administrator/Desktop/1_hello_world
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7420 C:\Users\Administrator\Desktop\1_hello_world\hello_world.xpr
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13816 C:\Users\Administrator\Desktop\1_hello_world\hello_world.xpr
 # Log file: C:/Users/Administrator/Desktop/1_hello_world/vivado.log
 # Journal file: C:/Users/Administrator/Desktop/1_hello_world\vivado.jou
 #-----------------------------------------------------------
 start_gui
 open_project C:/Users/Administrator/Desktop/1_hello_world/hello_world.xpr
+CRITICAL WARNING: [Project 1-19] Could not find the file 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/data_gen.v'.
 CRITICAL WARNING: [Project 1-19] Could not find the file 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/Desktop/axi_stream_tvalid_wrapper.v'.
 Scanning sources...
 Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Administrator/Desktop/1_hello_world/hello_world.ip_user_files/ip'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/xilinx/Vivado/2020.2/data/ip'.
-open_project: Time (s): cpu = 00:00:19 ; elapsed = 00:00:13 . Memory (MB): peak = 1121.488 ; gain = 0.000
+open_project: Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1115.492 ; gain = 10.301
 update_compile_order -fileset sources_1
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-open_bd_design {C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/system.bd}
-Reading block design file <C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/system.bd>...
-Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
-Adding component instance block -- xilinx.com:ip:axi_dma:7.1 - axi_dma_0
-Adding component instance block -- xilinx.com:ip:xadc_wiz:3.3 - xadc_wiz_0
-Adding component instance block -- xilinx.com:module_ref:led_blink:1.0 - led_blink_0
-Adding component instance block -- xilinx.com:ip:smartconnect:1.0 - smartconnect_0
-Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps7_0_100M
-Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - xlconcat_0
-Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - axi_mem_intercon
-Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
-Adding component instance block -- xilinx.com:ip:system_ila:1.1 - system_ila_0
-Adding component instance block -- xilinx.com:module_ref:stream_tlaster:1.0 - stream_tlaster_0
-Adding component instance block -- xilinx.com:module_ref:axi_stream_tlaster_wrapper:1.0 - axi_stream_tlaster_w_0
-Successfully read diagram <system> from block design file <C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/system.bd>
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-update_module_reference system_stream_tlaster_0_0
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-ERROR: [IP_Flow 19-259] [HDL Parser] Failed analyze operation while parsing HDL.
-ERROR: [IP_Flow 19-258] [HDL Parser] Error parsing HDL file 'c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v'.
-WARNING: [IP_Flow 19-378] There are no ports found from top-level file 'c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v'.
-ERROR: [IP_Flow 19-4668] Failed to infer definition from module 'stream_tlaster'.
-ERROR: [Common 17-39] 'update_module_reference' failed due to earlier errors.
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-update_module_reference system_stream_tlaster_0_0
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-ERROR: [IP_Flow 19-259] [HDL Parser] Failed analyze operation while parsing HDL.
-ERROR: [IP_Flow 19-258] [HDL Parser] Error parsing HDL file 'c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v'.
-WARNING: [IP_Flow 19-378] There are no ports found from top-level file 'c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v'.
-ERROR: [IP_Flow 19-4668] Failed to infer definition from module 'stream_tlaster'.
-ERROR: [Common 17-39] 'update_module_reference' failed due to earlier errors.
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "b". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near ",". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-CRITICAL WARNING: [HDL 9-806] Syntax error near "}". [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/stream_tlaster.v:78]
-update_module_reference system_stream_tlaster_0_0
-INFO: [IP_Flow 19-1976] HDL Parser: Replacing 'IDLE' by 0 for port or parameter 'state'
-INFO: [IP_Flow 19-5107] Inferred bus interface 'm_axis' of definition 'xilinx.com:interface:axis:1.0' (from Xilinx Repository).
-INFO: [IP_Flow 19-5107] Inferred bus interface 's_axis' of definition 'xilinx.com:interface:axis:1.0' (from Xilinx Repository).
-INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
-INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_BUSIF' with value 'm_axis'.
-INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1704] No user IP repositories specified
-Upgrading 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/system.bd'
-INFO: [IP_Flow 19-1972] Upgraded system_stream_tlaster_0_0 from stream_tlaster_v1_0 1.0 to stream_tlaster_v1_0 1.0
-Wrote  : <C:\Users\Administrator\Desktop\1_hello_world\hello_world.srcs\sources_1\bd\system\system.bd> 
-Wrote  : <C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ui/bd_c954508f.ui> 
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 12
-WARNING: [BD 41-1781] Updates have been made to one or more nets/interface connections marked for debug.
-Debug nets, which are already connected to any ILA IP core in the block-design, will be automatically available for debug in Hardware Manager.
-For unconnected Debug nets, please open synthesized design and use 'Set Up Debug' wizard to insert, modify or delete Debug Cores. 
-WARNING: [BD 41-702] Propagation TCL tries to overwrite USER strength parameter C_M_AXI_S2MM_DATA_WIDTH(64) on '/axi_dma_0' with propagated value(32). Command ignored
-WARNING: [BD 41-702] Propagation TCL tries to overwrite USER strength parameter C_M_AXI_S2MM_DATA_WIDTH(64) on '/axi_dma_0' with propagated value(32). Command ignored
-WARNING: [BD 41-702] Propagation TCL tries to overwrite USER strength parameter C_M_AXI_S2MM_DATA_WIDTH(64) on '/axi_dma_0' with propagated value(32). Command ignored
-WARNING: [BD 41-702] Propagation TCL tries to overwrite USER strength parameter C_M_AXI_S2MM_DATA_WIDTH(64) on '/axi_dma_0' with propagated value(32). Command ignored
-WARNING: [BD 41-702] Propagation TCL tries to overwrite USER strength parameter C_M_AXI_S2MM_DATA_WIDTH(64) on '/axi_dma_0' with propagated value(32). Command ignored
-WARNING: [xilinx.com:ip:smartconnect:1.0-1] system_smartconnect_0_0: IP system_smartconnect_0_0 is configured in Low area mode as all propagated traffic is low-bandwidth (AXI4LITE). One of the SIs has property HAS_BURST == 1. This will be ignored. If wrap transactions are required then turn off Low area mode using ADVANCED_PROPERTIES. Execute following: set_property CONFIG.ADVANCED_PROPERTIES {__experimental_features__ {disable_low_area_mode 1}} [get_bd_cells /system_smartconnect_0_0]
-WARNING: [BD 41-702] Propagation TCL tries to overwrite USER strength parameter C_M_AXI_S2MM_DATA_WIDTH(64) on '/axi_dma_0' with propagated value(32). Command ignored
-Wrote  : <C:\Users\Administrator\Desktop\1_hello_world\hello_world.srcs\sources_1\bd\system\system.bd> 
-Wrote  : <C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ui/bd_c954508f.ui> 
-VHDL Output written to : C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/synth/system.v
-VHDL Output written to : C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/sim/system.v
-VHDL Output written to : C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/hdl/system_wrapper.v
-INFO: [BD 41-1029] Generation completed for the IP Integrator block stream_tlaster_0 .
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_nodes/s00_ar_node/s_sc_payld'(146) to pin: '/s00_nodes/S_SC_AR_payld'(142) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_nodes/s00_aw_node/s_sc_payld'(146) to pin: '/s00_nodes/S_SC_AW_payld'(142) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_nodes/m00_r_node/s_sc_payld'(55) to pin: '/m00_nodes/S_SC_R_payld'(53) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_nodes/m00_b_node/s_sc_payld'(9) to pin: '/m00_nodes/S_SC_B_payld'(7) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_nodes/m01_r_node/s_sc_payld'(55) to pin: '/m01_nodes/S_SC_R_payld'(53) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_nodes/m01_b_node/s_sc_payld'(9) to pin: '/m01_nodes/S_SC_B_payld'(7) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_nodes/m02_r_node/s_sc_payld'(55) to pin: '/m02_nodes/S_SC_R_payld'(53) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_nodes/m02_b_node/s_sc_payld'(9) to pin: '/m02_nodes/S_SC_B_payld'(7) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_axi2sc/s_sc_r_payld'(53) to pin: '/s00_nodes/M_SC_R_payld'(55) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_axi2sc/s_sc_b_payld'(7) to pin: '/s00_nodes/M_SC_B_payld'(9) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_sc2axi/s_sc_ar_payld'(142) to pin: '/m00_nodes/M_SC_AR_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_sc2axi/s_sc_aw_payld'(142) to pin: '/m00_nodes/M_SC_AW_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_sc2axi/s_sc_ar_payld'(142) to pin: '/m01_nodes/M_SC_AR_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_sc2axi/s_sc_aw_payld'(142) to pin: '/m01_nodes/M_SC_AW_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_sc2axi/s_sc_ar_payld'(142) to pin: '/m02_nodes/M_SC_AR_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_sc2axi/s_sc_aw_payld'(142) to pin: '/m02_nodes/M_SC_AW_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_nodes/s00_ar_node/s_sc_payld'(146) to pin: '/s00_nodes/S_SC_AR_payld'(142) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_nodes/s00_aw_node/s_sc_payld'(146) to pin: '/s00_nodes/S_SC_AW_payld'(142) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_nodes/m00_r_node/s_sc_payld'(55) to pin: '/m00_nodes/S_SC_R_payld'(53) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_nodes/m00_b_node/s_sc_payld'(9) to pin: '/m00_nodes/S_SC_B_payld'(7) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_nodes/m01_r_node/s_sc_payld'(55) to pin: '/m01_nodes/S_SC_R_payld'(53) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_nodes/m01_b_node/s_sc_payld'(9) to pin: '/m01_nodes/S_SC_B_payld'(7) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_nodes/m02_r_node/s_sc_payld'(55) to pin: '/m02_nodes/S_SC_R_payld'(53) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_nodes/m02_b_node/s_sc_payld'(9) to pin: '/m02_nodes/S_SC_B_payld'(7) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_axi2sc/s_sc_r_payld'(53) to pin: '/s00_nodes/M_SC_R_payld'(55) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/s00_axi2sc/s_sc_b_payld'(7) to pin: '/s00_nodes/M_SC_B_payld'(9) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_sc2axi/s_sc_ar_payld'(142) to pin: '/m00_nodes/M_SC_AR_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m00_sc2axi/s_sc_aw_payld'(142) to pin: '/m00_nodes/M_SC_AW_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_sc2axi/s_sc_ar_payld'(142) to pin: '/m01_nodes/M_SC_AR_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m01_sc2axi/s_sc_aw_payld'(142) to pin: '/m01_nodes/M_SC_AW_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_sc2axi/s_sc_ar_payld'(142) to pin: '/m02_nodes/M_SC_AR_payld'(146) - Only lower order bits will be connected.
-WARNING: [BD 41-2384] Width mismatch when connecting pin: '/m02_sc2axi/s_sc_aw_payld'(142) to pin: '/m02_nodes/M_SC_AW_payld'(146) - Only lower order bits will be connected.
-Exporting to file c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_smartconnect_0_0/bd_0/hw_handoff/system_smartconnect_0_0.hwh
-Generated Block Design Tcl file c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_smartconnect_0_0/bd_0/hw_handoff/system_smartconnect_0_0_bd.tcl
-Generated Hardware Definition File c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_smartconnect_0_0/bd_0/synth/system_smartconnect_0_0.hwdef
-INFO: [BD 41-1029] Generation completed for the IP Integrator block smartconnect_0 .
-Exporting to file c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_system_ila_0_0/bd_0/hw_handoff/system_system_ila_0_0.hwh
-Generated Block Design Tcl file c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_system_ila_0_0/bd_0/hw_handoff/system_system_ila_0_0_bd.tcl
-Generated Hardware Definition File c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_system_ila_0_0/bd_0/synth/system_system_ila_0_0.hwdef
-INFO: [BD 41-1029] Generation completed for the IP Integrator block system_ila_0 .
-WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_auto_pc_0/system_auto_pc_0_ooc.xdc'
-INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_mem_intercon/s00_couplers/auto_pc .
-Exporting to file C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/hw_handoff/system.hwh
-Generated Block Design Tcl file C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/hw_handoff/system_bd.tcl
-Generated Hardware Definition File C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/synth/system.hwdef
-INFO: [IP_Flow 19-7066] Running IP cache check for IP system_auto_pc_0
-INFO: [IP_Flow 19-7066] Running IP cache check for IP system_smartconnect_0_0
-INFO: [IP_Flow 19-7066] Running IP cache check for IP system_system_ila_0_0
-INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP system_auto_pc_0, cache-ID = fedae06fc45f0e0f; cache size = 70.595 MB.
-INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP system_smartconnect_0_0, cache-ID = 46ea7e0036c6e772; cache size = 70.595 MB.
-[Wed Jun 10 19:59:59 2026] Launched system_system_ila_0_0_synth_1, system_stream_tlaster_0_0_synth_1, synth_1...
-Run output will be captured here:
-system_system_ila_0_0_synth_1: C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/system_system_ila_0_0_synth_1/runme.log
-system_stream_tlaster_0_0_synth_1: C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/system_stream_tlaster_0_0_synth_1/runme.log
-synth_1: C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/synth_1/runme.log
-[Wed Jun 10 19:59:59 2026] Launched impl_1...
-Run output will be captured here: C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/runme.log
-launch_runs: Time (s): cpu = 00:00:43 ; elapsed = 00:00:55 . Memory (MB): peak = 1746.699 ; gain = 370.852
-open_hw_manager
-write_hw_platform -fixed -include_bit -force -file C:/Users/Administrator/Desktop/1_hello_world/system_wrapper05.xsa
-INFO: [Vivado 12-4895] Creating Hardware Platform: C:/Users/Administrator/Desktop/1_hello_world/system_wrapper05.xsa ...
-INFO: [Hsi 55-2053] elapsed time for repository (D:/xilinx/Vivado/2020.2/data\embeddedsw) loading 0 seconds
-INFO: [Vivado 12-12467] The Hardware Platform can be used for Hardware
-INFO: [Vivado 12-4896] Successfully created Hardware Platform: C:/Users/Administrator/Desktop/1_hello_world/system_wrapper05.xsa
-write_hw_platform: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1944.574 ; gain = 175.930
-connect_hw_server -allow_non_jtag
-INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
-INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
-INFO: [Labtools 27-3417] Launching cs_server...
-INFO: [Labtools 27-2221] Launch Output:
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_selectio_wiz
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:91]
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int_buf, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:95]
+INFO: [VRFC 10-2458] undeclared symbol clk_div, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:104]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_selectio_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/decode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/encode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_rx_decode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_decode_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_encode_fifo
+WARNING: [VRFC 10-3380] identifier 'full' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v:52]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lvds_loopback
+WARNING: [VRFC 10-3380] identifier 'rx_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:179]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:188]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:189]
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.encode_8b10b
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_sync_stag...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_a...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_p...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_CONV_VER(...
+Compiling module fifo_generator_v13_2_5.fifo_generator_vlog_beh(C_DATA_C...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.lvds_tx_encode_fifo
+Compiling module unisims_ver.OBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_OQ="SDR",DAT...
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_TQ="SDR",TRI...
+Compiling module xil_defaultlib.lvds_tx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_tx
+Compiling module unisims_ver.IBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.BUFIO
+Compiling module unisims_ver.BUFR(BUFR_DIVIDE="5")
+Compiling module unisims_ver.ISERDESE2(DATA_RATE="SDR",DATA_W...
+Compiling module xil_defaultlib.lvds_rx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_rx
+Compiling module xil_defaultlib.decode_8b10b
+Compiling module xil_defaultlib.lvds_rx_decode_fifo
+Compiling module xil_defaultlib.tb_lvds_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_lvds_loopback_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:12 . Memory (MB): peak = 1181.496 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '12' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_lvds_loopback_behav -key {Behavioral:sim_1:Functional:tb_lvds_loopback} -tclbatch {tb_lvds_loopback.tcl} -protoinst "protoinst_files/bd_919a.protoinst" -protoinst "protoinst_files/bd_d5b8.protoinst" -protoinst "protoinst_files/system.protoinst" -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
 
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
 
-******** Xilinx cs_server v2020.2
-  ****** Build date   : Nov 04 2020-05:02:56
-    **** Build number : 2020.2.1604437376
-      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
 
+Time resolution is 1 ps
+source tb_lvds_loopback.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_lvds_loopback_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:14 ; elapsed = 00:00:23 . Memory (MB): peak = 1203.203 ; gain = 21.707
+run all
+[TXW] t=68425.000ns 装载新字 enc=0101111100(17c)  先发low5=11100 后发high5=01011
+[TXW] t=68525.000ns 装载新字 enc=1101000110(346)  先发low5=00110 后发high5=11010
+[TXW] t=68625.000ns 装载新字 enc=1101010001(351)  先发low5=10001 后发high5=11010
+[TXW] t=68725.000ns 装载新字 enc=1101010010(352)  先发low5=10010 后发high5=11010
+[TXW] t=68825.000ns 装载新字 enc=0010100011(0a3)  先发low5=00011 后发high5=00101
+[TXW] t=68925.000ns 装载新字 enc=0010101011(0ab)  先发low5=01011 后发high5=00101
+[TXW] t=69025.000ns 装载新字 enc=1101100101(365)  先发low5=00101 后发high5=11011
+[TXW] t=69125.000ns 装载新字 enc=0010100110(0a6)  先发low5=00110 后发high5=00101
+[TXW] t=69225.000ns 装载新字 enc=1101000111(347)  先发low5=00111 后发high5=11010
+[TXW] t=69325.000ns 装载新字 enc=1101011000(358)  先发low5=11000 后发high5=11010
+[TXW] t=69425.000ns 装载新字 enc=0010101001(0a9)  先发low5=01001 后发high5=00101
+[TXW] t=69525.000ns 装载新字 enc=1101101010(36a)  先发low5=01010 后发high5=11011
+[TXW] t=69625.000ns 装载新字 enc=0010001011(08b)  先发low5=01011 后发high5=00100
+[TXW] t=69725.000ns 装载新字 enc=1101101100(36c)  先发low5=01100 后发high5=11011
+[TXW] t=69825.000ns 装载新字 enc=0010001101(08d)  先发low5=01101 后发high5=00100
+[TXW] t=69925.000ns 装载新字 enc=1101001110(34e)  先发low5=01110 后发high5=11010
+[TXW] t=70025.000ns 装载新字 enc=1101000101(345)  先发low5=00101 后发high5=11010
+[TXW] t=70125.000ns 装载新字 enc=1101001001(349)  先发low5=01001 后发high5=11010
+[TXW] t=70225.000ns 装载新字 enc=0010110001(0b1)  先发low5=10001 后发high5=00101
+[TXW] t=70325.000ns 装载新字 enc=1101110010(372)  先发low5=10010 后发high5=11011
+[TXW] t=70425.000ns 装载新字 enc=0010010011(093)  先发low5=10011 后发high5=00100
+[TXW] t=70525.000ns 装载新字 enc=1101110100(374)  先发low5=10100 后发high5=11011
+[TXW] t=70625.000ns 装载新字 enc=0010010101(095)  先发low5=10101 后发high5=00100
+[TXW] t=70725.000ns 装载新字 enc=1101010110(356)  先发low5=10110 后发high5=11010
+[TXW] t=70825.000ns 装载新字 enc=1101101000(368)  先发low5=01000 后发high5=11011
+[TXW] t=70925.000ns 装载新字 enc=1101001100(34c)  先发low5=01100 后发high5=11010
+[TXW] t=71025.000ns 装载新字 enc=0010011001(099)  先发low5=11001 后发high5=00100
+[TXW] t=71125.000ns 装载新字 enc=1101011010(35a)  先发low5=11010 后发high5=11010
+[TXW] t=71225.000ns 装载新字 enc=1101100100(364)  先发low5=00100 后发high5=11011
+[TXW] t=71325.000ns 装载新字 enc=0010011100(09c)  先发low5=11100 后发high5=00100
+[TXW] t=71425.000ns 装载新字 enc=0010011101(09d)  先发low5=11101 后发high5=00100
+[TXW] t=71525.000ns 装载新字 enc=0010011110(09e)  先发low5=11110 后发high5=00100
+[TXW] t=71625.000ns 装载新字 enc=0010110101(0b5)  先发low5=10101 后发high5=00101
+[TXW] t=71725.000ns 装载新字 enc=1001111001(279)  先发low5=11001 后发high5=10011
+[TXW] t=71825.000ns 装载新字 enc=1001010001(251)  先发low5=10001 后发high5=10010
+[TXW] t=71925.000ns 装载新字 enc=1001101101(26d)  先发low5=01101 后发high5=10011
+[TXW] t=72025.000ns 装载新字 enc=1001100011(263)  先发low5=00011 后发high5=10011
+[TXW] t=72125.000ns 装载新字 enc=1001010100(254)  先发low5=10100 后发high5=10010
+[TXW] t=72225.000ns 装载新字 enc=1001100101(265)  先发low5=00101 后发high5=10011
+[TXW] t=72325.000ns 装载新字 enc=1001100110(266)  先发low5=00110 后发high5=10011
+[TXW] t=72425.000ns 装载新字 enc=1001000111(247)  先发low5=00111 后发high5=10010
+[TXW] t=72525.000ns 装载新字 enc=1001100111(267)  先发low5=00111 后发high5=10011
+[TXW] t=72625.000ns 装载新字 enc=1001101001(269)  先发low5=01001 后发high5=10011
+[TXW] t=72725.000ns 装载新字 enc=1001101010(26a)  先发low5=01010 后发high5=10011
+[TXW] t=72825.000ns 装载新字 enc=1001001011(24b)  先发low5=01011 后发high5=10010
+[TXW] t=72925.000ns 装载新字 enc=1001101100(26c)  先发low5=01100 后发high5=10011
+[TXW] t=73025.000ns 装载新字 enc=1001001101(24d)  先发low5=01101 后发high5=10010
+[TXW] t=73125.000ns 装载新字 enc=1001001110(24e)  先发low5=01110 后发high5=10010
 
+########## [ALIGN] t=91558.000ns  align_offset=5 ##########
+  [0]=最新一拍, 编号越大越早; chunk=sent5, chunk_r=prev5
+  [i]  bsel  chunk  chunk_r   rx_10b_word   shift_reg[19:0]
+  [15]   1   10011   00111    0001100110    11011001100001100111
+  [14]   0   01000   10011    1001100111    00110000110011110011
+  [13]   1   10011   01000    1001100111    00011001111001101000
+  [12]   0   00111   10011    1001101000    00111100110100010011
+  [11]   1   10011   00111    1001101000    10011010001001100111
+  [10]   0   00010   10011    1001100111    01000100110011110011
+  [ 9]   1   01011   00010    1001100111    10011001111001100010
+  [ 8]   0   01110   01011    0101100010    00111100110001001011
+  [ 7]   1   10100   01110    0101100010    10011000100101101110
+  [ 6]   0   01011   10100    1010001110    00010010110111010100
+  [ 5]   1   01100   01011    1010001110    01011011101010001011
+  [ 4]   0   01011   01100    0110001011    01110101000101101100
+  [ 3]   1   11100   01011    0110001011    10100010110110001011
+  [ 2]   0   11000   11100    1110001011    01011011000101111100
+  [ 1]   1   00011   11000    1110001011    01100010111110011000
+  [ 0]   0   10101   00011    0001111000    01011111001100000011
+  判据1: bsel=1 拍的 rx_10b_word 应等于 COMMA_A=0101111100 / COMMA_B=1010000011
+         若始终不等于 -> 5bit 分组相位错: 每个 10bit 的两半来自不同的字,
+         此时 shift_reg 不是连续比特流, 任何切片都拼不出正确字(需 bitslip)
+  判据2: rx_10b_word 正确而 lvds_rx_data 不对 -> align_offset 切片/提取路径问题
+  判据3: lvds_rx_data 正确而 dec/wr_dat 不对 -> 8b10b 解码或 dispin 极性链问题
+###############################################################
 
-open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210512180081
-open_hw_target: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 3354.930 ; gain = 1410.355
-set_property PROGRAM.FILE {C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/system_wrapper.bit} [get_hw_devices xc7z010_1]
-set_property PROBES.FILE {C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/system_wrapper.ltx} [get_hw_devices xc7z010_1]
-set_property FULL_PROBES.FILE {C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/system_wrapper.ltx} [get_hw_devices xc7z010_1]
-current_hw_device [get_hw_devices xc7z010_1]
-refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
-INFO: [Labtools 27-2302] Device xc7z010 (JTAG device index = 1) is programmed with a design that has 2 ILA core(s).
-display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]]
-Processed interface axi_dma_0_M_AXI_S2MM_ila1_slot0
-Processed interface smartconnect_0_M02_AXI_ila1_slot2
-Processed interface stream_tlaster_0_m_axis_ila1_slot1
-display_hw_ila_data [ get_hw_ila_data hw_ila_data_2 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"u_ila_0"}]]
-run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]
-INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Jun-10 20:35:12
-set_property TRIGGER_COMPARE_VALUE eq1'bX [get_hw_probes system_i/system_ila_0/inst/net_slot_1_axis_tlast -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]]
-wait_on_hw_ila -timeout 0 [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]
-upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]
-INFO: [Labtools 27-1965] The ILA core 'hw_ila_1' trigger was stopped by user at 2026-Jun-10 20:35:18
-WARNING: [Labtools 27-157] hw_ila [hw_ila_1] stopped. No data to upload.
-run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]
-INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Jun-10 20:35:18
-wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]
-display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]]
-INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Jun-10 20:35:18
-Processed interface axi_dma_0_M_AXI_S2MM_ila1_slot0
-Processed interface smartconnect_0_M02_AXI_ila1_slot2
-Processed interface stream_tlaster_0_m_axis_ila1_slot1
-INFO: [Labtools 27-3304] ILA Waveform data saved to file C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
-save_wave_config {C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}
-save_wave_config {C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/hw_1/wave/hw_ila_data_2/hw_ila_data_2.wcfg}
-close_hw_manager
-open_hw_manager
-connect_hw_server -allow_non_jtag
-INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
-INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
-INFO: [Labtools 27-3417] Launching cs_server...
-INFO: [Labtools 27-2221] Launch Output:
+########## [DBG] start 已触发, 开始追踪数据字 ##########
+[RXW] t=91608.000ns off=5 rxword=0000000000(000)       dec=15f ko=1 dispin=0 code_err=1 wr_en=0 wr_dat=5f
+[RXW] t=91708.000ns off=5 rxword=1100000011(303)       dec=17c ko=1 dispin=0 code_err=1 wr_en=0 wr_dat=7c
+[RXW] t=91808.000ns off=5 rxword=1010101011(2ab)       dec=044 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=44
+[RXW] t=91908.000ns off=5 rxword=0100110100(134)       dec=094 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=94
+[RXW] t=92008.000ns off=5 rxword=1100100011(323)       dec=063 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=63
+[RXW] t=92108.000ns off=5 rxword=0111011100(1dc)       dec=0fc ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=fc
+[RXW] t=92208.000ns off=5 rxword=0100101100(12c)       dec=08c ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=8c
+[RXW] t=92308.000ns off=5 rxword=1101010011(353)       dec=013 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=13
+[RXW] t=92408.000ns off=5 rxword=0101011100(15c)       dec=0bc ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=92508.000ns off=5 rxword=1001000011(243)       dec=1dc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=dc
+[RXW] t=92608.000ns off=5 rxword=0101101100(16c)       dec=0ac ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=ac
+[RXW] t=92708.000ns off=5 rxword=1001110011(273)       dec=038 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=38
+[RXW] t=92808.000ns off=5 rxword=1001110000(270)       dec=030 ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=30
+[RXW] t=92908.000ns off=5 rxword=0111010100(1d4)       dec=0e4 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=e4
+[RXW] t=93008.000ns off=5 rxword=0110101100(1ac)       dec=0cc ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=cc
+[RXW] t=93108.000ns off=5 rxword=0110010111(197)       dec=0d7 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=d7
+[RXW] t=93208.000ns off=5 rxword=0110011100(19c)       dec=0dc ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=dc
+[RXW] t=93308.000ns off=5 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=93408.000ns off=5 rxword=0110101100(1ac)       dec=0cc ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=cc
+[RXW] t=93508.000ns off=5 rxword=1010110011(2b3)       dec=058 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=58
+[RXW] t=93608.000ns off=5 rxword=0010111100(0bc)       dec=11c ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=1c
+[RXW] t=93708.000ns off=5 rxword=0010111100(0bc)       dec=11c ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=1c
+[RXW] t=93808.000ns off=5 rxword=0110001100(18c)       dec=0d8 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=d8
+[RXW] t=93908.000ns off=5 rxword=1011010011(2d3)       dec=093 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=93
+[RXW] t=94008.000ns off=5 rxword=0011011100(0dc)       dec=07c ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=7c
+[RXW] t=94108.000ns off=5 rxword=0011000100(0c4)       dec=07b ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=7b
+[RXW] t=94208.000ns off=5 rxword=1011110011(2f3)       dec=098 ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=98
+[RXW] t=94308.000ns off=5 rxword=1100001011(30b)       dec=06b ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=6b
+[RXW] t=94408.000ns off=5 rxword=1100010011(313)       dec=073 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=73
+[RXW] t=94508.000ns off=5 rxword=1001011011(25b)       dec=03b ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=3b
+[RXW] t=94608.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=94708.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=94808.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=94908.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=95008.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=95108.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=95208.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=95308.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=95408.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=95508.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=95608.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=95708.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=95808.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=95908.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=96008.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=96108.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+[RXW] t=96208.000ns off=5 rxword=0000000101(005)       dec=02f ko=0 dispin=1 code_err=1 wr_en=0 wr_dat=2f
+[RXW] t=96308.000ns off=5 rxword=1111111010(3fa)       dec=04f ko=0 dispin=0 code_err=1 wr_en=0 wr_dat=4f
+================================================
+Test finished at time 148030.000ns
+Total received bytes : 0
+---- RX 内部统计 (仅统计 aligned 之后) ----
+组装字数         : 565
+其中 COMMA_A/B   : 1
+解码出 K 码字数  : 6
+写 FIFO 次数     : 558
+code_err 拍数    : 2870
+disp_err 拍数    : 1814
+-------------------------------------------
+Total errors         : 0
+RESULT : FAILED
+================================================
+$finish called at time : 148030 ns : File "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" Line 195
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_selectio_wiz
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:91]
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int_buf, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:95]
+INFO: [VRFC 10-2458] undeclared symbol clk_div, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:104]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_selectio_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/decode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/encode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_rx_decode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_decode_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_encode_fifo
+WARNING: [VRFC 10-3380] identifier 'full' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v:52]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lvds_loopback
+WARNING: [VRFC 10-3380] identifier 'rx_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:179]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:188]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:189]
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.encode_8b10b
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_sync_stag...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_a...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_p...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_CONV_VER(...
+Compiling module fifo_generator_v13_2_5.fifo_generator_vlog_beh(C_DATA_C...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.lvds_tx_encode_fifo
+Compiling module unisims_ver.OBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_OQ="SDR",DAT...
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_TQ="SDR",TRI...
+Compiling module xil_defaultlib.lvds_tx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_tx
+Compiling module unisims_ver.IBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.BUFIO
+Compiling module unisims_ver.BUFR(BUFR_DIVIDE="5")
+Compiling module unisims_ver.ISERDESE2(DATA_RATE="SDR",DATA_W...
+Compiling module xil_defaultlib.lvds_rx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_rx
+Compiling module xil_defaultlib.decode_8b10b
+Compiling module xil_defaultlib.lvds_rx_decode_fifo
+Compiling module xil_defaultlib.tb_lvds_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_lvds_loopback_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1253.234 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:10 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
 
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
 
-******** Xilinx cs_server v2020.2
-  ****** Build date   : Nov 04 2020-05:02:56
-    **** Build number : 2020.2.1604437376
-      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
 
+Time resolution is 1 ps
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+relaunch_sim: Time (s): cpu = 00:00:06 ; elapsed = 00:00:19 . Memory (MB): peak = 1253.234 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_selectio_wiz
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:91]
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int_buf, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:95]
+INFO: [VRFC 10-2458] undeclared symbol clk_div, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:104]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_selectio_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/decode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/encode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_rx_decode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_decode_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_encode_fifo
+WARNING: [VRFC 10-3380] identifier 'full' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v:52]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lvds_loopback
+WARNING: [VRFC 10-3380] identifier 'rx_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:179]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:188]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:189]
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.encode_8b10b
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_sync_stag...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_a...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_p...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_CONV_VER(...
+Compiling module fifo_generator_v13_2_5.fifo_generator_vlog_beh(C_DATA_C...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.lvds_tx_encode_fifo
+Compiling module unisims_ver.OBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_OQ="SDR",DAT...
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_TQ="SDR",TRI...
+Compiling module xil_defaultlib.lvds_tx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_tx
+Compiling module unisims_ver.IBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.BUFIO
+Compiling module unisims_ver.BUFR(BUFR_DIVIDE="5")
+Compiling module unisims_ver.ISERDESE2(DATA_RATE="SDR",DATA_W...
+Compiling module xil_defaultlib.lvds_rx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_rx
+Compiling module xil_defaultlib.decode_8b10b
+Compiling module xil_defaultlib.lvds_rx_decode_fifo
+Compiling module xil_defaultlib.tb_lvds_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_lvds_loopback_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1253.234 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
 
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
 
-open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210512180081
-set_property PROGRAM.FILE {C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/system_wrapper.bit} [get_hw_devices xc7z010_1]
-set_property PROBES.FILE {C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/system_wrapper.ltx} [get_hw_devices xc7z010_1]
-set_property FULL_PROBES.FILE {C:/Users/Administrator/Desktop/1_hello_world/hello_world.runs/impl_1/system_wrapper.ltx} [get_hw_devices xc7z010_1]
-current_hw_device [get_hw_devices xc7z010_1]
-refresh_hw_device [lindex [get_hw_devices xc7z010_1] 0]
-INFO: [Labtools 27-2302] Device xc7z010 (JTAG device index = 1) is programmed with a design that has 2 ILA core(s).
-display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"system_i/system_ila_0/inst/ila_lib"}]]
-Processed interface axi_dma_0_M_AXI_S2MM_ila1_slot0
-Processed interface smartconnect_0_M02_AXI_ila1_slot2
-Processed interface stream_tlaster_0_m_axis_ila1_slot1
-display_hw_ila_data [ get_hw_ila_data hw_ila_data_2 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7z010_1] -filter {CELL_NAME=~"u_ila_0"}]]
-save_wave_config {C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}
-save_wave_config {C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/hw_1/wave/hw_ila_data_2/hw_ila_data_2.wcfg}
-save_wave_config {C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}
-save_wave_config {C:/Users/Administrator/Desktop/1_hello_world/hello_world.hw/hw_1/wave/hw_ila_data_2/hw_ila_data_2.wcfg}
-close_hw_manager
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
+
+Time resolution is 1 ps
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+relaunch_sim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1253.234 ; gain = 0.000
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
+
+Time resolution is 1 ps
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+relaunch_sim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:11 . Memory (MB): peak = 1253.234 ; gain = 0.000
+run all
+[TXW] t=68425.000ns 装载新字 enc=0101111100(17c)  先发low5=11100 后发high5=01011
+[TXW] t=68525.000ns 装载新字 enc=1101000110(346)  先发low5=00110 后发high5=11010
+[TXW] t=68625.000ns 装载新字 enc=1101010001(351)  先发low5=10001 后发high5=11010
+[TXW] t=68725.000ns 装载新字 enc=1101010010(352)  先发low5=10010 后发high5=11010
+[TXW] t=68825.000ns 装载新字 enc=0010100011(0a3)  先发low5=00011 后发high5=00101
+[TXW] t=68925.000ns 装载新字 enc=0010101011(0ab)  先发low5=01011 后发high5=00101
+[TXW] t=69025.000ns 装载新字 enc=1101100101(365)  先发low5=00101 后发high5=11011
+[TXW] t=69125.000ns 装载新字 enc=0010100110(0a6)  先发low5=00110 后发high5=00101
+[TXW] t=69225.000ns 装载新字 enc=1101000111(347)  先发low5=00111 后发high5=11010
+[TXW] t=69325.000ns 装载新字 enc=1101011000(358)  先发low5=11000 后发high5=11010
+[TXW] t=69425.000ns 装载新字 enc=0010101001(0a9)  先发low5=01001 后发high5=00101
+[TXW] t=69525.000ns 装载新字 enc=1101101010(36a)  先发low5=01010 后发high5=11011
+[TXW] t=69625.000ns 装载新字 enc=0010001011(08b)  先发low5=01011 后发high5=00100
+[TXW] t=69725.000ns 装载新字 enc=1101101100(36c)  先发low5=01100 后发high5=11011
+[TXW] t=69825.000ns 装载新字 enc=0010001101(08d)  先发low5=01101 后发high5=00100
+[TXW] t=69925.000ns 装载新字 enc=1101001110(34e)  先发low5=01110 后发high5=11010
+[TXW] t=70025.000ns 装载新字 enc=1101000101(345)  先发low5=00101 后发high5=11010
+[TXW] t=70125.000ns 装载新字 enc=1101001001(349)  先发low5=01001 后发high5=11010
+[TXW] t=70225.000ns 装载新字 enc=0010110001(0b1)  先发low5=10001 后发high5=00101
+[TXW] t=70325.000ns 装载新字 enc=1101110010(372)  先发low5=10010 后发high5=11011
+[TXW] t=70425.000ns 装载新字 enc=0010010011(093)  先发low5=10011 后发high5=00100
+[TXW] t=70525.000ns 装载新字 enc=1101110100(374)  先发low5=10100 后发high5=11011
+[TXW] t=70625.000ns 装载新字 enc=0010010101(095)  先发low5=10101 后发high5=00100
+[TXW] t=70725.000ns 装载新字 enc=1101010110(356)  先发low5=10110 后发high5=11010
+[TXW] t=70825.000ns 装载新字 enc=1101101000(368)  先发low5=01000 后发high5=11011
+[TXW] t=70925.000ns 装载新字 enc=1101001100(34c)  先发low5=01100 后发high5=11010
+[TXW] t=71025.000ns 装载新字 enc=0010011001(099)  先发low5=11001 后发high5=00100
+[TXW] t=71125.000ns 装载新字 enc=1101011010(35a)  先发low5=11010 后发high5=11010
+[TXW] t=71225.000ns 装载新字 enc=1101100100(364)  先发low5=00100 后发high5=11011
+[TXW] t=71325.000ns 装载新字 enc=0010011100(09c)  先发low5=11100 后发high5=00100
+[TXW] t=71425.000ns 装载新字 enc=0010011101(09d)  先发low5=11101 后发high5=00100
+[TXW] t=71525.000ns 装载新字 enc=0010011110(09e)  先发low5=11110 后发high5=00100
+[TXW] t=71625.000ns 装载新字 enc=0010110101(0b5)  先发low5=10101 后发high5=00101
+[TXW] t=71725.000ns 装载新字 enc=1001111001(279)  先发low5=11001 后发high5=10011
+[TXW] t=71825.000ns 装载新字 enc=1001010001(251)  先发low5=10001 后发high5=10010
+[TXW] t=71925.000ns 装载新字 enc=1001101101(26d)  先发low5=01101 后发high5=10011
+[TXW] t=72025.000ns 装载新字 enc=1001100011(263)  先发low5=00011 后发high5=10011
+[TXW] t=72125.000ns 装载新字 enc=1001010100(254)  先发low5=10100 后发high5=10010
+[TXW] t=72225.000ns 装载新字 enc=1001100101(265)  先发low5=00101 后发high5=10011
+[TXW] t=72325.000ns 装载新字 enc=1001100110(266)  先发low5=00110 后发high5=10011
+[TXW] t=72425.000ns 装载新字 enc=1001000111(247)  先发low5=00111 后发high5=10010
+[TXW] t=72525.000ns 装载新字 enc=1001100111(267)  先发low5=00111 后发high5=10011
+[TXW] t=72625.000ns 装载新字 enc=1001101001(269)  先发low5=01001 后发high5=10011
+[TXW] t=72725.000ns 装载新字 enc=1001101010(26a)  先发low5=01010 后发high5=10011
+[TXW] t=72825.000ns 装载新字 enc=1001001011(24b)  先发low5=01011 后发high5=10010
+[TXW] t=72925.000ns 装载新字 enc=1001101100(26c)  先发low5=01100 后发high5=10011
+[TXW] t=73025.000ns 装载新字 enc=1001001101(24d)  先发low5=01101 后发high5=10010
+[TXW] t=73125.000ns 装载新字 enc=1001001110(24e)  先发low5=01110 后发high5=10010
+================================================
+Test finished at time 148030.000ns
+Total received bytes : 0
+---- RX 内部统计 (仅统计 aligned 之后) ----
+组装字数         : 0
+其中 COMMA_A/B   : 0
+解码出 K 码字数  : 0
+写 FIFO 次数     : 0
+code_err 拍数    : 2920
+disp_err 拍数    : 2920
+-------------------------------------------
+Total errors         : 0
+RESULT : FAILED
+================================================
+$finish called at time : 148030 ns : File "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" Line 195
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_selectio_wiz
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:91]
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int_buf, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:95]
+INFO: [VRFC 10-2458] undeclared symbol clk_div, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:104]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_selectio_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/decode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/encode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_rx_decode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_decode_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_encode_fifo
+WARNING: [VRFC 10-3380] identifier 'full' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v:52]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lvds_loopback
+WARNING: [VRFC 10-3380] identifier 'rx_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:179]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:188]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:189]
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.encode_8b10b
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_sync_stag...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_a...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_p...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_CONV_VER(...
+Compiling module fifo_generator_v13_2_5.fifo_generator_vlog_beh(C_DATA_C...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.lvds_tx_encode_fifo
+Compiling module unisims_ver.OBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_OQ="SDR",DAT...
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_TQ="SDR",TRI...
+Compiling module xil_defaultlib.lvds_tx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_tx
+Compiling module unisims_ver.IBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.BUFIO
+Compiling module unisims_ver.BUFR(BUFR_DIVIDE="5")
+Compiling module unisims_ver.ISERDESE2(DATA_RATE="SDR",DATA_W...
+Compiling module xil_defaultlib.lvds_rx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_rx
+Compiling module xil_defaultlib.decode_8b10b
+Compiling module xil_defaultlib.lvds_rx_decode_fifo
+Compiling module xil_defaultlib.tb_lvds_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_lvds_loopback_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/xsim.dir/tb_lvds_loopback_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Tue Oct 20 21:35:39 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:10 . Memory (MB): peak = 1253.234 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:10 . Memory (MB): peak = 1253.234 ; gain = 0.000
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
+
+Time resolution is 1 ps
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+relaunch_sim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:20 . Memory (MB): peak = 1253.234 ; gain = 0.000
+run all
+[TXW] t=68425.000ns 装载新字 enc=0101111100(17c)  先发low5=11100 后发high5=01011
+[TXW] t=68525.000ns 装载新字 enc=1101000110(346)  先发low5=00110 后发high5=11010
+[TXW] t=68625.000ns 装载新字 enc=1101010001(351)  先发low5=10001 后发high5=11010
+[TXW] t=68725.000ns 装载新字 enc=1101010010(352)  先发low5=10010 后发high5=11010
+[TXW] t=68825.000ns 装载新字 enc=0010100011(0a3)  先发low5=00011 后发high5=00101
+[TXW] t=68925.000ns 装载新字 enc=0010101011(0ab)  先发low5=01011 后发high5=00101
+[TXW] t=69025.000ns 装载新字 enc=1101100101(365)  先发low5=00101 后发high5=11011
+[TXW] t=69125.000ns 装载新字 enc=0010100110(0a6)  先发low5=00110 后发high5=00101
+[TXW] t=69225.000ns 装载新字 enc=1101000111(347)  先发low5=00111 后发high5=11010
+[TXW] t=69325.000ns 装载新字 enc=1101011000(358)  先发low5=11000 后发high5=11010
+[TXW] t=69425.000ns 装载新字 enc=0010101001(0a9)  先发low5=01001 后发high5=00101
+[TXW] t=69525.000ns 装载新字 enc=1101101010(36a)  先发low5=01010 后发high5=11011
+[TXW] t=69625.000ns 装载新字 enc=0010001011(08b)  先发low5=01011 后发high5=00100
+[TXW] t=69725.000ns 装载新字 enc=1101101100(36c)  先发low5=01100 后发high5=11011
+[TXW] t=69825.000ns 装载新字 enc=0010001101(08d)  先发low5=01101 后发high5=00100
+[TXW] t=69925.000ns 装载新字 enc=1101001110(34e)  先发low5=01110 后发high5=11010
+[TXW] t=70025.000ns 装载新字 enc=1101000101(345)  先发low5=00101 后发high5=11010
+[TXW] t=70125.000ns 装载新字 enc=1101001001(349)  先发low5=01001 后发high5=11010
+[TXW] t=70225.000ns 装载新字 enc=0010110001(0b1)  先发low5=10001 后发high5=00101
+[TXW] t=70325.000ns 装载新字 enc=1101110010(372)  先发low5=10010 后发high5=11011
+[TXW] t=70425.000ns 装载新字 enc=0010010011(093)  先发low5=10011 后发high5=00100
+[TXW] t=70525.000ns 装载新字 enc=1101110100(374)  先发low5=10100 后发high5=11011
+[TXW] t=70625.000ns 装载新字 enc=0010010101(095)  先发low5=10101 后发high5=00100
+[TXW] t=70725.000ns 装载新字 enc=1101010110(356)  先发low5=10110 后发high5=11010
+[TXW] t=70825.000ns 装载新字 enc=1101101000(368)  先发low5=01000 后发high5=11011
+[TXW] t=70925.000ns 装载新字 enc=1101001100(34c)  先发low5=01100 后发high5=11010
+[TXW] t=71025.000ns 装载新字 enc=0010011001(099)  先发low5=11001 后发high5=00100
+[TXW] t=71125.000ns 装载新字 enc=1101011010(35a)  先发low5=11010 后发high5=11010
+[TXW] t=71225.000ns 装载新字 enc=1101100100(364)  先发low5=00100 后发high5=11011
+[TXW] t=71325.000ns 装载新字 enc=0010011100(09c)  先发low5=11100 后发high5=00100
+[TXW] t=71425.000ns 装载新字 enc=0010011101(09d)  先发low5=11101 后发high5=00100
+[TXW] t=71525.000ns 装载新字 enc=0010011110(09e)  先发low5=11110 后发high5=00100
+[TXW] t=71625.000ns 装载新字 enc=0010110101(0b5)  先发low5=10101 后发high5=00101
+[TXW] t=71725.000ns 装载新字 enc=1001111001(279)  先发low5=11001 后发high5=10011
+[TXW] t=71825.000ns 装载新字 enc=1001010001(251)  先发low5=10001 后发high5=10010
+[TXW] t=71925.000ns 装载新字 enc=1001101101(26d)  先发low5=01101 后发high5=10011
+[TXW] t=72025.000ns 装载新字 enc=1001100011(263)  先发low5=00011 后发high5=10011
+[TXW] t=72125.000ns 装载新字 enc=1001010100(254)  先发low5=10100 后发high5=10010
+[TXW] t=72225.000ns 装载新字 enc=1001100101(265)  先发low5=00101 后发high5=10011
+[TXW] t=72325.000ns 装载新字 enc=1001100110(266)  先发low5=00110 后发high5=10011
+[TXW] t=72425.000ns 装载新字 enc=1001000111(247)  先发low5=00111 后发high5=10010
+[TXW] t=72525.000ns 装载新字 enc=1001100111(267)  先发low5=00111 后发high5=10011
+[TXW] t=72625.000ns 装载新字 enc=1001101001(269)  先发low5=01001 后发high5=10011
+[TXW] t=72725.000ns 装载新字 enc=1001101010(26a)  先发low5=01010 后发high5=10011
+[TXW] t=72825.000ns 装载新字 enc=1001001011(24b)  先发low5=01011 后发high5=10010
+[TXW] t=72925.000ns 装载新字 enc=1001101100(26c)  先发low5=01100 后发high5=10011
+[TXW] t=73025.000ns 装载新字 enc=1001001101(24d)  先发low5=01101 后发high5=10010
+[TXW] t=73125.000ns 装载新字 enc=1001001110(24e)  先发low5=01110 后发high5=10010
+================================================
+Test finished at time 148030.000ns
+Total received bytes : 0
+---- RX 内部统计 (仅统计 aligned 之后) ----
+组装字数         : 0
+其中 COMMA_A/B   : 0
+解码出 K 码字数  : 0
+写 FIFO 次数     : 0
+code_err 拍数    : 2920
+disp_err 拍数    : 2920
+-------------------------------------------
+Total errors         : 0
+RESULT : FAILED
+================================================
+$finish called at time : 148030 ns : File "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" Line 195
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_selectio_wiz
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:91]
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int_buf, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:95]
+INFO: [VRFC 10-2458] undeclared symbol clk_div, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:104]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_selectio_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/decode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/encode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_rx_decode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_decode_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_encode_fifo
+WARNING: [VRFC 10-3380] identifier 'full' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v:52]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lvds_loopback
+WARNING: [VRFC 10-3380] identifier 'rx_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:179]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:188]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:189]
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1261.434 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.encode_8b10b
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_sync_stag...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_a...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_p...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_CONV_VER(...
+Compiling module fifo_generator_v13_2_5.fifo_generator_vlog_beh(C_DATA_C...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.lvds_tx_encode_fifo
+Compiling module unisims_ver.OBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_OQ="SDR",DAT...
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_TQ="SDR",TRI...
+Compiling module xil_defaultlib.lvds_tx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_tx
+Compiling module unisims_ver.IBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.BUFIO
+Compiling module unisims_ver.BUFR(BUFR_DIVIDE="5")
+Compiling module unisims_ver.ISERDESE2(DATA_RATE="SDR",DATA_W...
+Compiling module xil_defaultlib.lvds_rx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_rx
+Compiling module xil_defaultlib.decode_8b10b
+Compiling module xil_defaultlib.lvds_rx_decode_fifo
+Compiling module xil_defaultlib.tb_lvds_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_lvds_loopback_behav
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 1261.434 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+launch_simulation: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 1261.434 ; gain = 0.000
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
+
+Time resolution is 1 ps
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+relaunch_sim: Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1261.434 ; gain = 0.000
+run all
+[TXW] t=68425.000ns 装载新字 enc=0101111100(17c)  先发low5=11100 后发high5=01011
+[TXW] t=68525.000ns 装载新字 enc=1101000110(346)  先发low5=00110 后发high5=11010
+[TXW] t=68625.000ns 装载新字 enc=1101010001(351)  先发low5=10001 后发high5=11010
+[TXW] t=68725.000ns 装载新字 enc=1101010010(352)  先发low5=10010 后发high5=11010
+[TXW] t=68825.000ns 装载新字 enc=0010100011(0a3)  先发low5=00011 后发high5=00101
+[TXW] t=68925.000ns 装载新字 enc=0010101011(0ab)  先发low5=01011 后发high5=00101
+[TXW] t=69025.000ns 装载新字 enc=1101100101(365)  先发low5=00101 后发high5=11011
+[TXW] t=69125.000ns 装载新字 enc=0010100110(0a6)  先发low5=00110 后发high5=00101
+[TXW] t=69225.000ns 装载新字 enc=1101000111(347)  先发low5=00111 后发high5=11010
+[TXW] t=69325.000ns 装载新字 enc=1101011000(358)  先发low5=11000 后发high5=11010
+[TXW] t=69425.000ns 装载新字 enc=0010101001(0a9)  先发low5=01001 后发high5=00101
+[TXW] t=69525.000ns 装载新字 enc=1101101010(36a)  先发low5=01010 后发high5=11011
+[TXW] t=69625.000ns 装载新字 enc=0010001011(08b)  先发low5=01011 后发high5=00100
+[TXW] t=69725.000ns 装载新字 enc=1101101100(36c)  先发low5=01100 后发high5=11011
+[TXW] t=69825.000ns 装载新字 enc=0010001101(08d)  先发low5=01101 后发high5=00100
+[TXW] t=69925.000ns 装载新字 enc=1101001110(34e)  先发low5=01110 后发high5=11010
+[TXW] t=70025.000ns 装载新字 enc=1101000101(345)  先发low5=00101 后发high5=11010
+[TXW] t=70125.000ns 装载新字 enc=1101001001(349)  先发low5=01001 后发high5=11010
+[TXW] t=70225.000ns 装载新字 enc=0010110001(0b1)  先发low5=10001 后发high5=00101
+[TXW] t=70325.000ns 装载新字 enc=1101110010(372)  先发low5=10010 后发high5=11011
+[TXW] t=70425.000ns 装载新字 enc=0010010011(093)  先发low5=10011 后发high5=00100
+[TXW] t=70525.000ns 装载新字 enc=1101110100(374)  先发low5=10100 后发high5=11011
+[TXW] t=70625.000ns 装载新字 enc=0010010101(095)  先发low5=10101 后发high5=00100
+[TXW] t=70725.000ns 装载新字 enc=1101010110(356)  先发low5=10110 后发high5=11010
+[TXW] t=70825.000ns 装载新字 enc=1101101000(368)  先发low5=01000 后发high5=11011
+[TXW] t=70925.000ns 装载新字 enc=1101001100(34c)  先发low5=01100 后发high5=11010
+[TXW] t=71025.000ns 装载新字 enc=0010011001(099)  先发low5=11001 后发high5=00100
+[TXW] t=71125.000ns 装载新字 enc=1101011010(35a)  先发low5=11010 后发high5=11010
+[TXW] t=71225.000ns 装载新字 enc=1101100100(364)  先发low5=00100 后发high5=11011
+[TXW] t=71325.000ns 装载新字 enc=0010011100(09c)  先发low5=11100 后发high5=00100
+[TXW] t=71425.000ns 装载新字 enc=0010011101(09d)  先发low5=11101 后发high5=00100
+[TXW] t=71525.000ns 装载新字 enc=0010011110(09e)  先发low5=11110 后发high5=00100
+[TXW] t=71625.000ns 装载新字 enc=0010110101(0b5)  先发low5=10101 后发high5=00101
+[TXW] t=71725.000ns 装载新字 enc=1001111001(279)  先发low5=11001 后发high5=10011
+[TXW] t=71825.000ns 装载新字 enc=1001010001(251)  先发low5=10001 后发high5=10010
+[TXW] t=71925.000ns 装载新字 enc=1001101101(26d)  先发low5=01101 后发high5=10011
+[TXW] t=72025.000ns 装载新字 enc=1001100011(263)  先发low5=00011 后发high5=10011
+[TXW] t=72125.000ns 装载新字 enc=1001010100(254)  先发low5=10100 后发high5=10010
+[TXW] t=72225.000ns 装载新字 enc=1001100101(265)  先发low5=00101 后发high5=10011
+[TXW] t=72325.000ns 装载新字 enc=1001100110(266)  先发low5=00110 后发high5=10011
+[TXW] t=72425.000ns 装载新字 enc=1001000111(247)  先发low5=00111 后发high5=10010
+[TXW] t=72525.000ns 装载新字 enc=1001100111(267)  先发low5=00111 后发high5=10011
+[TXW] t=72625.000ns 装载新字 enc=1001101001(269)  先发low5=01001 后发high5=10011
+[TXW] t=72725.000ns 装载新字 enc=1001101010(26a)  先发low5=01010 后发high5=10011
+[TXW] t=72825.000ns 装载新字 enc=1001001011(24b)  先发low5=01011 后发high5=10010
+[TXW] t=72925.000ns 装载新字 enc=1001101100(26c)  先发low5=01100 后发high5=10011
+[TXW] t=73025.000ns 装载新字 enc=1001001101(24d)  先发low5=01101 后发high5=10010
+[TXW] t=73125.000ns 装载新字 enc=1001001110(24e)  先发low5=01110 后发high5=10010
+================================================
+Test finished at time 148030.000ns
+Total received bytes : 0
+---- RX 内部统计 (仅统计 aligned 之后) ----
+组装字数         : 0
+其中 COMMA_A/B   : 0
+解码出 K 码字数  : 0
+写 FIFO 次数     : 0
+code_err 拍数    : 2920
+disp_err 拍数    : 2920
+-------------------------------------------
+Total errors         : 0
+RESULT : FAILED
+================================================
+$finish called at time : 148030 ns : File "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" Line 195
+relaunch_sim
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_lvds_loopback' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim/sc_xtlm_system_smartconnect_0_0.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L axi_vip_v1_1_8 -L processing_system7_vip_v1_0_10 -L smartconnect_v1_0 -L xilinx_vip -prj tb_lvds_loopback_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_selectio_wiz
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:91]
+INFO: [VRFC 10-2458] undeclared symbol clk_in_int_buf, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:95]
+INFO: [VRFC 10-2458] undeclared symbol clk_div, assumed default net type wire [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx_selectio_wiz.v:104]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_rx/lvds_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx_selectio_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_selectio_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/ip/lvds_tx/lvds_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/decode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/encode_8b10b.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encode_8b10b
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_rx_decode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_rx_decode_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lvds_tx_encode_fifo
+WARNING: [VRFC 10-3380] identifier 'full' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/lvds_tx_encode_fifo.v:52]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_lvds_loopback
+WARNING: [VRFC 10-3380] identifier 'rx_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:179]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:188]
+WARNING: [VRFC 10-3380] identifier 'error_cnt' is used before its declaration [C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v:189]
+"xvhdl --incr --relax -prj tb_lvds_loopback_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1266.781 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Administrator/Desktop/1_hello_world/hello_world.sim/sim_1/behav/xsim'
+"xelab -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 94c3d9b518c94192b682624145bd1f71 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L fifo_generator_v13_2_5 -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_lvds_loopback_behav xil_defaultlib.tb_lvds_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.encode_8b10b
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_sync_stag...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_a...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_bhv_ver_p...
+Compiling module fifo_generator_v13_2_5.fifo_generator_v13_2_5_CONV_VER(...
+Compiling module fifo_generator_v13_2_5.fifo_generator_vlog_beh(C_DATA_C...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.lvds_tx_encode_fifo
+Compiling module unisims_ver.OBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_OQ="SDR",DAT...
+Compiling module unisims_ver.OSERDESE2(DATA_RATE_TQ="SDR",TRI...
+Compiling module xil_defaultlib.lvds_tx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_tx
+Compiling module unisims_ver.IBUFDS(IOSTANDARD="LVDS_25")
+Compiling module unisims_ver.BUFIO
+Compiling module unisims_ver.BUFR(BUFR_DIVIDE="5")
+Compiling module unisims_ver.ISERDESE2(DATA_RATE="SDR",DATA_W...
+Compiling module xil_defaultlib.lvds_rx_selectio_wiz_default
+Compiling module xil_defaultlib.lvds_rx
+Compiling module xil_defaultlib.decode_8b10b
+Compiling module xil_defaultlib.lvds_rx_decode_fifo
+Compiling module xil_defaultlib.tb_lvds_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_lvds_loopback_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1266.781 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1266.781 ; gain = 0.000
+Vivado Simulator 2020.2
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_919a.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_919a.protoinst for the following reason(s):
+There are no instances of module "bd_919a" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_d5b8.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/bd_d5b8.protoinst for the following reason(s):
+There are no instances of module "bd_d5b8" in the design.
+
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/system.protoinst
+WARNING: [Wavedata 42-558] Couldn't load one or more protocol instances from protoinst file protoinst_files/system.protoinst for the following reason(s):
+There are no instances of module "system" in the design.
+
+Time resolution is 1 ps
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+WARNING: Behavioral models for independent clock FIFO configurations do not model synchronization delays. The behavioral models are functionally correct, and will represent the behavior of the configured FIFO. See the FIFO Generator User Guide for more information.
+relaunch_sim: Time (s): cpu = 00:00:06 ; elapsed = 00:00:18 . Memory (MB): peak = 1266.781 ; gain = 0.000
+run all
+
+########## [ALIGN] t=8358.000ns  align_offset=3 ##########
+  [0]=最新一拍, 编号越大越早; chunk=sent5, chunk_r=prev5
+  [i]  bsel  chunk  chunk_r   rx_10b_word   shift_reg[19:0]
+  [15]   1   00000   00000    0000000000    00000000000000000000
+  [14]   0   00000   00000    0000000000    00000000000000000000
+  [13]   1   00000   00000    0000000000    00000000000000000000
+  [12]   0   00000   00000    0000000000    00000000000000000000
+  [11]   1   00000   00000    0000000000    00000000000000000000
+  [10]   0   00000   00000    0000000000    00000000000000000000
+  [ 9]   1   00000   00000    0000000000    00000000000000000000
+  [ 8]   0   00000   00000    0000000000    00000000000000000000
+  [ 7]   1   00000   00000    0000000000    00000000000000000000
+  [ 6]   0   00000   00000    0000000000    00000000000000000000
+  [ 5]   1   11000   00000    0000000000    00000000000000000000
+  [ 4]   0   00000   11000    0000000000    11000000000000000000
+  [ 3]   1   00101   00000    1100000000    00000110000000000000
+  [ 2]   0   11111   00101    0000011000    00101000001100000000
+  [ 1]   1   11010   11111    0010100000    11111001010000011000
+  [ 0]   0   00000   11010    1111100101    11010111110010100000
+  判据1: bsel=1 拍的 rx_10b_word 应等于 COMMA_A=0101111100 / COMMA_B=1010000011
+         若始终不等于 -> 5bit 分组相位错: 每个 10bit 的两半来自不同的字,
+         此时 shift_reg 不是连续比特流, 任何切片都拼不出正确字(需 bitslip)
+  判据2: rx_10b_word 正确而 lvds_rx_data 不对 -> align_offset 切片/提取路径问题
+  判据3: lvds_rx_data 正确而 dec/wr_dat 不对 -> 8b10b 解码或 dispin 极性链问题
+###############################################################
+
+[RXW] t=8408.000ns off=3 rxword=0000000000(000)       dec=15f ko=1 dispin=0 code_err=1 wr_en=0 wr_dat=5f
+[RXW] t=8508.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=8608.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=8708.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=8808.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=8908.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=9008.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=9108.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+########## [DBG] start 已触发, 开始追踪数据字 ##########
+[RXW] t=68108.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=68208.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=68308.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[RXW] t=68408.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[TXW] t=68425.000ns 装载新字 enc=0101111100(17c)  先发low5=11100 后发high5=01011
+[RXW] t=68508.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[TXW] t=68525.000ns 装载新字 enc=1101000110(346)  先发low5=00110 后发high5=11010
+[RXW] t=68608.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[TXW] t=68625.000ns 装载新字 enc=1101010001(351)  先发low5=10001 后发high5=11010
+[RXW] t=68708.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[TXW] t=68725.000ns 装载新字 enc=1101010010(352)  先发low5=10010 后发high5=11010
+[RXW] t=68808.000ns off=3 rxword=1010000011(283) COMMA dec=1bc ko=1 dispin=1 code_err=0 wr_en=0 wr_dat=bc
+[TXW] t=68825.000ns 装载新字 enc=0010100011(0a3)  先发low5=00011 后发high5=00101
+[RXW] t=68908.000ns off=3 rxword=0101111100(17c) COMMA dec=1bc ko=1 dispin=0 code_err=0 wr_en=0 wr_dat=bc
+[TXW] t=68925.000ns 装载新字 enc=0010101011(0ab)  先发low5=01011 后发high5=00101
+[RXW] t=69008.000ns off=3 rxword=1101000110(346)       dec=000 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=00
+[TXW] t=69025.000ns 装载新字 enc=1101100101(365)  先发low5=00101 后发high5=11011
+[RXW] t=69108.000ns off=3 rxword=1101010001(351)       dec=001 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=01
+[TXW] t=69125.000ns 装载新字 enc=0010100110(0a6)  先发low5=00110 后发high5=00101
+[RXW] t=69208.000ns off=3 rxword=1101010010(352)       dec=002 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=02
+[TXW] t=69225.000ns 装载新字 enc=1101000111(347)  先发low5=00111 后发high5=11010
+[RXW] t=69308.000ns off=3 rxword=0010100011(0a3)       dec=003 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=03
+[TXW] t=69325.000ns 装载新字 enc=1101011000(358)  先发low5=11000 后发high5=11010
+[RXW] t=69408.000ns off=3 rxword=0010101011(0ab)       dec=004 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=04
+[TXW] t=69425.000ns 装载新字 enc=0010101001(0a9)  先发low5=01001 后发high5=00101
+[RXW] t=69508.000ns off=3 rxword=1101100101(365)       dec=005 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=05
+[TXW] t=69525.000ns 装载新字 enc=1101101010(36a)  先发low5=01010 后发high5=11011
+[RXW] t=69608.000ns off=3 rxword=0010100110(0a6)       dec=006 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=06
+[TXW] t=69625.000ns 装载新字 enc=0010001011(08b)  先发low5=01011 后发high5=00100
+[RXW] t=69708.000ns off=3 rxword=1101000111(347)       dec=007 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=07
+[TXW] t=69725.000ns 装载新字 enc=1101101100(36c)  先发low5=01100 后发high5=11011
+[RXW] t=69808.000ns off=3 rxword=1101011000(358)       dec=008 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=08
+[TXW] t=69825.000ns 装载新字 enc=0010001101(08d)  先发low5=01101 后发high5=00100
+[RXW] t=69908.000ns off=3 rxword=0010101001(0a9)       dec=009 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=09
+[TXW] t=69925.000ns 装载新字 enc=1101001110(34e)  先发low5=01110 后发high5=11010
+[RXW] t=70008.000ns off=3 rxword=1101101010(36a)       dec=00a ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=0a
+[TXW] t=70025.000ns 装载新字 enc=1101000101(345)  先发low5=00101 后发high5=11010
+[RXW] t=70108.000ns off=3 rxword=0010001011(08b)       dec=00b ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=0b
+[TXW] t=70125.000ns 装载新字 enc=1101001001(349)  先发low5=01001 后发high5=11010
+[RXW] t=70208.000ns off=3 rxword=1101101100(36c)       dec=00c ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=0c
+[TXW] t=70225.000ns 装载新字 enc=0010110001(0b1)  先发low5=10001 后发high5=00101
+[RXW] t=70308.000ns off=3 rxword=0010001101(08d)       dec=00d ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=0d
+[TXW] t=70325.000ns 装载新字 enc=1101110010(372)  先发low5=10010 后发high5=11011
+[RXW] t=70408.000ns off=3 rxword=1101001110(34e)       dec=00e ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=0e
+[TXW] t=70425.000ns 装载新字 enc=0010010011(093)  先发low5=10011 后发high5=00100
+[RXW] t=70508.000ns off=3 rxword=1101000101(345)       dec=00f ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=0f
+[TXW] t=70525.000ns 装载新字 enc=1101110100(374)  先发low5=10100 后发high5=11011
+[RXW] t=70608.000ns off=3 rxword=1101001001(349)       dec=010 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=10
+[TXW] t=70625.000ns 装载新字 enc=0010010101(095)  先发low5=10101 后发high5=00100
+[RXW] t=70708.000ns off=3 rxword=0010110001(0b1)       dec=011 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=11
+[TXW] t=70725.000ns 装载新字 enc=1101010110(356)  先发low5=10110 后发high5=11010
+[RXW] t=70808.000ns off=3 rxword=1101110010(372)       dec=012 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=12
+[TXW] t=70825.000ns 装载新字 enc=1101101000(368)  先发low5=01000 后发high5=11011
+[RXW] t=70908.000ns off=3 rxword=0010010011(093)       dec=013 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=13
+[TXW] t=70925.000ns 装载新字 enc=1101001100(34c)  先发low5=01100 后发high5=11010
+[RXW] t=71008.000ns off=3 rxword=1101110100(374)       dec=014 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=14
+[TXW] t=71025.000ns 装载新字 enc=0010011001(099)  先发low5=11001 后发high5=00100
+[RXW] t=71108.000ns off=3 rxword=0010010101(095)       dec=015 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=15
+[TXW] t=71125.000ns 装载新字 enc=1101011010(35a)  先发low5=11010 后发high5=11010
+[RXW] t=71208.000ns off=3 rxword=1101010110(356)       dec=016 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=16
+[TXW] t=71225.000ns 装载新字 enc=1101100100(364)  先发low5=00100 后发high5=11011
+[RXW] t=71308.000ns off=3 rxword=1101101000(368)       dec=017 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=17
+[TXW] t=71325.000ns 装载新字 enc=0010011100(09c)  先发low5=11100 后发high5=00100
+[RXW] t=71408.000ns off=3 rxword=1101001100(34c)       dec=018 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=18
+[TXW] t=71425.000ns 装载新字 enc=0010011101(09d)  先发low5=11101 后发high5=00100
+[RXW] t=71508.000ns off=3 rxword=0010011001(099)       dec=019 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=19
+[TXW] t=71525.000ns 装载新字 enc=0010011110(09e)  先发low5=11110 后发high5=00100
+[RXW] t=71608.000ns off=3 rxword=1101011010(35a)       dec=01a ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=1a
+[TXW] t=71625.000ns 装载新字 enc=0010110101(0b5)  先发low5=10101 后发high5=00101
+[RXW] t=71708.000ns off=3 rxword=1101100100(364)       dec=01b ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=1b
+[TXW] t=71725.000ns 装载新字 enc=1001111001(279)  先发low5=11001 后发high5=10011
+[RXW] t=71808.000ns off=3 rxword=0010011100(09c)       dec=01c ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=1c
+[TXW] t=71825.000ns 装载新字 enc=1001010001(251)  先发low5=10001 后发high5=10010
+[RXW] t=71908.000ns off=3 rxword=0010011101(09d)       dec=01d ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=1d
+[TXW] t=71925.000ns 装载新字 enc=1001101101(26d)  先发low5=01101 后发high5=10011
+[RXW] t=72008.000ns off=3 rxword=0010011110(09e)       dec=01e ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=1e
+[TXW] t=72025.000ns 装载新字 enc=1001100011(263)  先发low5=00011 后发high5=10011
+[RXW] t=72108.000ns off=3 rxword=0010110101(0b5)       dec=01f ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=1f
+[TXW] t=72125.000ns 装载新字 enc=1001010100(254)  先发low5=10100 后发high5=10010
+[RXW] t=72208.000ns off=3 rxword=1001111001(279)       dec=020 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=20
+[TXW] t=72225.000ns 装载新字 enc=1001100101(265)  先发low5=00101 后发high5=10011
+[RXW] t=72308.000ns off=3 rxword=1001010001(251)       dec=021 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=21
+[TXW] t=72325.000ns 装载新字 enc=1001100110(266)  先发low5=00110 后发high5=10011
+[RXW] t=72408.000ns off=3 rxword=1001101101(26d)       dec=022 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=22
+[TXW] t=72425.000ns 装载新字 enc=1001000111(247)  先发low5=00111 后发high5=10010
+[RXW] t=72508.000ns off=3 rxword=1001100011(263)       dec=023 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=23
+[TXW] t=72525.000ns 装载新字 enc=1001100111(267)  先发low5=00111 后发high5=10011
+[RXW] t=72608.000ns off=3 rxword=1001010100(254)       dec=024 ko=0 dispin=1 code_err=0 wr_en=0 wr_dat=24
+[TXW] t=72625.000ns 装载新字 enc=1001101001(269)  先发low5=01001 后发high5=10011
+[RXW] t=72708.000ns off=3 rxword=1001100101(265)       dec=025 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=25
+[TXW] t=72725.000ns 装载新字 enc=1001101010(26a)  先发low5=01010 后发high5=10011
+[RXW] t=72808.000ns off=3 rxword=1001100110(266)       dec=026 ko=0 dispin=0 code_err=0 wr_en=0 wr_dat=26
+[TXW] t=72825.000ns 装载新字 enc=1001001011(24b)  先发low5=01011 后发high5=10010
+[TXW] t=72925.000ns 装载新字 enc=1001101100(26c)  先发low5=01100 后发high5=10011
+[TXW] t=73025.000ns 装载新字 enc=1001001101(24d)  先发low5=01101 后发high5=10010
+[TXW] t=73125.000ns 装载新字 enc=1001001110(24e)  先发low5=01110 后发high5=10010
+================================================
+Test finished at time 148030.000ns
+Total received bytes : 0
+---- RX 内部统计 (仅统计 aligned 之后) ----
+组装字数         : 1397
+其中 COMMA_A/B   : 1140
+解码出 K 码字数  : 1141
+写 FIFO 次数     : 256
+code_err 拍数    : 128
+disp_err 拍数    : 128
+-------------------------------------------
+Total errors         : 0
+RESULT : FAILED
+================================================
+$finish called at time : 148030 ns : File "C:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/imports/HDL/tb_lvds_loopback.v" Line 195
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
 exit
-INFO: [Common 17-206] Exiting Vivado at Wed Jun 10 21:51:41 2026...
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 20 21:47:15 2026...

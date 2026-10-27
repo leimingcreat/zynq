@@ -1,9 +1,9 @@
 // lvds_tx_encode_fifo.v
-// LVDS发送数据准备模块
-// - 检测start上升沿, 在clk域生成0-255顺序数据写入FIFO
-// - 读端FSM在i_lvds_parallel_clk域: IDLE发K28.5训练码, FIFO非空后按需读数据编码发送
-// - FIFO读空后进入DONE（一个周期K28.5分隔符）, 再回IDLE
-// - FIFO需配置为First-Word Fall-Through模式
+// LVDS????????
+// - ??start???, ?clk???0-255??????FIFO
+// - ??FSM?i_lvds_parallel_clk?: IDLE?K28.5???, FIFO????????????
+// - FIFO?????DONE?????K28.5????, ??IDLE
+// - FIFO????First-Word Fall-Through??
 
 module lvds_tx_encode_fifo (
     input               clk,
@@ -14,7 +14,7 @@ module lvds_tx_encode_fifo (
 );
 
 `include "base.vh"
-    // K28.5: data=8'hBC, ki=1 → 9'h1BC
+    // K28.5: data=8'hBC, ki=1 ? 9'h1BC
     localparam K28_5 = `K28_5;
 
     // One-hot state encoding
@@ -23,7 +23,7 @@ module lvds_tx_encode_fifo (
     localparam DONE         = 3'b100;
 
     // ============================================================
-    // Write side (clk domain) — 数据生成 0~255 → FIFO
+    // Write side (clk domain) � ???? 0~255 ? FIFO
     // ============================================================
     reg         start_d;
     wire        start_rise = start && !start_d;
@@ -62,12 +62,12 @@ module lvds_tx_encode_fifo (
     end
 
     // ============================================================
-    // Read side (i_lvds_parallel_clk domain) — 三段式FSM
+    // Read side (i_lvds_parallel_clk domain) � ???FSM
     // ============================================================
     reg [2:0]   state, next_state;
     reg         rd_en;
     reg [8:0]   encode_data_in;
-    reg         byte_sel;       // 0: 低5位, 1: 高5位
+    reg         byte_sel;       // 0: ?5?, 1: ?5?
     reg [4:0]   lvds_tx_data_r;
     wire [9:0]  encode_data_out;
 
@@ -95,9 +95,11 @@ module lvds_tx_encode_fifo (
     end
 
     // ------ Block 3: Output logic (sequential, glitch-free) ------
-    //先发低5位
+    //???5?
     // 10-bit encoded data split into 2 cycles of 5-bit per word: lower half first, upper half second.
-    // encode_data_in must stay stable across both halves of a data word.
+    // ?? = ??: byte_sel==0 ??5?, byte_sel==1 ??5??
+    // ????? encode_data_out ???(????/???)????? byte_sel==1 ???,
+    // ????????????, ?????????????????
     always @(posedge i_lvds_parallel_clk or negedge rst_n) begin
         if (!rst_n) begin
             rd_en           <= 1'b0;
@@ -114,16 +116,19 @@ module lvds_tx_encode_fifo (
             case (state)
                 IDLE, DONE: begin
                     // Continuous K28.5 training pattern
-                    encode_data_in <= K28_5;
+                    if (byte_sel) encode_data_in <= K28_5;
                 end
 
                 ST_DATA_SEND: begin
-                    if (!byte_sel) begin
-                        // First half of the 10-bit word: read FIFO and latch new data.
-                        // encode_data_in stays unchanged in the second half, so the same
-                        // encoded word drives both low and high 5-bit halves.
-                        rd_en          <= 1'b1;
-                        encode_data_in <= {1'b0, rd_fifo_data};
+                    if (byte_sel) begin
+                        if (!empty) begin
+                            // ??????, ????????; ????/????????? encode_data_out
+                            rd_en          <= 1'b1;
+                            encode_data_in <= {1'b0, rd_fifo_data};
+                        end else begin
+                            // ?????, ????, ?????????? 10bit ?
+                            encode_data_in <= K28_5;
+                        end
                     end
                 end
             endcase
@@ -131,15 +136,16 @@ module lvds_tx_encode_fifo (
     end
 
     assign lvds_tx_data = lvds_tx_data_r;
-    //   -----------------RD状态传递----------------
+    //   -----------------RD????----------------
     reg  dispin;
     wire dispin_next;
     always @(posedge i_lvds_parallel_clk or negedge rst_n) begin
         if (!rst_n) begin
             dispin <= 1'b0;
         end else begin
-            //之前没加判断，导致极性的每个并行时钟都变，但是encode_data_in在两个并行时钟周期内保持不变，导致编码器的极性在两个并行时钟周期内不一致
-            if(!byte_sel) begin
+            //???????????????????????encode_data_in????????????????????????????????????
+            //????? encode_data_in ????????, ???????????????????
+            if (byte_sel) begin
                 dispin <= dispin_next;
             end
             else begin
@@ -173,3 +179,5 @@ module lvds_tx_encode_fifo (
     );
 
 endmodule
+
+

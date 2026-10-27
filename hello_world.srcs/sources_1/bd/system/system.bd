@@ -281,7 +281,10 @@
             "value": "MIO 16 .. 27"
           },
           "PCW_ENET0_GRP_MDIO_ENABLE": {
-            "value": "0"
+            "value": "1"
+          },
+          "PCW_ENET0_GRP_MDIO_IO": {
+            "value": "MIO 52 .. 53"
           },
           "PCW_ENET0_HIGHADDR": {
             "value": "0xE000BFFF"
@@ -521,7 +524,7 @@
             "value": "100"
           },
           "PCW_FPGA1_PERIPHERAL_FREQMHZ": {
-            "value": "50"
+            "value": "18.75"
           },
           "PCW_FPGA2_PERIPHERAL_FREQMHZ": {
             "value": "50"
@@ -668,7 +671,7 @@
             "value": "enabled"
           },
           "PCW_MIO_16_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_17_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -677,7 +680,7 @@
             "value": "enabled"
           },
           "PCW_MIO_17_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_18_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -686,7 +689,7 @@
             "value": "enabled"
           },
           "PCW_MIO_18_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_19_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -695,7 +698,7 @@
             "value": "enabled"
           },
           "PCW_MIO_19_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_1_IOTYPE": {
             "value": "LVCMOS 3.3V"
@@ -713,7 +716,7 @@
             "value": "enabled"
           },
           "PCW_MIO_20_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_21_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -722,7 +725,7 @@
             "value": "enabled"
           },
           "PCW_MIO_21_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_22_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -731,7 +734,7 @@
             "value": "enabled"
           },
           "PCW_MIO_22_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_23_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -740,7 +743,7 @@
             "value": "enabled"
           },
           "PCW_MIO_23_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_24_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -749,7 +752,7 @@
             "value": "enabled"
           },
           "PCW_MIO_24_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_25_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -758,7 +761,7 @@
             "value": "enabled"
           },
           "PCW_MIO_25_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_26_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -767,7 +770,7 @@
             "value": "enabled"
           },
           "PCW_MIO_26_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_27_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -776,7 +779,7 @@
             "value": "enabled"
           },
           "PCW_MIO_27_SLEW": {
-            "value": "slow"
+            "value": "fast"
           },
           "PCW_MIO_28_IOTYPE": {
             "value": "LVCMOS 1.8V"
@@ -1067,10 +1070,10 @@
             "value": "54"
           },
           "PCW_MIO_TREE_PERIPHERALS": {
-            "value": "GPIO#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#UART 0#UART 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO"
+            "value": "GPIO#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#Quad SPI Flash#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#UART 0#UART 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#Enet 0#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#GPIO#Enet 0#Enet 0"
           },
           "PCW_MIO_TREE_SIGNALS": {
-            "value": "gpio[0]#qspi0_ss_b#qspi0_io[0]#qspi0_io[1]#qspi0_io[2]#qspi0_io[3]/HOLD_B#qspi0_sclk#gpio[7]#gpio[8]#gpio[9]#gpio[10]#gpio[11]#gpio[12]#gpio[13]#rx#tx#tx_clk#txd[0]#txd[1]#txd[2]#txd[3]#tx_ctl#rx_clk#rxd[0]#rxd[1]#rxd[2]#rxd[3]#rx_ctl#gpio[28]#gpio[29]#gpio[30]#gpio[31]#gpio[32]#gpio[33]#gpio[34]#gpio[35]#gpio[36]#gpio[37]#gpio[38]#gpio[39]#gpio[40]#gpio[41]#gpio[42]#gpio[43]#gpio[44]#gpio[45]#gpio[46]#gpio[47]#gpio[48]#gpio[49]#gpio[50]#gpio[51]#gpio[52]#gpio[53]"
+            "value": "gpio[0]#qspi0_ss_b#qspi0_io[0]#qspi0_io[1]#qspi0_io[2]#qspi0_io[3]/HOLD_B#qspi0_sclk#gpio[7]#gpio[8]#gpio[9]#gpio[10]#gpio[11]#gpio[12]#gpio[13]#rx#tx#tx_clk#txd[0]#txd[1]#txd[2]#txd[3]#tx_ctl#rx_clk#rxd[0]#rxd[1]#rxd[2]#rxd[3]#rx_ctl#gpio[28]#gpio[29]#gpio[30]#gpio[31]#gpio[32]#gpio[33]#gpio[34]#gpio[35]#gpio[36]#gpio[37]#gpio[38]#gpio[39]#gpio[40]#gpio[41]#gpio[42]#gpio[43]#gpio[44]#gpio[45]#gpio[46]#gpio[47]#gpio[48]#gpio[49]#gpio[50]#gpio[51]#mdc#mdio"
           },
           "PCW_M_AXI_GP0_ENABLE_STATIC_REMAP": {
             "value": "0"
@@ -2274,16 +2277,16 @@
               }
             },
             "interface_nets": {
-              "s00_couplers_to_auto_pc": {
-                "interface_ports": [
-                  "S_AXI",
-                  "auto_pc/S_AXI"
-                ]
-              },
               "auto_pc_to_s00_couplers": {
                 "interface_ports": [
                   "M_AXI",
                   "auto_pc/M_AXI"
+                ]
+              },
+              "s00_couplers_to_auto_pc": {
+                "interface_ports": [
+                  "S_AXI",
+                  "auto_pc/S_AXI"
                 ]
               }
             },
@@ -2923,6 +2926,21 @@
       }
     },
     "interface_nets": {
+      "smartconnect_0_M02_AXI": {
+        "interface_ports": [
+          "smartconnect_0/M02_AXI",
+          "axi_stream_tlaster_w_0/interface_aximm",
+          "system_ila_0/SLOT_2_AXI"
+        ],
+        "hdl_attributes": {
+          "DEBUG": {
+            "value": "true"
+          },
+          "MARK_DEBUG": {
+            "value": "true"
+          }
+        }
+      },
       "processing_system7_0_DDR": {
         "interface_ports": [
           "DDR",
@@ -2935,10 +2953,37 @@
           "processing_system7_0/GPIO_0"
         ]
       },
-      "axi_mem_intercon_M00_AXI": {
+      "smartconnect_0_M00_AXI": {
         "interface_ports": [
-          "axi_mem_intercon/M00_AXI",
-          "processing_system7_0/S_AXI_HP0"
+          "smartconnect_0/M00_AXI",
+          "xadc_wiz_0/s_axi_lite"
+        ]
+      },
+      "processing_system7_0_M_AXI_GP0": {
+        "interface_ports": [
+          "smartconnect_0/S00_AXI",
+          "processing_system7_0/M_AXI_GP0"
+        ]
+      },
+      "stream_tlaster_0_m_axis": {
+        "interface_ports": [
+          "stream_tlaster_0/m_axis",
+          "axi_dma_0/S_AXIS_S2MM",
+          "system_ila_0/SLOT_1_AXIS"
+        ],
+        "hdl_attributes": {
+          "DEBUG": {
+            "value": "true"
+          },
+          "MARK_DEBUG": {
+            "value": "true"
+          }
+        }
+      },
+      "smartconnect_0_M01_AXI": {
+        "interface_ports": [
+          "smartconnect_0/M01_AXI",
+          "axi_dma_0/S_AXI_LITE"
         ]
       },
       "axi_dma_0_M_AXI_S2MM": {
@@ -2956,37 +3001,16 @@
           }
         }
       },
-      "smartconnect_0_M02_AXI": {
-        "interface_ports": [
-          "smartconnect_0/M02_AXI",
-          "axi_stream_tlaster_w_0/interface_aximm",
-          "system_ila_0/SLOT_2_AXI"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
-      },
-      "smartconnect_0_M00_AXI": {
-        "interface_ports": [
-          "smartconnect_0/M00_AXI",
-          "xadc_wiz_0/s_axi_lite"
-        ]
-      },
-      "processing_system7_0_M_AXI_GP0": {
-        "interface_ports": [
-          "smartconnect_0/S00_AXI",
-          "processing_system7_0/M_AXI_GP0"
-        ]
-      },
       "processing_system7_0_FIXED_IO": {
         "interface_ports": [
           "FIXED_IO",
           "processing_system7_0/FIXED_IO"
+        ]
+      },
+      "axi_mem_intercon_M00_AXI": {
+        "interface_ports": [
+          "axi_mem_intercon/M00_AXI",
+          "processing_system7_0/S_AXI_HP0"
         ]
       },
       "xadc_wiz_0_M_AXIS": {
@@ -2994,27 +3018,6 @@
           "xadc_wiz_0/M_AXIS",
           "stream_tlaster_0/s_axis"
         ]
-      },
-      "smartconnect_0_M01_AXI": {
-        "interface_ports": [
-          "smartconnect_0/M01_AXI",
-          "axi_dma_0/S_AXI_LITE"
-        ]
-      },
-      "stream_tlaster_0_m_axis": {
-        "interface_ports": [
-          "stream_tlaster_0/m_axis",
-          "axi_dma_0/S_AXIS_S2MM",
-          "system_ila_0/SLOT_1_AXIS"
-        ],
-        "hdl_attributes": {
-          "DEBUG": {
-            "value": "true"
-          },
-          "MARK_DEBUG": {
-            "value": "true"
-          }
-        }
       }
     },
     "nets": {
@@ -3028,15 +3031,6 @@
         "ports": [
           "processing_system7_0/FCLK_RESET0_N",
           "rst_ps7_0_100M/ext_reset_in"
-        ]
-      },
-      "rst_ps7_0_100M_interconnect_aresetn": {
-        "ports": [
-          "rst_ps7_0_100M/interconnect_aresetn",
-          "xadc_wiz_0/s_axi_aresetn",
-          "smartconnect_0/aresetn",
-          "axi_dma_0/axi_resetn",
-          "axi_stream_tlaster_w_0/areset_n"
         ]
       },
       "xadc_wiz_0_ip2intc_irpt": {

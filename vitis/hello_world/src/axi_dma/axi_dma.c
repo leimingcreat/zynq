@@ -66,7 +66,7 @@ void xadc_stream_start()
     //启动STREAM_TLAST模块
     Xil_Out32(XADC_STREAM_CONT_ADDR + STREAM_START_ADDR_OFFSET, 0x01);
     u32 start_rb = Xil_In32(XADC_STREAM_CONT_ADDR + STREAM_START_ADDR_OFFSET);
-    xil_printf("Start register readback: 0x%08x\r\n", start_rb);
+    //xil_printf("Start register readback: 0x%08x\r\n", start_rb);
 }
 
 void xadc_stream_stop()
@@ -148,6 +148,7 @@ int axi_dma_start(u32 length)
     error = 0;
     Status = XAxiDma_SimpleTransfer(&AxiDmaInstance,(UINTPTR)RX_BUFFER_BASE, length, XAXIDMA_DEVICE_TO_DMA);
     if (Status != XST_SUCCESS) {
+    	xil_printf("status： %d", Status);
         xil_printf("Failed to start DMA transfer\r\n");
         return XST_FAILURE;
     }
@@ -166,35 +167,6 @@ void check_data (u8* src, u32 length)
         xil_printf("Data[%d]: 0x%04x, temp: %d\r\n", i, src16[i], temp);
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 //建立DMA中断系统

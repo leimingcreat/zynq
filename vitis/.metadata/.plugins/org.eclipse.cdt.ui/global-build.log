@@ -1,23 +1,37 @@
-22:31:26 **** Clean-only build of project system_wrapper ****
-buildplatform.bat 53245 system_wrapper clean 
-XSDB Server Channel: tcfchan#2
-Cleaning the zynq_fsbl application.
-rm -rf  sd.o  nand.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  rsa.o  nor.o  qspi.o  ps7_init.o  pcap.o  fsbl_handoff.o zynq
-_fsbl_bsp/ps7_cortexa9_0/lib/libxil.a fsbl.elf *.o
+Nothing to build in platform 'system_wrapper'
 
-rm: lstat¡®*.o¡¯Ê§°Ü: Invalid argument
-make: *** [Makefile:42: clean] Error 1
-Failed to do platform clean.
-    invoked from within
-"::tcf::eval -progress {apply {{msg} {puts $msg}}} {tcf_send_command tcfchan#0 xsdb eval s es {{platform active system_wrapper; platform clean}}}"
-    (procedure "::tcf::send_command" line 4)
-    invoked from within
-"tcf send_command $::xsdb::curchan xsdb eval s es [list "platform active $PLATFORM_NAME; platform clean"]"
-    invoked from within
-"if { $iswindows == 1 } {    
-
-    set XSDB_PORT [lindex $argv 0]
-    set PLATFORM_NAME [lindex $argv 1]
-    set arglen [llength $argv]
-    set lastind..."
-    (file "D:/xilinx/Vitis/2020.2\scripts\vitis\util\buildplatform.tcl" line 11)
+22:27:51 **** Incremental Build of configuration Debug for project hello_world ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/lwiperf.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/lwiperf.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/sw/system_wrapper/standalone_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"src/lwiperf.d" -MT"src/lwiperf.o" -o "src/lwiperf.o" "../src/lwiperf.c"
+'Finished building: ../src/lwiperf.c'
+' '
+'Building target: hello_world.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/sw/system_wrapper/standalone_ps7_cortexa9_0/bsplib/lib -o "hello_world.elf"  ./src/sys_intr/sys_intr.o  ./src/axi_dma/axi_dma.o  ./src/helloworld.o ./src/lwiperf.o ./src/platform.o ./src/udp_perf_server.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxil,-llwip4,-lgcc,-lc,--end-group
+d:/xilinx/vitis/2020.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/bin/arm-xilinx-eabi/../../libexec/arm-xilinx-eabi/gcc/arm-xilinx-eabi/9.2.0/real-ld.exe: ./src/lwiperf.o: in function `lwip_tcp_conn_report':
+C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\Debug/../src/lwiperf.c:233: undefined reference to `sys_now'
+d:/xilinx/vitis/2020.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/bin/arm-xilinx-eabi/../../libexec/arm-xilinx-eabi/gcc/arm-xilinx-eabi/9.2.0/real-ld.exe: ./src/lwiperf.o: in function `lwiperf_tcp_client_send_more':
+C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\Debug/../src/lwiperf.c:291: undefined reference to `sys_now'
+d:/xilinx/vitis/2020.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/bin/arm-xilinx-eabi/../../libexec/arm-xilinx-eabi/gcc/arm-xilinx-eabi/9.2.0/real-ld.exe: ./src/lwiperf.o: in function `lwiperf_tcp_client_connected':
+C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\Debug/../src/lwiperf.c:379: undefined reference to `sys_now'
+d:/xilinx/vitis/2020.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/bin/arm-xilinx-eabi/../../libexec/arm-xilinx-eabi/gcc/arm-xilinx-eabi/9.2.0/real-ld.exe: ./src/lwiperf.o: in function `lwiperf_tx_start_impl':
+C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\Debug/../src/lwiperf.c:413: undefined reference to `sys_now'
+d:/xilinx/vitis/2020.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/bin/arm-xilinx-eabi/../../libexec/arm-xilinx-eabi/gcc/arm-xilinx-eabi/9.2.0/real-ld.exe: ./src/lwiperf.o: in function `lwiperf_tcp_recv':
+C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\Debug/../src/lwiperf.c:522: undefined reference to `sys_now'
+d:/xilinx/vitis/2020.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/bin/arm-xilinx-eabi/../../libexec/arm-xilinx-eabi/gcc/arm-xilinx-eabi/9.2.0/real-ld.exe: ./src/lwiperf.o:C:\Users\Administrator\Desktop\1_hello_world\vitis\hello_world\Debug/../src/lwiperf.c:622: more undefined references to `sys_now' follow
+collect2.exe: error: ld returned 1 exit status
+make[1]: *** [makefile:45: hello_world.elf] Error 1
+make: *** [makefile:36: all] Error 2
+22:27:53 **** Incremental Build of configuration Debug for project hello_world_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 57011 C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/system_wrapper.xpfm standalone_ps7_cortexa9_0 C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/Administrator/Desktop/1_hello_world/vitis/system_wrapper/export/system_wrapper/system_wrapper.xpfm --sys_config system_wrapper --bif C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world_system/Debug/system.bif --bitstream C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/_ide/bitstream/system_wrapper06.bit --elf C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf,ps7_cortexa9_0
+ELF does not exist: C:/Users/Administrator/Desktop/1_hello_world/vitis/hello_world/Debug/hello_world.elf
+make: *** [makefile:39: package] Error 1

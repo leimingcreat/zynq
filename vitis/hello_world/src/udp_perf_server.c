@@ -22,8 +22,8 @@ static void recv_callback(void *arg, struct udp_pcb *upcb, struct pbuf *p,
 {
     struct pbuf *q;
     q = p;
-    upcb->remote_ip = *ip;
-    upcb->remote_port = port;
+    //upcb->remote_ip = *ip;
+    //upcb->remote_port = port;
     pcb = upcb;
 
 	static struct pbuf *pbuf2sent;
@@ -52,11 +52,11 @@ static void recv_callback(void *arg, struct udp_pcb *upcb, struct pbuf *p,
 void udp_tx_data(u8 *buffer_ptr,unsigned int len){
     static struct pbuf *ptr;
 
-    ptr = pbuf_alloc(PBUF_TRANSPORT, 1024, PBUF_POOL); /* 申请内存 */
+    ptr = pbuf_alloc(PBUF_TRANSPORT, len, PBUF_POOL); /* 申请内存 */
 
     if (ptr)
     {
-        pbuf_take(ptr, buffer_ptr,1024); /* 将buffer_ptr中的数据打包进pbuf结构中 */
+        pbuf_take(ptr, buffer_ptr,len); /* 将buffer_ptr中的数据打包进pbuf结构中 */
         udp_send(pcb, ptr);              /* udp发送数据 */
         pbuf_free(ptr);                  /* 释放内存 */
     }
@@ -70,7 +70,7 @@ void start_application()
 
     ip_addr_t DestIPaddr;
 
-    IP4_ADDR( &DestIPaddr,192,168,1,102);
+    IP4_ADDR( &DestIPaddr,192,168,5,102);
 
     //创建新的UDP PCB
     pcb = udp_new();

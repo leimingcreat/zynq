@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_lvds_loopback_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_lvds_loopback" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="13571267fs"></ZoomStartTime>
+      <ZoomEndTime time="13714268fs"></ZoomEndTime>
+      <Cursor1Time time="13593067fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="188"></NameColumnWidth>
+      <ValueColumnWidth column_width="100"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="23" />
+   <wvobject fp_name="/tb_lvds_loopback/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/clk_100m" type="logic">
+      <obj_property name="ElementShortName">clk_100m</obj_property>
+      <obj_property name="ObjectShortName">clk_100m</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/clk_20m" type="logic">
+      <obj_property name="ElementShortName">clk_20m</obj_property>
+      <obj_property name="ObjectShortName">clk_20m</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/io_reset" type="logic">
+      <obj_property name="ElementShortName">io_reset</obj_property>
+      <obj_property name="ObjectShortName">io_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/tx_raw_data" type="array">
+      <obj_property name="ElementShortName">tx_raw_data[4:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_raw_data[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/lvds_clk_p" type="logic">
+      <obj_property name="ElementShortName">lvds_clk_p</obj_property>
+      <obj_property name="ObjectShortName">lvds_clk_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/lvds_clk_n" type="logic">
+      <obj_property name="ElementShortName">lvds_clk_n</obj_property>
+      <obj_property name="ObjectShortName">lvds_clk_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/lvds_clk_p_dly" type="logic">
+      <obj_property name="ElementShortName">lvds_clk_p_dly</obj_property>
+      <obj_property name="ObjectShortName">lvds_clk_p_dly</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/lvds_clk_n_dly" type="logic">
+      <obj_property name="ElementShortName">lvds_clk_n_dly</obj_property>
+      <obj_property name="ObjectShortName">lvds_clk_n_dly</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/lvds_data_p" type="array">
+      <obj_property name="ElementShortName">lvds_data_p[0:0]</obj_property>
+      <obj_property name="ObjectShortName">lvds_data_p[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/lvds_data_n" type="array">
+      <obj_property name="ElementShortName">lvds_data_n[0:0]</obj_property>
+      <obj_property name="ObjectShortName">lvds_data_n[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/rx_raw_data" type="array">
+      <obj_property name="ElementShortName">rx_raw_data[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_raw_data[4:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/rx_clk_div_out" type="logic">
+      <obj_property name="ElementShortName">rx_clk_div_out</obj_property>
+      <obj_property name="ObjectShortName">rx_clk_div_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/o_data" type="array">
+      <obj_property name="ElementShortName">o_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/o_data_dv" type="logic">
+      <obj_property name="ElementShortName">o_data_dv</obj_property>
+      <obj_property name="ObjectShortName">o_data_dv</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/exp_data" type="array">
+      <obj_property name="ElementShortName">exp_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">exp_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/rx_cnt" type="array">
+      <obj_property name="ElementShortName">rx_cnt[8:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_cnt[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/error_cnt" type="array">
+      <obj_property name="ElementShortName">error_cnt[8:0]</obj_property>
+      <obj_property name="ObjectShortName">error_cnt[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/CLK_PERIOD_NS" type="array">
+      <obj_property name="ElementShortName">CLK_PERIOD_NS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD_NS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/LVDS_FAST_PERIOD_NS" type="array">
+      <obj_property name="ElementShortName">LVDS_FAST_PERIOD_NS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LVDS_FAST_PERIOD_NS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_lvds_loopback/LVDS_PARALLEL_PERIOD_NS" type="array">
+      <obj_property name="ElementShortName">LVDS_PARALLEL_PERIOD_NS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LVDS_PARALLEL_PERIOD_NS[31:0]</obj_property>
+   </wvobject>
+</wave_config>

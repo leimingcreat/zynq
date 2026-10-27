@@ -82,3 +82,13 @@ platform active {system_wrapper}
 platform config -updatehw {C:/Users/Administrator/Desktop/1_hello_world/system_wrapper05.xsa}
 platform generate
 platform clean
+platform generate
+platform generate -domains standalone_ps7_cortexa9_0 
+platform generate -domains standalone_ps7_cortexa9_0 
+platform active {system_wrapper}
+platform config -updatehw {C:/Users/Administrator/Desktop/1_hello_world/system_wrapper06.xsa}
+platform generate -domains standalone_ps7_cortexa9_0 
+platform clean
+platform generate
+platform active {system_wrapper}
+platform generate -domains 

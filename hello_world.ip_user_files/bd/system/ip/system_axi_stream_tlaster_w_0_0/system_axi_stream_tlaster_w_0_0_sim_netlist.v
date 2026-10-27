@@ -1,7 +1,7 @@
 // Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-// Date        : Sat Jun  6 17:34:53 2026
+// Date        : Tue Jun  9 20:49:30 2026
 // Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim
 //               c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_axi_stream_tlaster_w_0_0/system_axi_stream_tlaster_w_0_0_sim_netlist.v
@@ -43,7 +43,7 @@ module system_axi_stream_tlaster_w_0_0
   input areset_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm AWVALID" *) input awvalid;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm AWREADY" *) output awready;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm AWADDR" *) input [2:2]awaddr;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm AWADDR" *) input [2:0]awaddr;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm AWPROT" *) input [2:0]awprot;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm WVALID" *) input wvalid;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm WREADY" *) output wready;
@@ -54,22 +54,22 @@ module system_axi_stream_tlaster_w_0_0
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm BRESP" *) output [1:0]bresp;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm ARVALID" *) input arvalid;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm ARREADY" *) output arready;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm ARADDR" *) input [2:2]araddr;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm ARADDR" *) input [2:0]araddr;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm ARPROT" *) input [2:0]arprot;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm RVALID" *) output rvalid;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm RREADY" *) input rready;
   (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm RDATA" *) output [31:0]rdata;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm RRESP" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME interface_aximm, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 1, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.000, CLK_DOMAIN system_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) output [1:0]rresp;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:aximm:1.0 interface_aximm RRESP" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME interface_aximm, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 3, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.000, CLK_DOMAIN system_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) output [1:0]rresp;
   output start_start_en_o;
   output [24:0]count_count_o;
 
   wire \<const0> ;
   wire aclk;
-  wire [2:2]araddr;
+  wire [2:0]araddr;
   wire areset_n;
   wire arready;
   wire arvalid;
-  wire [2:2]awaddr;
+  wire [2:0]awaddr;
   wire awready;
   wire awvalid;
   wire bready;
@@ -99,11 +99,11 @@ module system_axi_stream_tlaster_w_0_0
        (.G(\<const0> ));
   system_axi_stream_tlaster_w_0_0_axi_stream_tlaster_wrapper inst
        (.aclk(aclk),
-        .araddr(araddr),
+        .araddr(araddr[2]),
         .areset_n(areset_n),
         .arready(arready),
         .arvalid(arvalid),
-        .awaddr(awaddr),
+        .awaddr(awaddr[2]),
         .awready(awready),
         .awvalid(awvalid),
         .axi_wdone_reg_0(bvalid),
@@ -154,15 +154,15 @@ module system_axi_stream_tlaster_w_0_0_axi_stream_tlaster_wrapper
   input arvalid;
   input rready;
   input bready;
-  input [2:2]awaddr;
-  input [2:2]araddr;
+  input [0:0]awaddr;
+  input [0:0]araddr;
 
   wire aclk;
-  wire [2:2]araddr;
+  wire [0:0]araddr;
   wire areset_n;
   wire arready;
   wire arvalid;
-  wire [2:2]awaddr;
+  wire [0:0]awaddr;
   wire awready;
   wire awvalid;
   wire axi_arset;
@@ -844,19 +844,19 @@ module system_axi_stream_tlaster_w_0_0_axi_stream_tlaster_wrapper
         .Q(rdata[9]),
         .R(p_0_in));
   LUT4 #(
-    .INIT(16'hFB08)) 
+    .INIT(16'h0800)) 
     start_start_en_reg_i_1
        (.I0(\wr_dat_d0_reg_n_0_[0] ),
         .I1(wr_req_d0),
         .I2(wr_adr_d0),
-        .I3(start_start_en_o),
+        .I3(areset_n),
         .O(start_start_en_reg_i_1_n_0));
   FDRE start_start_en_reg_reg
        (.C(aclk),
         .CE(1'b1),
         .D(start_start_en_reg_i_1_n_0),
         .Q(start_start_en_o),
-        .R(p_0_in));
+        .R(1'b0));
   (* SOFT_HLUTNM = "soft_lutpair2" *) 
   LUT5 #(
     .INIT(32'hFBFF0800)) 

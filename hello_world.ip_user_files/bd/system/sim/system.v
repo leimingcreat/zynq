@@ -1,7 +1,7 @@
 //Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
-//Date        : Sat Jun  6 17:42:36 2026
+//Date        : Sat Aug 15 22:52:27 2026
 //Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 //Command     : generate_target system.bd
 //Design      : system
@@ -202,7 +202,7 @@ module s00_couplers_imp_1P403ZT
         .s_axi_wvalid(s00_couplers_to_auto_pc_WVALID));
 endmodule
 
-(* CORE_GENERATION_INFO = "system,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=system,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=12,numReposBlks=10,numNonXlnxBlks=0,numHierBlks=2,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=3,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=6,da_clkrst_cnt=13,da_ps7_cnt=1,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "system.hwdef" *) 
+(* CORE_GENERATION_INFO = "system,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=system,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=13,numReposBlks=11,numNonXlnxBlks=0,numHierBlks=2,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=3,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=6,da_clkrst_cnt=13,da_ps7_cnt=1,synth_mode=OOC_per_IP}" *) (* HW_HANDOFF = "system.hwdef" *) 
 module system
    (DDR_addr,
     DDR_ba,
@@ -219,9 +219,9 @@ module system
     DDR_ras_n,
     DDR_reset_n,
     DDR_we_n,
-    EMIO_LED_tri_i,
-    EMIO_LED_tri_o,
-    EMIO_LED_tri_t,
+    EMIO_KEY_tri_i,
+    EMIO_KEY_tri_o,
+    EMIO_KEY_tri_t,
     FIXED_IO_ddr_vrn,
     FIXED_IO_ddr_vrp,
     FIXED_IO_mio,
@@ -244,9 +244,9 @@ module system
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR RAS_N" *) inout DDR_ras_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR RESET_N" *) inout DDR_reset_n;
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR WE_N" *) inout DDR_we_n;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_LED " *) input [0:0]EMIO_LED_tri_i;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_LED " *) output [0:0]EMIO_LED_tri_o;
-  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_LED " *) output [0:0]EMIO_LED_tri_t;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY TRI_I" *) input [0:0]EMIO_KEY_tri_i;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY TRI_O" *) output [0:0]EMIO_KEY_tri_o;
+  (* X_INTERFACE_INFO = "xilinx.com:interface:gpio:1.0 EMIO_KEY TRI_T" *) output [0:0]EMIO_KEY_tri_t;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRN" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME FIXED_IO, CAN_DEBUG false" *) inout FIXED_IO_ddr_vrn;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO DDR_VRP" *) inout FIXED_IO_ddr_vrp;
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO MIO" *) inout [53:0]FIXED_IO_mio;
@@ -255,22 +255,22 @@ module system
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB" *) inout FIXED_IO_ps_srstb;
   output PL_LED0;
 
-  wire [31:0]axi_dma_0_M_AXI_S2MM_AWADDR;
-  wire [1:0]axi_dma_0_M_AXI_S2MM_AWBURST;
-  wire [3:0]axi_dma_0_M_AXI_S2MM_AWCACHE;
-  wire [7:0]axi_dma_0_M_AXI_S2MM_AWLEN;
-  wire [2:0]axi_dma_0_M_AXI_S2MM_AWPROT;
-  wire axi_dma_0_M_AXI_S2MM_AWREADY;
-  wire [2:0]axi_dma_0_M_AXI_S2MM_AWSIZE;
-  wire axi_dma_0_M_AXI_S2MM_AWVALID;
-  wire axi_dma_0_M_AXI_S2MM_BREADY;
-  wire [1:0]axi_dma_0_M_AXI_S2MM_BRESP;
-  wire axi_dma_0_M_AXI_S2MM_BVALID;
-  wire [63:0]axi_dma_0_M_AXI_S2MM_WDATA;
-  wire axi_dma_0_M_AXI_S2MM_WLAST;
-  wire axi_dma_0_M_AXI_S2MM_WREADY;
-  wire [7:0]axi_dma_0_M_AXI_S2MM_WSTRB;
-  wire axi_dma_0_M_AXI_S2MM_WVALID;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWADDR" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]axi_dma_0_M_AXI_S2MM_AWADDR;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [1:0]axi_dma_0_M_AXI_S2MM_AWBURST;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWCACHE" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [3:0]axi_dma_0_M_AXI_S2MM_AWCACHE;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWLEN" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [7:0]axi_dma_0_M_AXI_S2MM_AWLEN;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWPROT" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [2:0]axi_dma_0_M_AXI_S2MM_AWPROT;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_AWREADY;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWSIZE" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [2:0]axi_dma_0_M_AXI_S2MM_AWSIZE;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 AWVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_AWVALID;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 BREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_BREADY;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 BRESP" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [1:0]axi_dma_0_M_AXI_S2MM_BRESP;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 BVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_BVALID;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 WDATA" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [63:0]axi_dma_0_M_AXI_S2MM_WDATA;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 WLAST" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_WLAST;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 WREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_WREADY;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 WSTRB" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [7:0]axi_dma_0_M_AXI_S2MM_WSTRB;
+  (* CONN_BUS_INFO = "axi_dma_0_M_AXI_S2MM xilinx.com:interface:aximm:1.0 AXI4 WVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire axi_dma_0_M_AXI_S2MM_WVALID;
   wire axi_dma_0_s2mm_introut;
   wire [31:0]axi_mem_intercon_M00_AXI_AWADDR;
   wire [1:0]axi_mem_intercon_M00_AXI_AWBURST;
@@ -290,7 +290,7 @@ module system
   wire axi_mem_intercon_M00_AXI_WREADY;
   wire [7:0]axi_mem_intercon_M00_AXI_WSTRB;
   wire axi_mem_intercon_M00_AXI_WVALID;
-  wire [24:0]axi_stream_tlaster_w_0_count_count_o;
+  (* DEBUG = "true" *) (* MARK_DEBUG *) wire [24:0]axi_stream_tlaster_w_0_count_count_o;
   wire axi_stream_tlaster_w_0_start_start_en_o;
   wire led_blink_0_led;
   wire [14:0]processing_system7_0_DDR_ADDR;
@@ -357,7 +357,6 @@ module system
   wire processing_system7_0_M_AXI_GP0_WREADY;
   wire [3:0]processing_system7_0_M_AXI_GP0_WSTRB;
   wire processing_system7_0_M_AXI_GP0_WVALID;
-  wire [0:0]rst_ps7_0_100M_interconnect_aresetn;
   wire [0:0]rst_ps7_0_100M_peripheral_aresetn;
   wire [10:0]smartconnect_0_M00_AXI_ARADDR;
   wire smartconnect_0_M00_AXI_ARREADY;
@@ -392,41 +391,41 @@ module system
   wire [31:0]smartconnect_0_M01_AXI_WDATA;
   wire smartconnect_0_M01_AXI_WREADY;
   wire smartconnect_0_M01_AXI_WVALID;
-  wire [0:0]smartconnect_0_M02_AXI_ARADDR;
-  wire [2:0]smartconnect_0_M02_AXI_ARPROT;
-  wire smartconnect_0_M02_AXI_ARREADY;
-  wire smartconnect_0_M02_AXI_ARVALID;
-  wire [0:0]smartconnect_0_M02_AXI_AWADDR;
-  wire [2:0]smartconnect_0_M02_AXI_AWPROT;
-  wire smartconnect_0_M02_AXI_AWREADY;
-  wire smartconnect_0_M02_AXI_AWVALID;
-  wire smartconnect_0_M02_AXI_BREADY;
-  wire [1:0]smartconnect_0_M02_AXI_BRESP;
-  wire smartconnect_0_M02_AXI_BVALID;
-  wire [31:0]smartconnect_0_M02_AXI_RDATA;
-  wire smartconnect_0_M02_AXI_RREADY;
-  wire [1:0]smartconnect_0_M02_AXI_RRESP;
-  wire smartconnect_0_M02_AXI_RVALID;
-  wire [31:0]smartconnect_0_M02_AXI_WDATA;
-  wire smartconnect_0_M02_AXI_WREADY;
-  wire [3:0]smartconnect_0_M02_AXI_WSTRB;
-  wire smartconnect_0_M02_AXI_WVALID;
-  wire [15:0]stream_tlaster_0_m_axis_TDATA;
-  wire stream_tlaster_0_m_axis_TLAST;
-  wire stream_tlaster_0_m_axis_TREADY;
-  wire stream_tlaster_0_m_axis_TVALID;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE ARADDR" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [2:0]smartconnect_0_M02_AXI_ARADDR;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE ARPROT" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [2:0]smartconnect_0_M02_AXI_ARPROT;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE ARREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_ARREADY;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE ARVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_ARVALID;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE AWADDR" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [2:0]smartconnect_0_M02_AXI_AWADDR;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE AWPROT" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [2:0]smartconnect_0_M02_AXI_AWPROT;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE AWREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_AWREADY;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE AWVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_AWVALID;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE BREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_BREADY;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE BRESP" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [1:0]smartconnect_0_M02_AXI_BRESP;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE BVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_BVALID;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE RDATA" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]smartconnect_0_M02_AXI_RDATA;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE RREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_RREADY;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE RRESP" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [1:0]smartconnect_0_M02_AXI_RRESP;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE RVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_RVALID;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE WDATA" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [31:0]smartconnect_0_M02_AXI_WDATA;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE WREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_WREADY;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE WSTRB" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [3:0]smartconnect_0_M02_AXI_WSTRB;
+  (* CONN_BUS_INFO = "smartconnect_0_M02_AXI xilinx.com:interface:aximm:1.0 AXI4LITE WVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire smartconnect_0_M02_AXI_WVALID;
+  (* CONN_BUS_INFO = "stream_tlaster_0_m_axis xilinx.com:interface:axis:1.0 None TDATA" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire [15:0]stream_tlaster_0_m_axis_TDATA;
+  (* CONN_BUS_INFO = "stream_tlaster_0_m_axis xilinx.com:interface:axis:1.0 None TLAST" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire stream_tlaster_0_m_axis_TLAST;
+  (* CONN_BUS_INFO = "stream_tlaster_0_m_axis xilinx.com:interface:axis:1.0 None TREADY" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire stream_tlaster_0_m_axis_TREADY;
+  (* CONN_BUS_INFO = "stream_tlaster_0_m_axis xilinx.com:interface:axis:1.0 None TVALID" *) (* DEBUG = "true" *) (* MARK_DEBUG *) wire stream_tlaster_0_m_axis_TVALID;
   wire [15:0]xadc_wiz_0_M_AXIS_TDATA;
   wire xadc_wiz_0_M_AXIS_TREADY;
   wire xadc_wiz_0_M_AXIS_TVALID;
   wire xadc_wiz_0_ip2intc_irpt;
   wire [1:0]xlconcat_0_dout;
 
-  assign EMIO_LED_tri_o[0] = processing_system7_0_GPIO_0_TRI_O;
-  assign EMIO_LED_tri_t[0] = processing_system7_0_GPIO_0_TRI_T;
+  assign EMIO_KEY_tri_o[0] = processing_system7_0_GPIO_0_TRI_O;
+  assign EMIO_KEY_tri_t[0] = processing_system7_0_GPIO_0_TRI_T;
   assign PL_LED0 = led_blink_0_led;
-  assign processing_system7_0_GPIO_0_TRI_I = EMIO_LED_tri_i[0];
+  assign processing_system7_0_GPIO_0_TRI_I = EMIO_KEY_tri_i[0];
   system_axi_dma_0_0 axi_dma_0
-       (.axi_resetn(rst_ps7_0_100M_interconnect_aresetn),
+       (.axi_resetn(1'b1),
         .m_axi_s2mm_aclk(processing_system7_0_FCLK_CLK0),
         .m_axi_s2mm_awaddr(axi_dma_0_M_AXI_S2MM_AWADDR),
         .m_axi_s2mm_awburst(axi_dma_0_M_AXI_S2MM_AWBURST),
@@ -511,7 +510,7 @@ module system
   system_axi_stream_tlaster_w_0_0 axi_stream_tlaster_w_0
        (.aclk(processing_system7_0_FCLK_CLK0),
         .araddr(smartconnect_0_M02_AXI_ARADDR),
-        .areset_n(rst_ps7_0_100M_interconnect_aresetn),
+        .areset_n(1'b0),
         .arprot(smartconnect_0_M02_AXI_ARPROT),
         .arready(smartconnect_0_M02_AXI_ARREADY),
         .arvalid(smartconnect_0_M02_AXI_ARVALID),
@@ -641,7 +640,6 @@ module system
        (.aux_reset_in(1'b1),
         .dcm_locked(1'b1),
         .ext_reset_in(processing_system7_0_FCLK_RESET0_N),
-        .interconnect_aresetn(rst_ps7_0_100M_interconnect_aresetn),
         .mb_debug_sys_rst(1'b0),
         .peripheral_aresetn(rst_ps7_0_100M_peripheral_aresetn),
         .slowest_sync_clk(processing_system7_0_FCLK_CLK0));
@@ -737,7 +735,7 @@ module system
         .S00_AXI_wstrb(processing_system7_0_M_AXI_GP0_WSTRB),
         .S00_AXI_wvalid(processing_system7_0_M_AXI_GP0_WVALID),
         .aclk(processing_system7_0_FCLK_CLK0),
-        .aresetn(rst_ps7_0_100M_interconnect_aresetn));
+        .aresetn(1'b1));
   system_stream_tlaster_0_0 stream_tlaster_0
        (.clk(processing_system7_0_FCLK_CLK0),
         .count(axi_stream_tlaster_w_0_count_count_o),
@@ -749,6 +747,59 @@ module system
         .s_axis_tready(xadc_wiz_0_M_AXIS_TREADY),
         .s_axis_tvalid(xadc_wiz_0_M_AXIS_TVALID),
         .start(axi_stream_tlaster_w_0_start_start_en_o));
+  system_system_ila_0_0 system_ila_0
+       (.SLOT_0_AXI_araddr({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .SLOT_0_AXI_arcache({1'b0,1'b0,1'b1,1'b1}),
+        .SLOT_0_AXI_arlen({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .SLOT_0_AXI_arprot({1'b0,1'b0,1'b0}),
+        .SLOT_0_AXI_arready(1'b0),
+        .SLOT_0_AXI_arsize({1'b0,1'b1,1'b1}),
+        .SLOT_0_AXI_arvalid(1'b0),
+        .SLOT_0_AXI_awaddr(axi_dma_0_M_AXI_S2MM_AWADDR),
+        .SLOT_0_AXI_awcache(axi_dma_0_M_AXI_S2MM_AWCACHE),
+        .SLOT_0_AXI_awlen(axi_dma_0_M_AXI_S2MM_AWLEN),
+        .SLOT_0_AXI_awprot(axi_dma_0_M_AXI_S2MM_AWPROT),
+        .SLOT_0_AXI_awready(axi_dma_0_M_AXI_S2MM_AWREADY),
+        .SLOT_0_AXI_awsize(axi_dma_0_M_AXI_S2MM_AWSIZE),
+        .SLOT_0_AXI_awvalid(axi_dma_0_M_AXI_S2MM_AWVALID),
+        .SLOT_0_AXI_bready(axi_dma_0_M_AXI_S2MM_BREADY),
+        .SLOT_0_AXI_bresp(axi_dma_0_M_AXI_S2MM_BRESP),
+        .SLOT_0_AXI_bvalid(axi_dma_0_M_AXI_S2MM_BVALID),
+        .SLOT_0_AXI_rdata({1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0,1'b0}),
+        .SLOT_0_AXI_rlast(1'b0),
+        .SLOT_0_AXI_rready(1'b0),
+        .SLOT_0_AXI_rvalid(1'b0),
+        .SLOT_0_AXI_wdata(axi_dma_0_M_AXI_S2MM_WDATA),
+        .SLOT_0_AXI_wlast(axi_dma_0_M_AXI_S2MM_WLAST),
+        .SLOT_0_AXI_wready(axi_dma_0_M_AXI_S2MM_WREADY),
+        .SLOT_0_AXI_wstrb(axi_dma_0_M_AXI_S2MM_WSTRB),
+        .SLOT_0_AXI_wvalid(axi_dma_0_M_AXI_S2MM_WVALID),
+        .SLOT_1_AXIS_tdata(stream_tlaster_0_m_axis_TDATA),
+        .SLOT_1_AXIS_tlast(stream_tlaster_0_m_axis_TLAST),
+        .SLOT_1_AXIS_tready(stream_tlaster_0_m_axis_TREADY),
+        .SLOT_1_AXIS_tvalid(stream_tlaster_0_m_axis_TVALID),
+        .SLOT_2_AXI_araddr(smartconnect_0_M02_AXI_ARADDR),
+        .SLOT_2_AXI_arprot(smartconnect_0_M02_AXI_ARPROT),
+        .SLOT_2_AXI_arready(smartconnect_0_M02_AXI_ARREADY),
+        .SLOT_2_AXI_arvalid(smartconnect_0_M02_AXI_ARVALID),
+        .SLOT_2_AXI_awaddr(smartconnect_0_M02_AXI_AWADDR),
+        .SLOT_2_AXI_awprot(smartconnect_0_M02_AXI_AWPROT),
+        .SLOT_2_AXI_awready(smartconnect_0_M02_AXI_AWREADY),
+        .SLOT_2_AXI_awvalid(smartconnect_0_M02_AXI_AWVALID),
+        .SLOT_2_AXI_bready(smartconnect_0_M02_AXI_BREADY),
+        .SLOT_2_AXI_bresp(smartconnect_0_M02_AXI_BRESP),
+        .SLOT_2_AXI_bvalid(smartconnect_0_M02_AXI_BVALID),
+        .SLOT_2_AXI_rdata(smartconnect_0_M02_AXI_RDATA),
+        .SLOT_2_AXI_rready(smartconnect_0_M02_AXI_RREADY),
+        .SLOT_2_AXI_rresp(smartconnect_0_M02_AXI_RRESP),
+        .SLOT_2_AXI_rvalid(smartconnect_0_M02_AXI_RVALID),
+        .SLOT_2_AXI_wdata(smartconnect_0_M02_AXI_WDATA),
+        .SLOT_2_AXI_wready(smartconnect_0_M02_AXI_WREADY),
+        .SLOT_2_AXI_wstrb(smartconnect_0_M02_AXI_WSTRB),
+        .SLOT_2_AXI_wvalid(smartconnect_0_M02_AXI_WVALID),
+        .clk(processing_system7_0_FCLK_CLK0),
+        .probe0(axi_stream_tlaster_w_0_count_count_o),
+        .resetn(rst_ps7_0_100M_peripheral_aresetn));
   system_xadc_wiz_0_0 xadc_wiz_0
        (.ip2intc_irpt(xadc_wiz_0_ip2intc_irpt),
         .m_axis_tdata(xadc_wiz_0_M_AXIS_TDATA),
@@ -756,7 +807,7 @@ module system
         .m_axis_tvalid(xadc_wiz_0_M_AXIS_TVALID),
         .s_axi_aclk(processing_system7_0_FCLK_CLK0),
         .s_axi_araddr(smartconnect_0_M00_AXI_ARADDR),
-        .s_axi_aresetn(rst_ps7_0_100M_interconnect_aresetn),
+        .s_axi_aresetn(1'b0),
         .s_axi_arready(smartconnect_0_M00_AXI_ARREADY),
         .s_axi_arvalid(smartconnect_0_M00_AXI_ARVALID),
         .s_axi_awaddr(smartconnect_0_M00_AXI_AWADDR),

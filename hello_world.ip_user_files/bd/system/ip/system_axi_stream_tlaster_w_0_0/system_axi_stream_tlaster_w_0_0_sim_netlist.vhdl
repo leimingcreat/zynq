@@ -1,7 +1,7 @@
 -- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
--- Date        : Sat Jun  6 17:34:53 2026
+-- Date        : Tue Jun  9 20:49:30 2026
 -- Host        : LAPTOP-EK7QUDN9 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim
 --               c:/Users/Administrator/Desktop/1_hello_world/hello_world.srcs/sources_1/bd/system/ip/system_axi_stream_tlaster_w_0_0/system_axi_stream_tlaster_w_0_0_sim_netlist.vhdl
@@ -32,8 +32,8 @@ entity system_axi_stream_tlaster_w_0_0_axi_stream_tlaster_wrapper is
     arvalid : in STD_LOGIC;
     rready : in STD_LOGIC;
     bready : in STD_LOGIC;
-    awaddr : in STD_LOGIC_VECTOR ( 2 to 2 );
-    araddr : in STD_LOGIC_VECTOR ( 2 to 2 )
+    awaddr : in STD_LOGIC_VECTOR ( 0 to 0 );
+    araddr : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
   attribute ORIG_REF_NAME : string;
   attribute ORIG_REF_NAME of system_axi_stream_tlaster_w_0_0_axi_stream_tlaster_wrapper : entity is "axi_stream_tlaster_wrapper";
@@ -474,7 +474,7 @@ rd_ack_reg: unisim.vcomponents.FDRE
       INIT => X"FBFF0800"
     )
         port map (
-      I0 => araddr(2),
+      I0 => araddr(0),
       I1 => areset_n,
       I2 => axi_arset,
       I3 => arvalid,
@@ -927,13 +927,13 @@ rd_req_reg: unisim.vcomponents.FDRE
     );
 start_start_en_reg_i_1: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"FB08"
+      INIT => X"0800"
     )
         port map (
       I0 => \wr_dat_d0_reg_n_0_[0]\,
       I1 => wr_req_d0,
       I2 => wr_adr_d0,
-      I3 => \^start_start_en_o\,
+      I3 => areset_n,
       O => start_start_en_reg_i_1_n_0
     );
 start_start_en_reg_reg: unisim.vcomponents.FDRE
@@ -942,14 +942,14 @@ start_start_en_reg_reg: unisim.vcomponents.FDRE
       CE => '1',
       D => start_start_en_reg_i_1_n_0,
       Q => \^start_start_en_o\,
-      R => p_0_in
+      R => '0'
     );
 \wr_addr[2]_i_1\: unisim.vcomponents.LUT5
     generic map(
       INIT => X"FBFF0800"
     )
         port map (
-      I0 => awaddr(2),
+      I0 => awaddr(0),
       I1 => areset_n,
       I2 => axi_awset,
       I3 => awvalid,
@@ -1429,7 +1429,7 @@ entity system_axi_stream_tlaster_w_0_0 is
     areset_n : in STD_LOGIC;
     awvalid : in STD_LOGIC;
     awready : out STD_LOGIC;
-    awaddr : in STD_LOGIC_VECTOR ( 2 to 2 );
+    awaddr : in STD_LOGIC_VECTOR ( 2 downto 0 );
     awprot : in STD_LOGIC_VECTOR ( 2 downto 0 );
     wvalid : in STD_LOGIC;
     wready : out STD_LOGIC;
@@ -1440,7 +1440,7 @@ entity system_axi_stream_tlaster_w_0_0 is
     bresp : out STD_LOGIC_VECTOR ( 1 downto 0 );
     arvalid : in STD_LOGIC;
     arready : out STD_LOGIC;
-    araddr : in STD_LOGIC_VECTOR ( 2 to 2 );
+    araddr : in STD_LOGIC_VECTOR ( 2 downto 0 );
     arprot : in STD_LOGIC_VECTOR ( 2 downto 0 );
     rvalid : out STD_LOGIC;
     rready : in STD_LOGIC;
@@ -1485,7 +1485,7 @@ architecture STRUCTURE of system_axi_stream_tlaster_w_0_0 is
   attribute X_INTERFACE_INFO of bresp : signal is "xilinx.com:interface:aximm:1.0 interface_aximm BRESP";
   attribute X_INTERFACE_INFO of rdata : signal is "xilinx.com:interface:aximm:1.0 interface_aximm RDATA";
   attribute X_INTERFACE_INFO of rresp : signal is "xilinx.com:interface:aximm:1.0 interface_aximm RRESP";
-  attribute X_INTERFACE_PARAMETER of rresp : signal is "XIL_INTERFACENAME interface_aximm, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 1, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.000, CLK_DOMAIN system_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0";
+  attribute X_INTERFACE_PARAMETER of rresp : signal is "XIL_INTERFACENAME interface_aximm, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 3, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.000, CLK_DOMAIN system_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0";
   attribute X_INTERFACE_INFO of wdata : signal is "xilinx.com:interface:aximm:1.0 interface_aximm WDATA";
   attribute X_INTERFACE_INFO of wstrb : signal is "xilinx.com:interface:aximm:1.0 interface_aximm WSTRB";
 begin
@@ -1508,11 +1508,11 @@ GND: unisim.vcomponents.GND
 inst: entity work.system_axi_stream_tlaster_w_0_0_axi_stream_tlaster_wrapper
      port map (
       aclk => aclk,
-      araddr(2) => araddr(2),
+      araddr(0) => araddr(2),
       areset_n => areset_n,
       arready => arready,
       arvalid => arvalid,
-      awaddr(2) => awaddr(2),
+      awaddr(0) => awaddr(2),
       awready => awready,
       awvalid => awvalid,
       axi_wdone_reg_0 => bvalid,
